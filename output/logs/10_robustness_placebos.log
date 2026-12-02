@@ -1,0 +1,20 @@
+2026-12-02 16:16:08,675 | INFO | Completed robustness spec: baseline_12m
+2026-12-02 16:16:09,991 | INFO | Completed robustness spec: window_6m
+2026-12-02 16:16:11,603 | INFO | Completed robustness spec: window_18m
+2026-12-02 16:16:13,474 | INFO | Completed robustness spec: window_24m
+2026-12-02 16:16:15,159 | INFO | Completed robustness spec: ex_stress_periods_24m
+2026-12-02 16:16:16,591 | INFO | Completed robustness spec: ex_svb_12m
+2026-12-02 16:16:18,030 | INFO | Completed robustness spec: ex_mag7
+2026-12-02 16:16:19,285 | INFO | Completed robustness spec: ex_it_comm_services
+2026-12-02 16:16:20,913 | INFO | Completed robustness spec: sector_x_month_fe
+2026-12-02 16:16:22,419 | INFO | Completed robustness spec: att_2021H2_window
+2026-12-02 16:16:23,877 | INFO | Completed robustness spec: comp_small_mktcap
+2026-12-02 16:16:25,376 | INFO | Completed robustness spec: comp_low_price
+2026-12-02 16:16:26,906 | INFO | Completed robustness spec: comp_high_turnover
+2026-12-02 16:16:30,793 | INFO | Completed robustness spec: extended_sp1500
+2026-12-02 16:16:32,311 | INFO | Completed robustness spec: milestone_gpt4_2023_03
+2026-12-02 16:16:33,823 | INFO | Completed robustness spec: milestone_100m_2023_02
+2026-12-02 16:16:41,620 | INFO | Completed 200 RI permutations for realised_vol (beta_actual=-0.0222)
+2026-12-02 16:16:42,522 | INFO | Completed 200 RI permutations for abn_turnover (beta_actual=-0.0766)
+2026-12-02 16:16:43,422 | INFO | Completed 200 RI permutations for synchronicity (beta_actual=0.0749)
+2026-12-02 16:16:44,372 | INFO | Completed 200 RI permutations for abn_ret_ff5m (beta_actual=0.0029)

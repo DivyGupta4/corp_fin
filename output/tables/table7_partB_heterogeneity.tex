@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+\centering
+\caption{Heterogeneity Test: Information-Intensive vs.\ Price-Based Anomalies}
+\label{tab:partB_heterogeneity}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+Test / Portfolio Comparison & $N$ Signals & Estimate (bps/mo) & SE (bps/mo) & $p$-value \\
+\midrule
+Info anomalies mean post shift (monthly bps) & 141 & -4.53 & 7.49 & 0.5463 \\
+Price anomalies mean post shift (monthly bps) & 59 & -17.95 & 12.05 & 0.1418 \\
+Welch diff (Info - Price, monthly bps) & 200 & 13.42 & --- & 0.3466 \\
+Panel DiD Info x Post (TWFE, monthly bps) & 212 & 28.68 & 22.58 & 0.2040 \\
+Small-Cap Momentum (trend-adjusted Post) & --- & 80.00 & 60.11 & 0.1832 \\
+Large-Cap Momentum (trend-adjusted Post) & --- & 8.64 & 88.10 & 0.9218 \\
+\bottomrule
+\end{tabular}}
+\par\vspace{4pt}\begin{minipage}{\textwidth}\footnotesize
+\noindent\textit{Source:} Open Source Asset Pricing (212 clear/likely predictors, 1990--2025) and Kenneth French $2\times 3$ Size $\times$ Momentum portfolios.
+\par\noindent\textit{Notes:} Information-intensive anomalies comprise \texttt{Accounting}, \texttt{Analyst}, \texttt{13F}, \texttt{Event}, and \texttt{Other} categories in \texttt{SignalDoc.csv}; price-based anomalies comprise \texttt{Price}, \texttt{Trading}, and \texttt{Options}. The Panel DiD includes signal fixed effects, month fixed effects, post-publication controls, and two-way clustered standard errors.
+\end{minipage}
+\end{table}

@@ -1,0 +1,5 @@
+2026-12-02 16:13:38,357 | INFO | Daily observations with |ret| > 100%: 20
+2026-12-02 16:13:45,845 | INFO | Saved panel_daily: 3502018 rows, 1496 tickers
+2026-12-02 16:13:48,576 | INFO | Computing stock-month outcomes (volatility, IVOL, synchronicity, turnover, Amihud)...
+2026-12-02 16:14:19,167 | INFO | Saved panel_monthly: 167312 rows, 1491 tickers
+2026-12-02 16:14:55,203 | INFO | Saved panel_weekly: 727074 rows

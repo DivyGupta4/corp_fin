@@ -1,0 +1,20 @@
+2026-12-02 16:15:14,318 | INFO | Part B hml: post=-0.05%/yr (p=0.9954), MDE=23.88%/yr, supW=5.88@2007-01
+2026-12-02 16:15:17,929 | INFO | Part B smb: post=-6.04%/yr (p=0.2634), MDE=15.13%/yr, supW=12.50@1999-04
+2026-12-02 16:15:21,462 | INFO | Part B rmw: post=-7.64%/yr (p=0.1207), MDE=13.79%/yr, supW=4.11@2000-04
+2026-12-02 16:15:25,019 | INFO | Part B cma: post=-7.70%/yr (p=0.0987), MDE=13.07%/yr, supW=5.29@2000-01
+2026-12-02 16:15:28,633 | INFO | Part B mom: post=5.32%/yr (p=0.5208), MDE=23.23%/yr, supW=4.86@2002-10
+2026-12-02 16:15:32,169 | INFO | Part B st_rev: post=-10.38%/yr (p=0.0964), MDE=17.48%/yr, supW=3.69@1996-08
+2026-12-02 16:15:35,740 | INFO | Part B lt_rev: post=-1.04%/yr (p=0.8816), MDE=19.48%/yr, supW=7.12@2004-02
+2026-12-02 16:15:39,315 | INFO | Part B mom_10_1: post=16.33%/yr (p=0.3537), MDE=49.33%/yr, supW=4.64@2002-10
+2026-12-02 16:15:42,838 | INFO | Part B small_mom: post=9.60%/yr (p=0.1832), MDE=20.21%/yr, supW=8.44@2002-10
+2026-12-02 16:15:46,422 | INFO | Part B big_mom: post=1.04%/yr (p=0.9218), MDE=29.62%/yr, supW=2.22@2008-12
+2026-12-02 16:15:49,943 | INFO | Part B osap_ew_all: post=-0.20%/yr (p=0.8970), MDE=4.41%/yr, supW=16.32@2002-07
+2026-12-02 16:15:53,424 | INFO | Part B osap_ew_info: post=0.26%/yr (p=0.8808), MDE=4.86%/yr, supW=15.03@2002-10
+2026-12-02 16:15:56,847 | INFO | Part B osap_ew_price: post=-1.30%/yr (p=0.5122), MDE=5.56%/yr, supW=11.60@2002-07
+2026-12-02 16:16:00,280 | INFO | Part B osap_info_minus_price: post=1.56%/yr (p=0.4265), MDE=5.50%/yr, supW=3.39@2009-04
+2026-12-02 16:16:05,122 | INFO | Heterogeneity summary:
+                                         test  n_signals   estimate        se   pvalue
+ Info anomalies mean post shift (monthly bps)        141  -4.532008  7.493656 0.546305
+Price anomalies mean post shift (monthly bps)         59 -17.950633 12.052561 0.141810
+       Welch diff (Info - Price, monthly bps)        200  13.418625       NaN 0.346578
+    Panel DiD Info x Post (TWFE, monthly bps)        212  28.678127 22.578980 0.204043

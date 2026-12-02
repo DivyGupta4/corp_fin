@@ -1,0 +1,16 @@
+2026-12-02 16:13:35,801 | INFO | Parsed ff5_daily: 15918 rows, cols=['mkt_rf', 'smb', 'hml', 'rmw', 'cma', 'rf', 'date']
+2026-12-02 16:13:35,811 | INFO | Parsed ff5_monthly: 759 rows, cols=['mkt_rf', 'smb', 'hml', 'rmw', 'cma', 'rf', 'date', 'ym']
+2026-12-02 16:13:35,828 | INFO | Parsed mom_daily: 26237 rows, cols=['mom', 'date']
+2026-12-02 16:13:35,833 | INFO | Parsed mom_monthly: 1197 rows, cols=['mom', 'date', 'ym']
+2026-12-02 16:13:35,839 | INFO | Parsed st_rev_monthly: 1208 rows, cols=['st_rev', 'date', 'ym']
+2026-12-02 16:13:35,846 | INFO | Parsed lt_rev_monthly: 1149 rows, cols=['lt_rev', 'date', 'ym']
+2026-12-02 16:13:35,858 | INFO | Parsed mom_10_monthly: 1197 rows, cols=['lo_prior', 'prior_2', 'prior_3', 'prior_4', 'prior_5', 'prior_6', 'prior_7', 'prior_8']
+2026-12-02 16:13:35,870 | INFO | Parsed size_mom_6_monthly: 1197 rows, cols=['small_loprior', 'me1_prior2', 'small_hiprior', 'big_loprior', 'me2_prior2', 'big_hiprior', 'date', 'ym']
+2026-12-02 16:13:35,898 | INFO | Parsed size_bm_25_monthly: 1203 rows, cols=['small_lobm', 'me1_bm2', 'me1_bm3', 'me1_bm4', 'small_hibm', 'me2_bm1', 'me2_bm2', 'me2_bm3']
+2026-12-02 16:13:35,911 | INFO | Saved factors_daily (15918 rows) and factors_monthly (759 rows)
+2026-12-02 16:13:35,957 | INFO | Saved macro_daily (26451 rows) and macro_monthly (869 rows)
+2026-12-02 16:13:35,958 | INFO | Using cached OSAP SignalDoc.csv
+2026-12-02 16:13:35,958 | INFO | Using cached OSAP PredictorPortsFull.parquet
+2026-12-02 16:13:36,020 | INFO | OSAP PredictorPortsFull shape=(1242124, 7), cols=['signalname', 'port', 'date', 'ret', 'signallag', 'Nlong', 'Nshort']
+2026-12-02 16:13:36,088 | INFO | OSAP date range: 1926-01-30 to 2025-12-31
+2026-12-02 16:13:36,088 | INFO | OSAP SignalDoc shape=(331, 29), cols=['Acronym', 'Cat.Signal', 'Predictability in OP', 'Signal Rep Quality', 'Authors', 'Year', 'LongDescription', 'Journal', 'Cat.Form', 'Cat.Data', 'Cat.Economic', 'SampleStartYear']

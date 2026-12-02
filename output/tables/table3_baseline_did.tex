@@ -1,0 +1,28 @@
+\begin{table}[htbp]
+\centering
+\caption{Baseline Difference-in-Differences Estimates (High vs.\ Low Retail Attention, $\pm 12$ Months)}
+\label{tab:baseline_did}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccccccc}
+\toprule
+Outcome & (1) TWFE & (2) Preferred & 95\% CI (Pref.) & (3) Firm SE & (4) +B/M Ctrl & $\hat{\beta}/\text{SD}_{\text{pre}}$ & $N$ \\
+\midrule
+Realised Volatility (Ann.) & -0.0222*** & 0.0128* & [-0.0005, 0.0260] & (0.0065) & 0.0109* & 0.089 & 6,960 \\
+ & (0.0085) & (0.0068) & & [0.050] & (0.0063) & (3.6\%) & \\
+Idiosyncratic Vol. (FF5, Ann.) & -0.0052 & 0.0079 & [-0.0034, 0.0193] & (0.0054) & 0.0062 & 0.072 & 6,960 \\
+ & (0.0057) & (0.0058) & & [0.141] & (0.0054) & (3.5\%) & \\
+Abnormal Log Turnover & -0.0766** & -0.0848* & [-0.1785, 0.0090] & (0.0479) & -0.0856* & -0.320 & 6,960 \\
+ & (0.0334) & (0.0478) & & [0.077] & (0.0494) & (-8.1\%) & \\
+Price Synchronicity (Logit $R^2$) & 0.0749 & 0.0215 & [-0.1152, 0.1582] & (0.0638) & 0.0133 & 0.020 & 6,960 \\
+ & (0.0773) & (0.0697) & & [0.736] & (0.0682) & (---) & \\
+Abnormal Return (FF5+Mom) & 0.0029 & 0.0112* & [-0.0009, 0.0232] & (0.0034) & 0.0104* & 0.132 & 6,960 \\
+ & (0.0071) & (0.0061) & & [0.001] & (0.0060) & (---) & \\
+Log(1 + Amihud Illiquidity) & -0.0000 & 0.0000 & [-0.0000, 0.0000] & (0.0000) & 0.0000 & 0.069 & 6,960 \\
+ & (0.0000) & (0.0000) & & [0.457] & (0.0000) & (---) & \\
+\bottomrule
+\end{tabular}}
+\par\vspace{4pt}\begin{minipage}{\textwidth}\footnotesize
+\noindent\textit{Source:} Authors' panel regressions using \texttt{linearmodels} (\texttt{PanelOLS}).
+\par\noindent\textit{Notes:} Each row reports the coefficient $\hat{\beta}$ on $\text{HighRetail}_i \times \text{Post}_t$ with stock and calendar-month fixed effects. Column (1) includes fixed effects only; Column (2) is the pre-specified preferred baseline adding pre-period log market cap, volatility, and 12-month momentum interacted with $\text{Post}_t$; Columns (1), (2), and (4) cluster standard errors two-way by stock and month (in parentheses). Column (3) reports stock-only clustered standard errors [and $p$-value in brackets]. Column (4) additionally interacts pre-period book-to-market with $\text{Post}_t$. $\hat{\beta}/\text{SD}_{\text{pre}}$ expresses the preferred effect in pre-period standard-deviation units (percentage of pre-period mean in parentheses below). $^{***}p<0.01$, $^{**}p<0.05$, $^{*}p<0.10$.
+\end{minipage}
+\end{table}

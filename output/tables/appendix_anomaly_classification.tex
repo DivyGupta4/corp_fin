@@ -1,0 +1,24 @@
+\begin{table}[htbp]
+\centering
+\caption{Appendix: Classification of Open Source Asset Pricing Predictors}
+\label{tab:anomaly_classification}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrl}
+\toprule
+Channel & OSAP \texttt{Cat.Data} & Count & Example Signals \\
+\midrule
+Information & 13F & 8 & \texttt{Activism1, Activism2, DelBreadth, IO\_ShortInterest, RIO\_Disp} \\
+Information & Accounting & 99 & \texttt{AM, AbnormalAccruals, Accruals, AccrualsBM, AdExp} \\
+Information & Analyst & 18 & \texttt{AOP, AnalystRevision, AnalystValue, ChForecastAccrual, ChNAnalyst} \\
+Information & Event & 8 & \texttt{AgeIPO, DivInit, DivOmit, DivSeason, ExchSwitch} \\
+Information & Other & 12 & \texttt{CitationsRD, CustomerMomentum, FirmAge, Governance, Herf} \\
+Price & Options & 9 & \texttt{CPVolSpread, OptionVolume1, OptionVolume2, RIVolSpread, SmileSlope} \\
+Price & Price & 45 & \texttt{AnnouncementReturn, Beta, BetaFP, BetaLiquidityPS, BetaTailRisk} \\
+Price & Trading & 13 & \texttt{BidAskSpread, DolVol, Illiquidity, ProbInformedTrading, ShareVol} \\
+\bottomrule
+\end{tabular}}
+\par\vspace{4pt}\begin{minipage}{\textwidth}\footnotesize
+\noindent\textit{Source:} Chen \& Zimmermann (2022) \texttt{SignalDoc.csv} (\texttt{1\_clear} and \texttt{2\_likely} predictors).
+\par\noindent\textit{Notes:} Full signal-level list is archived in \texttt{data/processed/osap\_signal\_classification.csv}.
+\end{minipage}
+\end{table}

@@ -1,0 +1,26 @@
+\begin{table}[htbp]
+\centering
+\caption{Descriptive Statistics by Retail-Attention Tercile (Pre vs.\ Post Nov 2022)}
+\label{tab:descriptives}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrrrr}
+\toprule
+ & \multicolumn{4}{c}{High Retail Attention (T3)} & \multicolumn{4}{c}{Low Retail Attention (T1)} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+ & \multicolumn{2}{c}{Pre (12m)} & \multicolumn{2}{c}{Post (12m)} & \multicolumn{2}{c}{Pre (12m)} & \multicolumn{2}{c}{Post (12m)} \\
+Outcome Variable & Mean & SD & Mean & SD & Mean & SD & Mean & SD \\
+\midrule
+Realised Volatility (Ann.) & 0.3916 & 0.1602 & 0.2957 & 0.1338 & 0.3096 & 0.1120 & 0.2360 & 0.0907 \\
+Idiosyncratic Vol. (FF5, Ann.) & 0.2525 & 0.1229 & 0.2259 & 0.1128 & 0.2048 & 0.0895 & 0.1834 & 0.0802 \\
+Abnormal Log Turnover & -0.0008 & 0.3136 & -0.1352 & 0.4115 & 0.0000 & 0.2060 & -0.0579 & 0.2634 \\
+Price Synchronicity (Logit $R^2$) & 0.0202 & 1.0895 & -0.7451 & 1.2177 & -0.0035 & 1.1072 & -0.8437 & 1.2738 \\
+Abnormal Return (FF5+Mom) & 0.0074 & 0.0949 & -0.0037 & 0.0797 & 0.0087 & 0.0724 & -0.0053 & 0.0658 \\
+Log(1 + Amihud Illiquidity) & 0.0001 & 0.0001 & 0.0001 & 0.0001 & 0.0001 & 0.0000 & 0.0000 & 0.0000 \\
+Monthly Return & 0.0022 & 0.1156 & 0.0039 & 0.1005 & 0.0025 & 0.0926 & 0.0043 & 0.0776 \\
+\bottomrule
+\end{tabular}}
+\par\vspace{4pt}\begin{minipage}{\textwidth}\footnotesize
+\noindent\textit{Source:} Authors' calculations from \texttt{yfinance}, SEC EDGAR XBRL, and Kenneth French Data Library.
+\par\noindent\textit{Notes:} Sample covers the symmetric $\pm 12$-month window around 30 November 2022 (Pre: Dec 2021--Nov 2022; Post: Dec 2022--Nov 2023) for point-in-time S\&P 500 stocks in the top (T3) and bottom (T1) terciles of the 2019 retail-attention composite. All continuous outcomes are winsorised at the 1st and 99th percentiles.
+\end{minipage}
+\end{table}

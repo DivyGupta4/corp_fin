@@ -1,0 +1,31 @@
+# OS & Editor
+.DS_Store
+**/.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python & Virtual Environments
+.venv/
+**/__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Large Cached Raw Data & Files Exceeding GitHub Limits (>100 MB)
+data/raw/
+data/processed/panel_daily.parquet
+
+# LaTeX Intermediate Build Artifacts
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+paper/*.log

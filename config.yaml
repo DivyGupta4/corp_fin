@@ -1,0 +1,90 @@
+# Pre-specified empirical configuration for BU-3005 Final Project
+# Fixed BEFORE inspecting regression results.
+
+project:
+  group_name: "[GROUP_NAME]"
+  course: "BU-3005"
+  authors:
+    - "Atri Tejasvi Somachi"
+    - "Divy Gupta"
+    - "Manan Singla"
+  date: "2 December 2026"
+  seed: 20261202
+
+dates:
+  sample_start: "2017-01-01"
+  sample_end: "2026-11-30"
+  event_date: "2022-11-30"         # Public release of ChatGPT
+  event_month: "2022-12"           # First full post-release month (Nov 30 is last trading day of Nov 2022)
+  pre_attention_start: "2019-01-01"
+  pre_attention_end: "2019-12-31"
+  alt_attention_start: "2021-07-01"
+  alt_attention_end: "2021-12-31"
+  secondary_milestones:
+    gpt4_release: "2023-03-14"
+    chatgpt_100m_month: "2023-02"  # Verified via Reuters/UBS report (Jan/Feb 2023)
+
+windows:
+  main_months_half: 12             # Symmetric +/- 12 months: 2021-12 to 2022-11 vs 2022-12 to 2023-11
+  robustness_months_half: [6, 18, 24]
+  stress_exclusions:
+    covid_start: "2020-03"
+    covid_end: "2020-06"
+    meme_start: "2021-01"
+    meme_end: "2021-02"
+    svb_start: "2023-03"
+    svb_end: "2023-03"
+
+universe:
+  primary: "sp500_2022_11_30"
+  extended: "sp1500_current_plus_hist"
+  min_trading_days_2019: 200
+  min_trading_days_month: 15
+  winsor_lower: 0.01
+  winsor_upper: 0.99
+  mag7_tickers: ["AAPL", "MSFT", "GOOGL", "GOOG", "AMZN", "NVDA", "META", "TSLA"]
+  excluded_sectors_tech: ["Information Technology", "Communication Services"]
+
+retail_attention:
+  n_quantiles: 3                   # Top tercile = treatment, bottom tercile = control
+  components:
+    - "neg_log_mktcap"
+    - "neg_log_price"
+    - "log_turnover"
+  robintrack_check: true
+
+part_a:
+  outcomes:
+    - "realised_vol"
+    - "ivol_ff5"
+    - "abn_turnover"
+    - "synchronicity_r2"
+    - "abn_ret_ff5m"
+    - "amihud_illiq"
+  event_study:
+    ref_rel_month: -1              # Omit k = -1 (Nov 2022)
+    min_rel_month: -12
+    max_rel_month: 12
+    bin_endpoints: true
+  placebo_nov_years: [2017, 2018, 2019, 2021]
+  randomisation_inference_n: 200
+
+part_b:
+  french_start: "1990-01"
+  rolling_windows_months: [36, 60]
+  newey_west_lags: 6
+  sup_wald_trim: 0.15
+  bai_perron_max_breaks: 3
+  randomisation_inference_n: 500
+
+data_sources:
+  sp500_hist_url: "https://raw.githubusercontent.com/fja05680/sp500/master/sp500_ticker_start_end.csv"
+  sp500_comp_url: "https://raw.githubusercontent.com/fja05680/sp500/master/S%26P%20500%20Historical%20Components%20%26%20Changes(12-30-2023).csv"
+  sec_user_agent: "BU3005CorporateFinanceProject/1.0 (divy.gupta@ashoka.edu.in)"
+  fred_base_url: "https://fred.stlouisfed.org/graph/fredgraph.csv?id="
+  fred_series:
+    - "VIXCLS"
+    - "DGS10"
+    - "DFF"
+    - "DGS2"
+    - "T10Y2Y"

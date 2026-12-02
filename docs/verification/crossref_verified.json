@@ -1,0 +1,312 @@
+{
+  "barber2000trading": {
+    "doi": "10.1111/0022-1082.00226",
+    "authors": "Barber, Brad M. and Odean, Terrance",
+    "year": "2000",
+    "title": "Trading Is Hazardous to Your Wealth: The Common Stock Investment Performance of Individual Investors",
+    "journal": "The Journal of Finance",
+    "volume": "55",
+    "issue": "2",
+    "pages": "773-806"
+  },
+  "pelster2024can": {
+    "doi": "10.1016/j.frl.2023.104786",
+    "authors": "Pelster, Matthias and Val, Joel",
+    "year": "2024",
+    "title": "Can ChatGPT assist in picking stocks?",
+    "journal": "Finance Research Letters",
+    "volume": "59",
+    "issue": "",
+    "pages": "104786"
+  },
+  "ko2024can": {
+    "doi": "10.1016/j.frl.2024.105433",
+    "authors": "Ko, Hyungjin and Lee, Jaewook",
+    "year": "2024",
+    "title": "Can ChatGPT improve investment decisions? From a portfolio management perspective",
+    "journal": "Finance Research Letters",
+    "volume": "64",
+    "issue": "",
+    "pages": "105433"
+  },
+  "oehler2024does": {
+    "doi": "10.1016/j.frl.2023.104898",
+    "authors": "Oehler, Andreas and Horn, Matthias",
+    "year": "2024",
+    "title": "Does ChatGPT provide better advice than robo-advisors?",
+    "journal": "Finance Research Letters",
+    "volume": "60",
+    "issue": "",
+    "pages": "104898"
+  },
+  "lakonishok1992impact": {
+    "doi": "10.1016/0304-405x(92)90023-q",
+    "authors": "Lakonishok, Josef and Shleifer, Andrei and Vishny, Robert W.",
+    "year": "1992",
+    "title": "The impact of institutional trading on stock prices",
+    "journal": "Journal of Financial Economics",
+    "volume": "32",
+    "issue": "1",
+    "pages": "23-43"
+  },
+  "hong1999unified": {
+    "doi": "10.1111/0022-1082.00184",
+    "authors": "Hong, Harrison and Stein, Jeremy C.",
+    "year": "1999",
+    "title": "A Unified Theory of Underreaction, Momentum Trading, and Overreaction in Asset Markets",
+    "journal": "The Journal of Finance",
+    "volume": "54",
+    "issue": "6",
+    "pages": "2143-2184"
+  },
+  "croom2026interactivity": {
+    "doi": "10.1111/1475-679x.70017",
+    "authors": "Croom, Joe",
+    "year": "2026",
+    "title": "Interactivity and Illusions of Ability: How Using Generative AI Affects Investor Judgments",
+    "journal": "Journal of Accounting Research",
+    "volume": "64",
+    "issue": "2",
+    "pages": "681-719"
+  },
+  "fischer2018deep": {
+    "doi": "10.1016/j.ejor.2017.11.054",
+    "authors": "Fischer, Thomas and Krauss, Christopher",
+    "year": "2018",
+    "title": "Deep learning with long short-term memory networks for financial market predictions",
+    "journal": "European Journal of Operational Research",
+    "volume": "270",
+    "issue": "2",
+    "pages": "654-669"
+  },
+  "gu2020empirical": {
+    "doi": "10.1093/rfs/hhaa009",
+    "authors": "Gu, Shihao and Kelly, Bryan and Xiu, Dacheng",
+    "year": "2020",
+    "title": "Empirical Asset Pricing via Machine Learning",
+    "journal": "The Review of Financial Studies",
+    "volume": "33",
+    "issue": "5",
+    "pages": "2223-2273"
+  },
+  "krauss2017deep": {
+    "doi": "10.1016/j.ejor.2016.10.031",
+    "authors": "Krauss, Christopher and Do, Xuan Anh and Huck, Nicolas",
+    "year": "2017",
+    "title": "Deep neural networks, gradient-boosted trees, random forests: Statistical arbitrage on the S&amp;P 500",
+    "journal": "European Journal of Operational Research",
+    "volume": "259",
+    "issue": "2",
+    "pages": "689-702"
+  },
+  "bollen2011twitter": {
+    "doi": "10.1016/j.jocs.2010.12.007",
+    "authors": "Bollen, Johan and Mao, Huina and Zeng, Xiaojun",
+    "year": "2011",
+    "title": "Twitter mood predicts the stock market",
+    "journal": "Journal of Computational Science",
+    "volume": "2",
+    "issue": "1",
+    "pages": "1-8"
+  },
+  "mclean2016does": {
+    "doi": "10.1111/jofi.12365",
+    "authors": "MCLEAN, R. DAVID and PONTIFF, JEFFREY",
+    "year": "2016",
+    "title": "Does Academic Research Destroy Stock Return Predictability?",
+    "journal": "The Journal of Finance",
+    "volume": "71",
+    "issue": "1",
+    "pages": "5-32"
+  },
+  "chen2022open": {
+    "doi": "10.1561/104.00000112",
+    "authors": "Y. Chen, Andrew and Zimmermann, Tom",
+    "year": "2022",
+    "title": "Open Source Cross-Sectional Asset Pricing",
+    "journal": "Critical Finance Review",
+    "volume": "11",
+    "issue": "2",
+    "pages": "207-264"
+  },
+  "fama1993common": {
+    "doi": "10.1016/0304-405x(93)90023-5",
+    "authors": "Fama, Eugene F. and French, Kenneth R.",
+    "year": "1993",
+    "title": "Common risk factors in the returns on stocks and bonds",
+    "journal": "Journal of Financial Economics",
+    "volume": "33",
+    "issue": "1",
+    "pages": "3-56"
+  },
+  "fama2015five": {
+    "doi": "10.1016/j.jfineco.2014.10.010",
+    "authors": "Fama, Eugene F. and French, Kenneth R.",
+    "year": "2015",
+    "title": "A five-factor asset pricing model",
+    "journal": "Journal of Financial Economics",
+    "volume": "116",
+    "issue": "1",
+    "pages": "1-22"
+  },
+  "carhart1997persistence": {
+    "doi": "10.1111/j.1540-6261.1997.tb03808.x",
+    "authors": "Carhart, Mark M.",
+    "year": "1997",
+    "title": "On Persistence in Mutual Fund Performance",
+    "journal": "The Journal of Finance",
+    "volume": "52",
+    "issue": "1",
+    "pages": "57-82"
+  },
+  "morck2000information": {
+    "doi": "10.1016/s0304-405x(00)00071-4",
+    "authors": "Morck, Randall and Yeung, Bernard and Yu, Wayne",
+    "year": "2000",
+    "title": "The information content of stock markets: why do emerging markets have synchronous stock price movements?",
+    "journal": "Journal of Financial Economics",
+    "volume": "58",
+    "issue": "1-2",
+    "pages": "215-260"
+  },
+  "barberis2005comovement": {
+    "doi": "10.1016/j.jfineco.2004.04.003",
+    "authors": "Barberis, Nicholas and Shleifer, Andrei and Wurgler, Jeffrey",
+    "year": "2005",
+    "title": "Comovement",
+    "journal": "Journal of Financial Economics",
+    "volume": "75",
+    "issue": "2",
+    "pages": "283-317"
+  },
+  "barber2008all": {
+    "doi": "10.1093/rfs/hhm079",
+    "authors": "Barber, Brad M. and Odean, Terrance",
+    "year": "2008",
+    "title": "All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors",
+    "journal": "Review of Financial Studies",
+    "volume": "21",
+    "issue": "2",
+    "pages": "785-818"
+  },
+  "da2011search": {
+    "doi": "10.1111/j.1540-6261.2011.01679.x",
+    "authors": "DA, ZHI and ENGELBERG, JOSEPH and GAO, PENGJIE",
+    "year": "2011",
+    "title": "In Search of Attention",
+    "journal": "The Journal of Finance",
+    "volume": "66",
+    "issue": "5",
+    "pages": "1461-1499"
+  },
+  "barber2022attention": {
+    "doi": "10.1111/jofi.13183",
+    "authors": "BARBER, BRAD M. and HUANG, XING and ODEAN, TERRANCE and SCHWARZ, CHRISTOPHER",
+    "year": "2022",
+    "title": "Attention\u2010Induced Trading and Returns: Evidence from Robinhood Users",
+    "journal": "The Journal of Finance",
+    "volume": "77",
+    "issue": "6",
+    "pages": "3141-3190"
+  },
+  "welch2022wisdom": {
+    "doi": "10.1111/jofi.13128",
+    "authors": "WELCH, IVO",
+    "year": "2022",
+    "title": "The Wisdom of the Robinhood Crowd",
+    "journal": "The Journal of Finance",
+    "volume": "77",
+    "issue": "3",
+    "pages": "1489-1527"
+  },
+  "eaton2022retail": {
+    "doi": "10.1016/j.jfineco.2022.08.002",
+    "authors": "Eaton, Gregory W. and Green, T. Clifton and Roseman, Brian S. and Wu, Yanbin",
+    "year": "2022",
+    "title": "Retail trader sophistication and stock market quality: Evidence from brokerage outages",
+    "journal": "Journal of Financial Economics",
+    "volume": "146",
+    "issue": "2",
+    "pages": "502-528"
+  },
+  "stein2009sophisticated": {
+    "doi": "10.1111/j.1540-6261.2009.01472.x",
+    "authors": "STEIN, JEREMY C.",
+    "year": "2009",
+    "title": "Presidential Address: Sophisticated Investors and Market Efficiency",
+    "journal": "The Journal of Finance",
+    "volume": "64",
+    "issue": "4",
+    "pages": "1517-1548"
+  },
+  "lou2022comomentum": {
+    "doi": "10.1093/rfs/hhab117",
+    "authors": "Lou, Dong and Polk, Christopher",
+    "year": "2022",
+    "title": "Comomentum: Inferring Arbitrage Activity from Return Correlations",
+    "journal": "The Review of Financial Studies",
+    "volume": "35",
+    "issue": "7",
+    "pages": "3272-3302"
+  },
+  "lopezlira2026can": {
+    "doi": "10.1016/j.jfineco.2026.104335",
+    "authors": "Lopez-Lira, Alejandro and Tang, Yuehua",
+    "year": "2026",
+    "title": "Can ChatGPT forecast stock price movements? Return predictability and large language models",
+    "journal": "Journal of Financial Economics",
+    "volume": "184",
+    "issue": "",
+    "pages": "104335"
+  },
+  "eisfeldt2026generative": {
+    "doi": "10.1111/jofi.70089",
+    "authors": "EISFELDT, ANDREA L. and SCHUBERT, GREGOR and ZHANG, MIAO BEN and TASKA, BLEDI",
+    "year": "2026",
+    "title": "Generative AI and Firm Values",
+    "journal": "The Journal of Finance",
+    "volume": "81",
+    "issue": "6",
+    "pages": "3219-3274"
+  },
+  "andrews1993tests": {
+    "doi": "10.2307/2951764",
+    "authors": "Andrews, Donald W. K.",
+    "year": "1993",
+    "title": "Tests for Parameter Instability and Structural Change With Unknown Change Point",
+    "journal": "Econometrica",
+    "volume": "61",
+    "issue": "4",
+    "pages": "821"
+  },
+  "bai1998estimating": {
+    "doi": "10.2307/2998540",
+    "authors": "Bai, Jushan and Perron, Pierre",
+    "year": "1998",
+    "title": "Estimating and Testing Linear Models with Multiple Structural Changes",
+    "journal": "Econometrica",
+    "volume": "66",
+    "issue": "1",
+    "pages": "47"
+  },
+  "bai2003computation": {
+    "doi": "10.1002/jae.659",
+    "authors": "Bai, Jushan and Perron, Pierre",
+    "year": "2003",
+    "title": "Computation and analysis of multiple structural change models",
+    "journal": "Journal of Applied Econometrics",
+    "volume": "18",
+    "issue": "1",
+    "pages": "1-22"
+  },
+  "newey1987simple": {
+    "doi": "10.2307/1913610",
+    "authors": "Newey, Whitney K. and West, Kenneth D.",
+    "year": "1987",
+    "title": "A Simple, Positive Semi-Definite, Heteroskedasticity and Autocorrelation Consistent Covariance Matrix",
+    "journal": "Econometrica",
+    "volume": "55",
+    "issue": "3",
+    "pages": "703"
+  }
+}

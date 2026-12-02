@@ -1,0 +1,28 @@
+\begin{table}[htbp]
+\centering
+\caption{Sample Construction and Exclusion Log}
+\label{tab:sample_construction}
+\begin{tabular}{lr}
+\toprule
+Filtering Step & Number of Firms \\
+\midrule
+Point-in-time S\&P 500 constituents on 30 Nov 2022 & 503 \\
+\quad Less: secondary dual-class shares (GOOG, FOXA, NWSA) & $-$3 \\
+Primary S\&P 500 common-stock universe & 500 \\
+\quad Less: missing or delisted in \texttt{yfinance} & $-$24 \\
+S\&P 500 firms with daily price/volume data & 476 \\
+\quad Less: insufficient 2019 SEC EDGAR shares or $<200$ trading days & $-$42 \\
+S\&P 500 firms with 2019 retail-attention composite & 434 \\
+\quad Treatment group: Top tercile (High Retail Attention, T3) & 145 \\
+\quad Control group: Bottom tercile (Low Retail Attention, T1) & 145 \\
+\quad Excluded middle tercile (T2) in baseline DiD & 144 \\
+\midrule
+Extended S\&P 1500 universe (PIT S\&P 500 + current S\&P 400/600) & 1,538 \\
+Extended S\&P 1500 firms with 2019 retail-attention proxy & 1,207 \\
+\bottomrule
+\end{tabular}
+\par\vspace{4pt}\begin{minipage}{\textwidth}\footnotesize
+\noindent\textit{Source:} Historical S\&P 500 constituent intervals (\texttt{fja05680/sp500}), Wikipedia S\&P 400/600 tables, \texttt{yfinance}, and SEC EDGAR XBRL \texttt{companyfacts}.
+\par\noindent\textit{Notes:} The primary sample locks index membership as of 30 November 2022 to prevent post-event survivorship and look-ahead bias. The extended S\&P 1500 sample supplements point-in-time S\&P 500 firms with current S\&P MidCap 400 and SmallCap 600 lists and is used strictly as a breadth robustness check.
+\end{minipage}
+\end{table}

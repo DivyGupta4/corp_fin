@@ -1,0 +1,7 @@
+2026-12-02 16:12:33,632 | INFO | Using cached sp500_ticker_start_end.csv
+2026-12-02 16:12:33,632 | INFO | Using cached sp500_historical_components.csv
+2026-12-02 16:12:33,659 | INFO | Point-in-time S&P 500 tickers on 2022-11-30 from start_end: 503
+2026-12-02 16:12:33,660 | INFO | Using cached wiki_sp500.html
+2026-12-02 16:12:33,698 | INFO | Using cached wiki_sp400.html
+2026-12-02 16:12:33,799 | INFO | Using cached wiki_sp600.html
+2026-12-02 16:12:33,957 | INFO | Universe summary: {"universe_source": "fja05680/sp500 sp500_ticker_start_end.csv as of 2022-11-30", "sp500_pit_raw_count": 503, "sp500_secondary_share_class_excluded": 3, "sp500_after_dual_class": 500, "sp1500_total_raw_count": 1538, "sp400_added": 388, "sp600_added": 572}

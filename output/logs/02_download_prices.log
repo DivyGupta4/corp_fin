@@ -1,0 +1,3 @@
+2026-12-02 16:12:34,915 | INFO | Loading cached /Users/divygupta/Desktop/SEM5/Corp_Fin/project/data/raw/prices_daily.parquet
+2026-12-02 16:12:35,119 | INFO | Loading cached /Users/divygupta/Desktop/SEM5/Corp_Fin/project/data/raw/index_etfs_daily.parquet
+2026-12-02 16:12:35,366 | INFO | S&P 500 PIT (ex-dual class): total=500, missing_yf=24, ended_before_2023_11_30=0

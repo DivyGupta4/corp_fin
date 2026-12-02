@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+\centering
+\caption{Dynamic Event-Study Joint Pre-Trend and Post-Event Wald Tests}
+\label{tab:event_study}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccccccc}
+\toprule
+Outcome & $k=-6$ & $k=-3$ & $k=0$ (Dec 22) & $k=+6$ & Pre-Trend $\chi^2$ & Pre $p$-val & Post $\chi^2$ ($p$-val) \\
+\midrule
+Realised Volatility (Ann.) & 0.0049 (0.0159) & -0.0150 (0.0182) & 0.0035 (0.0160) & -0.0049 (0.0182) & 29.90 & 0.0016 & 12.53 (0.4849) \\
+Idiosyncratic Vol. (FF5, Ann.) & -0.0084 (0.0139) & -0.0027 (0.0163) & 0.0079 (0.0153) & -0.0060 (0.0159) & 20.82 & 0.0353 & 9.59 (0.7274) \\
+Abnormal Log Turnover & 0.1294** (0.0506) & 0.0819** (0.0346) & -0.0110 (0.0438) & -0.0466 (0.0511) & 17.10 & 0.1049 & 22.73 (0.0450) \\
+Price Synchronicity (Logit $R^2$) & -0.0114 (0.1415) & -0.1247 (0.1333) & -0.3273** (0.1487) & -0.2553 (0.1780) & 20.23 & 0.0422 & 33.06 (0.0017) \\
+Abnormal Return (FF5+Mom) & -0.0460*** (0.0159) & -0.0152 (0.0133) & -0.0164 (0.0111) & -0.0049 (0.0141) & 36.90 & 0.0001 & 21.45 (0.0645) \\
+Log(1 + Amihud Illiquidity) & 0.0000 (0.0000) & 0.0000 (0.0000) & -0.0000 (0.0000) & -0.0000 (0.0000) & 31.93 & 0.0008 & 46.46 (0.0000) \\
+\bottomrule
+\end{tabular}}
+\par\vspace{4pt}\begin{minipage}{\textwidth}\footnotesize
+\noindent\textit{Source:} Authors' dynamic event-study regressions on the $[-18, +18]$-month window (endpoints binned at $k \le -12$ and $k \ge +12$; $k=-1$, Nov 2022, omitted).
+\par\noindent\textit{Notes:} Standard errors in parentheses are clustered two-way by stock and month. Pre-Trend $\chi^2$ tests the joint null $H_0: \beta_{-12}=\dots=\beta_{-2}=0$ (11 d.f.); Post $\chi^2$ tests $H_0: \beta_{0}=\dots=\beta_{+12}=0$ (13 d.f.). $^{***}p<0.01$, $^{**}p<0.05$, $^{*}p<0.10$.
+\end{minipage}
+\end{table}

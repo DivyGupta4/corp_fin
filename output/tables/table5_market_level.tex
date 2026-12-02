@@ -1,0 +1,36 @@
+\begin{table}[htbp]
+\centering
+\caption{Market-Level and Group-Gap Interrupted Time-Series Regressions (2017--2026)}
+\label{tab:market_level}
+\small
+\begin{tabular}{lccccc}
+\toprule
+ & (1) Pairwise & (2) Corr.\ Gap & (3) Return & (4) Disp.\ Gap & (5) Mean \\
+Regressor & Corr.\ (All) & (High $-$ Low) & Disp.\ (All) & (High $-$ Low) & Real.\ Vol. \\
+\midrule
+Post (Dec 2022+) & -0.1118*** & 0.0590*** & 0.0059 & 0.0016 & 0.0068 \\
+ & (0.0342) & (0.0205) & (0.0047) & (0.0058) & (0.0270) \\
+Time Trend & 0.0003 & 0.0011*** & -0.0002** & -0.0003*** & -0.0014*** \\
+ & (0.0005) & (0.0003) & (0.0001) & (0.0001) & (0.0004) \\
+Post $\times$ Rel.\ Month & -0.0050*** & -0.0029*** & 0.0015*** & 0.0015*** & 0.0036*** \\
+ & (0.0010) & (0.0006) & (0.0003) & (0.0002) & (0.0009) \\
+VIX Index & 0.0166*** & -0.0009 & 0.0013*** & 0.0005** & 0.0160*** \\
+ & (0.0028) & (0.0009) & (0.0003) & (0.0002) & (0.0016) \\
+10Y Treasury Yield & 0.0312** & -0.0056 & -0.0028 & -0.0061** & -0.0082 \\
+ & (0.0151) & (0.0077) & (0.0022) & (0.0026) & (0.0117) \\
+Effective Fed Funds & 0.0387** & -0.0024 & -0.0049 & -0.0026 & 0.0128 \\
+ & (0.0153) & (0.0064) & (0.0031) & (0.0030) & (0.0132) \\
+2s10s Term Spread & 0.0402 & 0.0238* & -0.0143** & -0.0148*** & -0.0028 \\
+ & (0.0318) & (0.0126) & (0.0066) & (0.0049) & (0.0202) \\
+Market Excess Ret. & -0.4779*** & 0.1299* & 0.1075*** & 0.0835*** & 0.0364 \\
+ & (0.1742) & (0.0695) & (0.0292) & (0.0215) & (0.1191) \\
+\midrule
+Observations (Months) & 117 & 117 & 117 & 117 & 117 \\
+Adjusted / $R^2$ & 0.707 & 0.332 & 0.625 & 0.269 & 0.865 \\
+\bottomrule
+\end{tabular}
+\par\vspace{4pt}\begin{minipage}{\textwidth}\footnotesize
+\noindent\textit{Source:} Authors' monthly time-series regressions combining S\&P 500 daily/monthly panels with FRED macro series (\texttt{VIXCLS}, \texttt{DGS10}, \texttt{DFF}, \texttt{T10Y2Y}) and Kenneth French \texttt{Mkt-RF}.
+\par\noindent\textit{Notes:} Newey--West HAC standard errors with 6 lags in parentheses. $^{***}p<0.01$, $^{**}p<0.05$, $^{*}p<0.10$.
+\end{minipage}
+\end{table}

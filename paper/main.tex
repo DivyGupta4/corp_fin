@@ -1,0 +1,110 @@
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{setspace}
+\doublespacing
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{threeparttable}
+\usepackage[hidelinks]{hyperref}
+\usepackage[authordate,backend=bibtex,natbib=true]{biblatex-chicago}
+\emergencystretch=1.5em
+
+\addbibresource{references.bib}
+
+% Auto-generated macro definitions from analysis pipeline
+\IfFileExists{../output/numbers.tex}{\input{../output/numbers.tex}}{}
+
+\captionsetup{
+  font=small,
+  labelfont=bf,
+  singlelinecheck=false
+}
+
+\begin{document}
+
+\begin{titlepage}
+\centering
+\vspace*{3cm}
+{\LARGE\bfseries Generative AI, Retail Attention, and Stock-Market Outcomes:\\[0.4em]
+Evidence on Trading Convergence and Factor Return Compression\par}
+\vspace{1.8cm}
+{\large Corporate Finance (BU-3005) --- Final Research Paper\par}
+\vspace{0.8cm}
+{\large Track: Empirical Research\par}
+\vspace{1.8cm}
+{\large
+Atri Tejasvi Somachi \quad $\cdot$ \quad Divy Gupta \quad $\cdot$ \quad Manan Singla\par}
+\vspace{0.5cm}
+{\normalsize Group: \texttt{[GROUP\_NAME]}\par}
+\vspace{1.5cm}
+{\large 2 December 2026\par}
+\vfill
+\thispagestyle{empty}
+\end{titlepage}
+
+\clearpage
+\thispagestyle{empty}
+\begin{center}
+{\large\bfseries Abstract}
+\end{center}
+\vspace{0.5cm}
+\noindent\singlespacing
+\input{sections/00_abstract}
+\clearpage
+
+\doublespacing
+\setcounter{page}{1}
+
+\section{Introduction}
+\label{sec:intro}
+\input{sections/01_introduction}
+
+\section{Literature Review}
+\label{sec:lit}
+\input{sections/02_literature}
+
+\section{Conceptual Framework}
+\label{sec:framework}
+\input{sections/03_framework}
+
+\section{Data and Methodology}
+\label{sec:data}
+\input{sections/04_data_methodology}
+
+\section{Results}
+\label{sec:results}
+\input{sections/05_results}
+
+\section{Robustness and Alternative Explanations}
+\label{sec:robust}
+\input{sections/06_robustness}
+
+\section{Discussion and Implications}
+\label{sec:discuss}
+\input{sections/07_discussion}
+
+\section{Conclusion}
+\label{sec:concl}
+\input{sections/08_conclusion}
+
+\clearpage
+\singlespacing
+\printbibliography[title={References}]
+
+\clearpage
+\appendix
+\doublespacing
+\input{sections/09_appendices}
+
+\end{document}

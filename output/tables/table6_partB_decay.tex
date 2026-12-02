@@ -1,0 +1,31 @@
+\begin{table}[htbp]
+\centering
+\caption{Part B: Strategy Return Decay, Statistical Power, and Unknown-Break Tests (1990--2026)}
+\label{tab:partB_decay}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccccccc}
+\toprule
+Strategy & Pre Mean & Post Mean & Post Coef.\ & Post+Macro & 80\% MDE & sup-Wald & BP Break \\
+ & (\%/mo) & (\%/mo) & (\%/yr) & (\%/yr) & (\%/yr) & (Break Date) & Date \\
+\midrule
+Value (HML) & 0.18 & -0.05 & -0.05 & -9.80 & 23.88 & 5.88 (2007-01) & 2020-10 \\
+Size (SMB) & 0.13 & -0.43 & -6.04 & 8.17 & 15.13 & 12.50 (1999-04) & 1999-04 \\
+Profitability (RMW) & 0.38 & -0.30 & -7.64 & -20.04** & 13.79 & 4.11 (2000-04) & 2000-03 \\
+Investment (CMA) & 0.24 & -0.43 & -7.70* & -14.03 & 13.07 & 5.29 (2000-01) & 2000-01 \\
+Momentum (UMD) & 0.48 & 0.26 & 5.32 & -27.56** & 23.23 & 4.86 (2002-10) & 2002-10 \\
+Short-Term Reversal & 0.22 & -0.67 & -10.38* & 5.73 & 17.48 & 3.69 (1996-08) & 2001-01 \\
+Long-Term Reversal & 0.22 & -0.27 & -1.04 & -1.82 & 19.48 & 7.12 (2004-02) & 2020-04 \\
+Momentum (D10-D1) & 0.86 & 1.11 & 16.33 & -51.77** & 49.33 & 4.64 (2002-10) & 2002-10 \\
+Small-Cap Momentum & 0.66 & 0.54 & 9.60 & -33.43*** & 20.21 & 8.44 (2002-10) & 2002-10 \\
+Large-Cap Momentum & 0.31 & -0.02 & 1.04 & -21.74 & 29.62 & 2.22 (2008-12) & 2008-12 \\
+OSAP All Anomalies (EW) & 0.50 & 0.17 & -0.20 & -4.80* & 4.41 & 16.32 (2002-07) & 2002-10 \\
+OSAP Info-Intensive (EW) & 0.45 & 0.24 & 0.26 & -3.19 & 4.86 & 15.03 (2002-10) & 2002-10 \\
+OSAP Price/Technical (EW) & 0.59 & 0.00 & -1.30 & -8.36** & 5.56 & 11.60 (2002-07) & 2002-10 \\
+OSAP Info minus Price & -0.14 & 0.24 & 1.56 & 5.17 & 5.50 & 3.39 (2009-04) & 2009-03 \\
+\bottomrule
+\end{tabular}}
+\par\vspace{4pt}\begin{minipage}{\textwidth}\footnotesize
+\noindent\textit{Source:} Kenneth French Data Library (1990--2026) and Open Source Asset Pricing (Chen \& Zimmermann 2022, 1990--Dec 2025).
+\par\noindent\textit{Notes:} Post Coef.\ is the annualised coefficient ($12 \times \hat{b}$) on $\text{Post}_t$ ($\ge$ Dec 2022) controlling for a linear time trend; Post+Macro adds VIX, 10Y yield, and Fed funds rate. Standard errors are Newey--West HAC (6 lags). 80\% MDE reports the minimum detectable annualised shift at 80\% power ($2.802 \times \text{SE} \times 12$). sup-Wald is the Andrews (1993) maximum Wald statistic (15\% trimming; 5\% critical value $= 8.85$); BP Break is the Bai--Perron (1998) single-break date. $^{***}p<0.01$, $^{**}p<0.05$, $^{*}p<0.10$.
+\end{minipage}
+\end{table}

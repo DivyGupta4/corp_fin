@@ -1,0 +1,18 @@
+{
+  "universe_source": "fja05680/sp500 sp500_ticker_start_end.csv as of 2022-11-30",
+  "sp500_pit_raw_count": 503,
+  "sp500_secondary_share_class_excluded": 3,
+  "sp500_after_dual_class": 500,
+  "sp1500_total_raw_count": 1538,
+  "sp400_added": 388,
+  "sp600_added": 572,
+  "sp500_missing_yfinance": 24,
+  "sp500_with_yfinance_data": 476,
+  "sp500_ended_before_2023_11_30": 0,
+  "sp1500_with_yfinance_data": 1504,
+  "sp500_with_2019_attention_proxy": 434,
+  "sp500_high_retail_tercile": 145,
+  "sp500_low_retail_tercile": 145,
+  "sp500_middle_tercile": 144,
+  "sp1500_with_2019_attention_proxy": 1207
+}

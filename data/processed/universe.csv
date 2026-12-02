@@ -1,0 +1,1539 @@
+ticker,yf_ticker,in_sp500_pit,company,gics_sector,gics_subindustry,cik,is_secondary_share_class,wiki_index
+A,A,True,Agilent Technologies,Health Care,Life Sciences Tools & Services,0001090872,False,
+AAL,AAL,True,American Airlines Group,Industrials,Passenger Airlines,,False,
+AAP,AAP,True,"Advance Auto Parts, Inc.",Consumer Discretionary,Automotive Retail,0001158449,False,
+AAPL,AAPL,True,Apple Inc.,Information Technology,"Technology Hardware, Storage & Peripherals",0000320193,False,
+ABBV,ABBV,True,AbbVie,Health Care,Biotechnology,0001551152,False,
+ABC,COR,True,,,,,False,
+ABMD,ABMD,True,,,,,False,
+ABT,ABT,True,Abbott Laboratories,Health Care,Health Care Equipment,0000001800,False,
+ACGL,ACGL,True,Arch Capital Group,Financials,Property & Casualty Insurance,0000947484,False,
+ACN,ACN,True,Accenture,Information Technology,IT Consulting & Other Services,0001467373,False,
+ADBE,ADBE,True,Adobe Inc.,Information Technology,Application Software,0000796343,False,
+ADI,ADI,True,Analog Devices,Information Technology,Semiconductors,0000006281,False,
+ADM,ADM,True,Archer Daniels Midland,Consumer Staples,Agricultural Products & Services,0000007084,False,
+ADP,ADP,True,Automatic Data Processing,Industrials,Human Resource & Employment Services,0000008670,False,
+ADSK,ADSK,True,Autodesk,Information Technology,Application Software,0000769397,False,
+AEE,AEE,True,Ameren,Utilities,Multi-Utilities,0001002910,False,
+AEP,AEP,True,American Electric Power,Utilities,Electric Utilities,0000004904,False,
+AES,AES,True,AES Corporation,Utilities,Independent Power Producers & Energy Traders,0000874761,False,
+AFL,AFL,True,Aflac,Financials,Life & Health Insurance,0000004977,False,
+AIG,AIG,True,American International Group,Financials,Multi-line Insurance,0000005272,False,
+AIZ,AIZ,True,Assurant,Financials,Multi-line Insurance,0001267238,False,
+AJG,AJG,True,Arthur J. Gallagher & Co.,Financials,Insurance Brokers,0000354190,False,
+AKAM,AKAM,True,Akamai Technologies,Information Technology,Internet Services & Infrastructure,0001086222,False,
+ALB,ALB,True,Albemarle Corporation,Materials,Specialty Chemicals,0000915913,False,
+ALGN,ALGN,True,Align Technology,Health Care,Health Care Supplies,0001097149,False,
+ALK,ALK,True,Alaska Air Group,Industrials,Passenger Airlines,,False,
+ALL,ALL,True,Allstate,Financials,Property & Casualty Insurance,0000899051,False,
+ALLE,ALLE,True,Allegion,Industrials,Building Products,0001579241,False,
+AMAT,AMAT,True,Applied Materials,Information Technology,Semiconductor Materials & Equipment,0000006951,False,
+AMCR,AMCR,True,Amcor,Materials,Paper & Plastic Packaging Products & Materials,0001748790,False,
+AMD,AMD,True,Advanced Micro Devices,Information Technology,Semiconductors,0000002488,False,
+AME,AME,True,Ametek,Industrials,Electrical Components & Equipment,0001037868,False,
+AMGN,AMGN,True,Amgen,Health Care,Biotechnology,0000318154,False,
+AMP,AMP,True,Ameriprise Financial,Financials,Asset Management & Custody Banks,0000820027,False,
+AMT,AMT,True,American Tower,Real Estate,Telecom Tower REITs,0001053507,False,
+AMZN,AMZN,True,Amazon,Consumer Discretionary,Broadline Retail,0001018724,False,
+ANET,ANET,True,Arista Networks,Information Technology,Communications Equipment,0001596532,False,
+ANSS,ANSS,True,,,,,False,
+AON,AON,True,Aon plc,Financials,Insurance Brokers,0000315293,False,
+AOS,AOS,True,A. O. Smith,Industrials,Building Products,0000091142,False,
+APA,APA,True,APA Corporation,Energy,Oil & Gas Exploration & Production,0001841666,False,
+APD,APD,True,Air Products,Materials,Industrial Gases,0000002969,False,
+APH,APH,True,Amphenol,Information Technology,Electronic Components,0000820313,False,
+APTV,APTV,True,Aptiv,Consumer Discretionary,Automotive Parts & Equipment,0001521332,False,
+ARE,ARE,True,Alexandria Real Estate Equities,Real Estate,Office REITs,0001035443,False,
+ATO,ATO,True,Atmos Energy,Utilities,Gas Utilities,0000731802,False,
+ATVI,ATVI,True,,,,,False,
+AVB,AVB,True,,,,,False,
+AVGO,AVGO,True,Broadcom,Information Technology,Semiconductors,0001730168,False,
+AVY,AVY,True,Avery Dennison,Materials,Paper & Plastic Packaging Products & Materials,0000008818,False,
+AWK,AWK,True,American Water Works,Utilities,Water Utilities,0001410636,False,
+AXP,AXP,True,American Express,Financials,Consumer Finance,0000004962,False,
+AZO,AZO,True,AutoZone,Consumer Discretionary,Automotive Retail,0000866787,False,
+BA,BA,True,Boeing,Industrials,Aerospace & Defense,0000012927,False,
+BAC,BAC,True,Bank of America,Financials,Diversified Banks,0000070858,False,
+BALL,BALL,True,Ball Corporation,Materials,"Metal, Glass & Plastic Containers",0000009389,False,
+BAX,BAX,True,Baxter International,Health Care,Health Care Equipment,0000010456,False,
+BBWI,BBWI,True,"Bath & Body Works, Inc.",Consumer Discretionary,Other Specialty Retail,,False,
+BBY,BBY,True,Best Buy,Consumer Discretionary,Computer & Electronics Retail,0000764478,False,
+BDX,BDX,True,Becton Dickinson,Health Care,Health Care Equipment,0000010795,False,
+BEN,BEN,True,Franklin Resources,Financials,Asset Management & Custody Banks,0000038777,False,
+BF.B,BF-B,True,Brown–Forman,Consumer Staples,Distillers & Vintners,0000014693,False,
+BIIB,BIIB,True,Biogen,Health Care,Biotechnology,0000875045,False,
+BIO,BIO,True,Bio-Rad Laboratories,Health Care,Life Sciences Tools & Services,,False,
+BK,BK,True,,,,,False,
+BKNG,BKNG,True,Booking Holdings,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",0001075531,False,
+BKR,BKR,True,Baker Hughes,Energy,Oil & Gas Equipment & Services,0001701605,False,
+BLK,BLK,True,BlackRock,Financials,Asset Management & Custody Banks,0002012383,False,
+BMY,BMY,True,Bristol Myers Squibb,Health Care,Pharmaceuticals,0000014272,False,
+BR,BR,True,Broadridge Financial Solutions,Industrials,Data Processing & Outsourced Services,0001383312,False,
+BRK.B,BRK-B,True,Berkshire Hathaway,Financials,Multi-Sector Holdings,0001067983,False,
+BRO,BRO,True,Brown & Brown,Financials,Insurance Brokers,0000079282,False,
+BSX,BSX,True,Boston Scientific,Health Care,Health Care Equipment,0000885725,False,
+BWA,BWA,True,BorgWarner,Consumer Discretionary,Automotive Parts & Equipment,,False,
+BXP,BXP,True,"BXP, Inc.",Real Estate,Office REITs,0001037540,False,
+C,C,True,Citigroup,Financials,Diversified Banks,0000831001,False,
+CAG,CAG,True,Conagra Brands,Consumer Staples,Packaged Foods & Meats,0000023217,False,
+CAH,CAH,True,Cardinal Health,Health Care,Health Care Distributors,0000721371,False,
+CARR,CARR,True,Carrier Global,Industrials,Building Products,0001783180,False,
+CAT,CAT,True,Caterpillar Inc.,Industrials,Construction Machinery & Heavy Transportation Equipment,0000018230,False,
+CB,CB,True,Chubb Limited,Financials,Property & Casualty Insurance,0000896159,False,
+CBOE,CBOE,True,Cboe Global Markets,Financials,Financial Exchanges & Data,0001374310,False,
+CBRE,CBRE,True,CBRE Group,Real Estate,Real Estate Services,0001138118,False,
+CCI,CCI,True,Crown Castle,Real Estate,Telecom Tower REITs,0001051470,False,
+CCL,CCL,True,Carnival Corporation,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",0000815097,False,
+CDAY,CDAY,True,,,,,False,
+CDNS,CDNS,True,Cadence Design Systems,Information Technology,Application Software,0000813672,False,
+CDW,CDW,True,CDW Corporation,Information Technology,Technology Distributors,0001402057,False,
+CE,CE,True,Celanese,Materials,Specialty Chemicals,0001306830,False,
+CEG,CEG,True,Constellation Energy,Utilities,Electric Utilities,0001868275,False,
+CF,CF,True,CF Industries,Materials,Fertilizers & Agricultural Chemicals,0001324404,False,
+CFG,CFG,True,Citizens Financial Group,Financials,Regional Banks,0000759944,False,
+CHD,CHD,True,Church & Dwight,Consumer Staples,Household Products,0000313927,False,
+CHRW,CHRW,True,C.H. Robinson,Industrials,Air Freight & Logistics,0001043277,False,
+CHTR,CHTR,True,Charter Communications,Communication Services,Cable & Satellite,0001091667,False,
+CI,CI,True,Cigna,Health Care,Health Care Services,0001739940,False,
+CINF,CINF,True,Cincinnati Financial,Financials,Property & Casualty Insurance,0000020286,False,
+CL,CL,True,Colgate-Palmolive,Consumer Staples,Household Products,0000021665,False,
+CLX,CLX,True,Clorox,Consumer Staples,Household Products,0000021076,False,
+CMA,CMA,True,,,,,False,
+CMCSA,CMCSA,True,Comcast,Communication Services,Cable & Satellite,0001166691,False,
+CME,CME,True,CME Group,Financials,Financial Exchanges & Data,0001156375,False,
+CMG,CMG,True,Chipotle Mexican Grill,Consumer Discretionary,Restaurants,0001058090,False,
+CMI,CMI,True,Cummins,Industrials,Construction Machinery & Heavy Transportation Equipment,0000026172,False,
+CMS,CMS,True,CMS Energy,Utilities,Multi-Utilities,0000811156,False,
+CNC,CNC,True,Centene Corporation,Health Care,Managed Health Care,0001071739,False,
+CNP,CNP,True,CenterPoint Energy,Utilities,Multi-Utilities,0001130310,False,
+COF,COF,True,Capital One,Financials,Consumer Finance,0000927628,False,
+COO,COO,True,Cooper Companies (The),Health Care,Health Care Supplies,0000711404,False,
+COP,COP,True,ConocoPhillips,Energy,Oil & Gas Exploration & Production,0001163165,False,
+COST,COST,True,Costco,Consumer Staples,Consumer Staples Merchandise Retail,0000909832,False,
+CPB,CPB,True,The Campbell's Company,Consumer Staples,Packaged Foods & Meats,0000016732,False,
+CPRT,CPRT,True,Copart,Industrials,Diversified Support Services,0000900075,False,
+CPT,CPT,True,Camden Property Trust,Real Estate,Multi-Family Residential REITs,0000906345,False,
+CRL,CRL,True,Charles River Laboratories,Health Care,Life Sciences Tools & Services,0001100682,False,
+CRM,CRM,True,Salesforce,Information Technology,Application Software,0001108524,False,
+CSCO,CSCO,True,Cisco,Information Technology,Communications Equipment,0000858877,False,
+CSGP,CSGP,True,CoStar Group,Real Estate,Real Estate Services,0001057352,False,
+CSX,CSX,True,CSX Corporation,Industrials,Rail Transportation,0000277948,False,
+CTAS,CTAS,True,Cintas,Industrials,Diversified Support Services,0000723254,False,
+CTLT,CTLT,True,,,,,False,
+CTRA,CTRA,True,,,,,False,
+CTSH,CTSH,True,Cognizant,Information Technology,IT Consulting & Other Services,0001058290,False,
+CTVA,CTVA,True,Corteva,Materials,Fertilizers & Agricultural Chemicals,,False,
+CVS,CVS,True,CVS Health,Health Care,Health Care Services,0000064803,False,
+CVX,CVX,True,Chevron Corporation,Energy,Integrated Oil & Gas,0000093410,False,
+CZR,CZR,True,Caesars Entertainment,Consumer Discretionary,Casinos & Gaming,0001590895,False,
+D,D,True,Dominion Energy,Utilities,Multi-Utilities,0000715957,False,
+DAL,DAL,True,Delta Air Lines,Industrials,Passenger Airlines,0000027904,False,
+DD,DD,True,DuPont,Industrials,Industrial Conglomerates,0001666700,False,
+DE,DE,True,Deere & Company,Industrials,Agricultural & Farm Machinery,0000315189,False,
+DFS,COF,True,,,,,False,
+DG,DG,True,Dollar General,Consumer Staples,Consumer Staples Merchandise Retail,0000029534,False,
+DGX,DGX,True,Quest Diagnostics,Health Care,Health Care Services,0001022079,False,
+DHI,DHI,True,D. R. Horton,Consumer Discretionary,Homebuilding,0000882184,False,
+DHR,DHR,True,Danaher Corporation,Health Care,Life Sciences Tools & Services,0000313616,False,
+DIS,DIS,True,Walt Disney Company (The),Communication Services,Movies & Entertainment,0001744489,False,
+DISH,DISH,True,,,,,False,
+DLR,DLR,True,Digital Realty,Real Estate,Data Center REITs,0001297996,False,
+DLTR,DLTR,True,Dollar Tree,Consumer Staples,Consumer Staples Merchandise Retail,0000935703,False,
+DOV,DOV,True,Dover Corporation,Industrials,Industrial Machinery & Supplies & Components,0000029905,False,
+DOW,DOW,True,Dow Inc.,Materials,Commodity Chemicals,0001751788,False,
+DPZ,DPZ,True,Domino's,Consumer Discretionary,Restaurants,0001286681,False,
+DRI,DRI,True,Darden Restaurants,Consumer Discretionary,Restaurants,0000940944,False,
+DTE,DTE,True,DTE Energy,Utilities,Multi-Utilities,0000936340,False,
+DUK,DUK,True,Duke Energy,Utilities,Electric Utilities,0001326160,False,
+DVA,DVA,True,DaVita,Health Care,Health Care Services,0000927066,False,
+DVN,DVN,True,Devon Energy,Energy,Oil & Gas Exploration & Production,0001090012,False,
+DXC,DXC,True,DXC Technology,Information Technology,IT Consulting & Other Services,0001688568,False,
+DXCM,DXCM,True,Dexcom,Health Care,Health Care Equipment,0001093557,False,
+EA,EA,True,,,,,False,
+EBAY,EBAY,True,eBay Inc.,Consumer Discretionary,Broadline Retail,0001065088,False,
+ECL,ECL,True,Ecolab,Materials,Specialty Chemicals,0000031462,False,
+ED,ED,True,Consolidated Edison,Utilities,Multi-Utilities,0001047862,False,
+EFX,EFX,True,Equifax,Industrials,Research & Consulting Services,0000033185,False,
+EIX,EIX,True,Edison International,Utilities,Electric Utilities,0000827052,False,
+EL,EL,True,Estée Lauder Companies (The),Consumer Staples,Personal Care Products,0001001250,False,
+ELV,ELV,True,Elevance Health,Health Care,Managed Health Care,0001156039,False,
+EMN,EMN,True,Eastman Chemical Company,Materials,Specialty Chemicals,0000915389,False,
+EMR,EMR,True,Emerson Electric,Industrials,Electrical Components & Equipment,0000032604,False,
+ENPH,ENPH,True,Enphase Energy,Information Technology,Semiconductor Materials & Equipment,0001463101,False,
+EOG,EOG,True,EOG Resources,Energy,Oil & Gas Exploration & Production,0000821189,False,
+EPAM,EPAM,True,EPAM Systems,Information Technology,IT Consulting & Other Services,0001352010,False,
+EQIX,EQIX,True,Equinix,Real Estate,Data Center REITs,0001101239,False,
+EQR,EQR,True,,,,,False,
+EQT,EQT,True,EQT Corporation,Energy,Oil & Gas Exploration & Production,0000033213,False,
+ES,ES,True,Eversource Energy,Utilities,Electric Utilities,0000072741,False,
+ESS,ESS,True,Essex Property Trust,Real Estate,Multi-Family Residential REITs,0000920522,False,
+ETN,ETN,True,Eaton Corporation,Industrials,Electrical Components & Equipment,0001551182,False,
+ETR,ETR,True,Entergy,Utilities,Electric Utilities,0000065984,False,
+ETSY,ETSY,True,Etsy,Consumer Discretionary,Broadline Retail,0001370637,False,
+EVRG,EVRG,True,Evergy,Utilities,Electric Utilities,0001711269,False,
+EW,EW,True,Edwards Lifesciences,Health Care,Health Care Equipment,0001099800,False,
+EXC,EXC,True,Exelon,Utilities,Electric Utilities,0001109357,False,
+EXPD,EXPD,True,Expeditors International,Industrials,Air Freight & Logistics,0000746515,False,
+EXPE,EXPE,True,Expedia Group,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",0001324424,False,
+EXR,EXR,True,Extra Space Storage,Real Estate,Self-Storage REITs,0001289490,False,
+F,F,True,Ford Motor Company,Consumer Discretionary,Automobile Manufacturers,0000037996,False,
+FANG,FANG,True,Diamondback Energy,Energy,Oil & Gas Exploration & Production,0001539838,False,
+FAST,FAST,True,Fastenal,Industrials,Trading Companies & Distributors,0000815556,False,
+FBHS,FBIN,True,,,,,False,
+FCX,FCX,True,Freeport-McMoRan,Materials,Copper,0000831259,False,
+FDS,FDS,True,FactSet,Financials,Financial Exchanges & Data,0001013237,False,
+FDX,FDX,True,FedEx,Industrials,Air Freight & Logistics,0001048911,False,
+FE,FE,True,FirstEnergy,Utilities,Electric Utilities,0001031296,False,
+FFIV,FFIV,True,"F5, Inc.",Information Technology,Communications Equipment,0001048695,False,
+FIS,FIS,True,Fidelity National Information Services,Financials,Transaction & Payment Processing Services,0001136893,False,
+FISV,FISV,True,Fiserv,Financials,Transaction & Payment Processing Services,0000798354,False,
+FITB,FITB,True,Fifth Third Bancorp,Financials,Regional Banks,0000035527,False,
+FLT,CPAY,True,,,,,False,
+FMC,FMC,True,FMC Corporation,Materials,Fertilizers & Agricultural Chemicals,0000037785,False,
+FOX,FOX,True,Fox Corporation (Class B),Communication Services,Broadcasting,0001754301,False,
+FOXA,FOXA,True,Fox Corporation (Class A),Communication Services,Broadcasting,0001754301,True,
+FRC,FRC,True,,,,,False,
+FRT,FRT,True,Federal Realty Investment Trust,Real Estate,Retail REITs,0000034903,False,
+FTNT,FTNT,True,Fortinet,Information Technology,Systems Software,0001262039,False,
+FTV,FTV,True,Fortive,Industrials,Industrial Machinery & Supplies & Components,0001659166,False,
+GD,GD,True,General Dynamics,Industrials,Aerospace & Defense,0000040533,False,
+GE,GE,True,GE Aerospace,Industrials,Aerospace & Defense,0000040545,False,
+GEN,GEN,True,Gen Digital,Information Technology,Systems Software,0000849399,False,
+GILD,GILD,True,Gilead Sciences,Health Care,Biotechnology,0000882095,False,
+GIS,GIS,True,General Mills,Consumer Staples,Packaged Foods & Meats,0000040704,False,
+GL,GL,True,Globe Life,Financials,Life & Health Insurance,0000320335,False,
+GLW,GLW,True,Corning Inc.,Information Technology,Electronic Components,0000024741,False,
+GM,GM,True,General Motors,Consumer Discretionary,Automobile Manufacturers,0001467858,False,
+GNRC,GNRC,True,Generac,Industrials,Heavy Electrical Equipment,0001474735,False,
+GOOG,GOOG,True,Alphabet Inc. (Class C),Communication Services,Interactive Media & Services,0001652044,True,
+GOOGL,GOOGL,True,Alphabet Inc. (Class A),Communication Services,Interactive Media & Services,0001652044,False,
+GPC,GPC,True,Genuine Parts Company,Consumer Discretionary,Distributors,0000040987,False,
+GPN,GPN,True,Global Payments,Financials,Transaction & Payment Processing Services,0001123360,False,
+GRMN,GRMN,True,Garmin,Consumer Discretionary,Consumer Electronics,0001121788,False,
+GS,GS,True,Goldman Sachs,Financials,Investment Banking & Brokerage,0000886982,False,
+GWW,GWW,True,W. W. Grainger,Industrials,Industrial Machinery & Supplies & Components,0000277135,False,
+HAL,HAL,True,Halliburton,Energy,Oil & Gas Equipment & Services,0000045012,False,
+HAS,HAS,True,Hasbro,Consumer Discretionary,Leisure Products,0000046080,False,
+HBAN,HBAN,True,Huntington Bancshares,Financials,Regional Banks,0000049196,False,
+HCA,HCA,True,HCA Healthcare,Health Care,Health Care Facilities,0000860730,False,
+HD,HD,True,Home Depot (The),Consumer Discretionary,Home Improvement Retail,0000354950,False,
+HES,HES,True,,,,,False,
+HIG,HIG,True,Hartford (The),Financials,Property & Casualty Insurance,0000874766,False,
+HII,HII,True,Huntington Ingalls Industries,Industrials,Aerospace & Defense,0001501585,False,
+HLT,HLT,True,Hilton Worldwide,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",0001585689,False,
+HOLX,HOLX,True,,,,,False,
+HON,HON,True,Honeywell Technologies,Industrials,Industrial Conglomerates,0000773840,False,
+HPE,HPE,True,Hewlett Packard Enterprise,Information Technology,"Technology Hardware, Storage & Peripherals",0001645590,False,
+HPQ,HPQ,True,HP Inc.,Information Technology,"Technology Hardware, Storage & Peripherals",0000047217,False,
+HRL,HRL,True,Hormel Foods,Consumer Staples,Packaged Foods & Meats,0000048465,False,
+HSIC,HSIC,True,Henry Schein,Health Care,Health Care Distributors,0001000228,False,
+HST,HST,True,Host Hotels & Resorts,Real Estate,Hotel & Resort REITs,0001070750,False,
+HSY,HSY,True,Hershey Company (The),Consumer Staples,Packaged Foods & Meats,0000047111,False,
+HUM,HUM,True,Humana,Health Care,Managed Health Care,0000049071,False,
+HWM,HWM,True,Howmet Aerospace,Industrials,Aerospace & Defense,0000004281,False,
+IBM,IBM,True,IBM,Information Technology,IT Consulting & Other Services,0000051143,False,
+ICE,ICE,True,Intercontinental Exchange,Financials,Financial Exchanges & Data,0001571949,False,
+IDXX,IDXX,True,Idexx Laboratories,Health Care,Health Care Equipment,0000874716,False,
+IEX,IEX,True,IDEX Corporation,Industrials,Industrial Machinery & Supplies & Components,0000832101,False,
+IFF,IFF,True,International Flavors & Fragrances,Materials,Specialty Chemicals,0000051253,False,
+ILMN,ILMN,True,"Illumina, Inc.",Health Care,Life Sciences Tools & Services,0001110803,False,
+INCY,INCY,True,Incyte,Health Care,Biotechnology,0000879169,False,
+INTC,INTC,True,Intel,Information Technology,Semiconductors,0000050863,False,
+INTU,INTU,True,Intuit,Information Technology,Application Software,0000896878,False,
+INVH,INVH,True,Invitation Homes,Real Estate,Single-Family Residential REITs,0001687229,False,
+IP,IP,True,International Paper,Materials,Paper & Plastic Packaging Products & Materials,0000051434,False,
+IPG,IPG,True,,,,,False,
+IQV,IQV,True,IQVIA,Health Care,Life Sciences Tools & Services,0001478242,False,
+IR,IR,True,Ingersoll Rand,Industrials,Industrial Machinery & Supplies & Components,0001699150,False,
+IRM,IRM,True,Iron Mountain,Real Estate,Other Specialized REITs,0001020569,False,
+ISRG,ISRG,True,Intuitive Surgical,Health Care,Health Care Equipment,0001035267,False,
+IT,IT,True,Gartner,Information Technology,IT Consulting & Other Services,0000749251,False,
+ITW,ITW,True,Illinois Tool Works,Industrials,Industrial Machinery & Supplies & Components,0000049826,False,
+IVZ,IVZ,True,Invesco,Financials,Asset Management & Custody Banks,0000914208,False,
+J,J,True,Jacobs Solutions,Industrials,Construction & Engineering,0000052988,False,
+JBHT,JBHT,True,J.B. Hunt,Industrials,Cargo Ground Transportation,0000728535,False,
+JCI,JCI,True,Johnson Controls,Industrials,Building Products,0000833444,False,
+JKHY,JKHY,True,Jack Henry & Associates,Financials,Transaction & Payment Processing Services,0000779152,False,
+JNJ,JNJ,True,Johnson & Johnson,Health Care,Pharmaceuticals,0000200406,False,
+JNPR,JNPR,True,,,,,False,
+JPM,JPM,True,JPMorgan Chase,Financials,Diversified Banks,0000019617,False,
+K,K,True,,,,,False,
+KDP,KDP,True,Keurig Dr Pepper,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,0001418135,False,
+KEY,KEY,True,KeyCorp,Financials,Regional Banks,0000091576,False,
+KEYS,KEYS,True,Keysight Technologies,Information Technology,Electronic Equipment & Instruments,0001601046,False,
+KHC,KHC,True,Kraft Heinz,Consumer Staples,Packaged Foods & Meats,0001637459,False,
+KIM,KIM,True,Kimco Realty,Real Estate,Retail REITs,0000879101,False,
+KLAC,KLAC,True,KLA Corporation,Information Technology,Semiconductor Materials & Equipment,0000319201,False,
+KMB,KMB,True,Kimberly-Clark,Consumer Staples,Household Products,0000055785,False,
+KMI,KMI,True,Kinder Morgan,Energy,Oil & Gas Storage & Transportation,0001506307,False,
+KMX,KMX,True,"CarMax, Inc.",Consumer Discretionary,Automotive Retail,0001170010,False,
+KO,KO,True,Coca-Cola Company (The),Consumer Staples,Soft Drinks & Non-alcoholic Beverages,0000021344,False,
+KR,KR,True,Kroger,Consumer Staples,Food Retail,0000056873,False,
+L,L,True,Loews Corporation,Financials,Multi-line Insurance,0000060086,False,
+LDOS,LDOS,True,Leidos,Industrials,Diversified Support Services,0001336920,False,
+LEN,LEN,True,Lennar,Consumer Discretionary,Homebuilding,0000920760,False,
+LH,LH,True,Labcorp,Health Care,Health Care Services,0000920148,False,
+LHX,LHX,True,L3Harris,Industrials,Aerospace & Defense,0000202058,False,
+LIN,LIN,True,Linde plc,Materials,Industrial Gases,0001707925,False,
+LKQ,LKQ,True,LKQ Corporation,Consumer Discretionary,Distributors,0001065696,False,
+LLY,LLY,True,Lilly (Eli),Health Care,Pharmaceuticals,0000059478,False,
+LMT,LMT,True,Lockheed Martin,Industrials,Aerospace & Defense,0000936468,False,
+LNC,LNC,True,Lincoln Financial,Financials,Multi-line Insurance,0000059558,False,
+LNT,LNT,True,Alliant Energy,Utilities,Electric Utilities,0000352541,False,
+LOW,LOW,True,Lowe's,Consumer Discretionary,Home Improvement Retail,0000060667,False,
+LRCX,LRCX,True,Lam Research,Information Technology,Semiconductor Materials & Equipment,0000707549,False,
+LUMN,LUMN,True,Lumen Technologies,Communication Services,Alternative Carriers,0000018926,False,
+LUV,LUV,True,Southwest Airlines,Industrials,Passenger Airlines,0000092380,False,
+LVS,LVS,True,Las Vegas Sands,Consumer Discretionary,Casinos & Gaming,0001300514,False,
+LW,LW,True,Lamb Weston,Consumer Staples,Packaged Foods & Meats,0001679273,False,
+LYB,LYB,True,LyondellBasell,Materials,Specialty Chemicals,0001489393,False,
+LYV,LYV,True,Live Nation Entertainment,Communication Services,Movies & Entertainment,0001335258,False,
+MA,MA,True,Mastercard,Financials,Transaction & Payment Processing Services,0001141391,False,
+MAA,MAA,True,Mid-America Apartment Communities,Real Estate,Multi-Family Residential REITs,0000912595,False,
+MAR,MAR,True,Marriott International,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",0001048286,False,
+MAS,MAS,True,Masco,Industrials,Building Products,0000062996,False,
+MCD,MCD,True,McDonald's,Consumer Discretionary,Restaurants,0000063908,False,
+MCHP,MCHP,True,Microchip Technology,Information Technology,Semiconductors,0000827054,False,
+MCK,MCK,True,McKesson,Health Care,Health Care Distributors,0000927653,False,
+MCO,MCO,True,Moody's Corporation,Financials,Financial Exchanges & Data,0001059556,False,
+MDLZ,MDLZ,True,Mondelez International,Consumer Staples,Packaged Foods & Meats,0001103982,False,
+MDT,MDT,True,Medtronic,Health Care,Health Care Equipment,0001613103,False,
+MET,MET,True,MetLife,Financials,Life & Health Insurance,0001099219,False,
+META,META,True,Meta Platforms,Communication Services,Interactive Media & Services,0001326801,False,
+MGM,MGM,True,MGM Resorts,Consumer Discretionary,Casinos & Gaming,0000789570,False,
+MHK,MHK,True,Mohawk Industries,Consumer Discretionary,Home Furnishings,0000851968,False,
+MKC,MKC,True,McCormick & Company,Consumer Staples,Packaged Foods & Meats,0000063754,False,
+MKTX,MKTX,True,MarketAxess,Financials,Financial Exchanges & Data,0001278021,False,
+MLM,MLM,True,Martin Marietta Materials,Materials,Construction Materials,0000916076,False,
+MMC,MRSH,True,,,,,False,
+MMM,MMM,True,3M,Industrials,Industrial Conglomerates,0000066740,False,
+MNST,MNST,True,Monster Beverage,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,0000865752,False,
+MO,MO,True,Altria,Consumer Staples,Tobacco,0000764180,False,
+MOH,MOH,True,Molina Healthcare,Health Care,Managed Health Care,,False,
+MOS,MOS,True,Mosaic Company (The),Materials,Fertilizers & Agricultural Chemicals,0001285785,False,
+MPC,MPC,True,Marathon Petroleum,Energy,Oil & Gas Refining & Marketing,0001510295,False,
+MPWR,MPWR,True,Monolithic Power Systems,Information Technology,Semiconductors,0001280452,False,
+MRK,MRK,True,Merck & Co.,Health Care,Pharmaceuticals,0000310158,False,
+MRNA,MRNA,True,Moderna,Health Care,Biotechnology,0001682852,False,
+MRO,MRO,True,,,,,False,
+MS,MS,True,Morgan Stanley,Financials,Investment Banking & Brokerage,0000895421,False,
+MSCI,MSCI,True,MSCI,Financials,Financial Exchanges & Data,0001408198,False,
+MSFT,MSFT,True,Microsoft,Information Technology,Systems Software,0000789019,False,
+MSI,MSI,True,Motorola Solutions,Information Technology,Communications Equipment,0000068505,False,
+MTB,MTB,True,M&T Bank,Financials,Regional Banks,0000036270,False,
+MTCH,MTCH,True,Match Group,Communication Services,Interactive Media & Services,0000891103,False,
+MTD,MTD,True,Mettler Toledo,Health Care,Life Sciences Tools & Services,0001037646,False,
+MU,MU,True,Micron Technology,Information Technology,Semiconductors,0000723125,False,
+NCLH,NCLH,True,Norwegian Cruise Line Holdings,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",0001513761,False,
+NDAQ,NDAQ,True,"Nasdaq, Inc.",Financials,Financial Exchanges & Data,0001120193,False,
+NDSN,NDSN,True,Nordson Corporation,Industrials,Industrial Machinery & Supplies & Components,0000072331,False,
+NEE,NEE,True,NextEra Energy,Utilities,Multi-Utilities,0000753308,False,
+NEM,NEM,True,Newmont,Materials,Gold,0001164727,False,
+NFLX,NFLX,True,Netflix,Communication Services,Movies & Entertainment,0001065280,False,
+NI,NI,True,NiSource,Utilities,Multi-Utilities,0001111711,False,
+NKE,NKE,True,"Nike, Inc.",Consumer Discretionary,"Apparel, Accessories & Luxury Goods",0000320187,False,
+NOC,NOC,True,Northrop Grumman,Industrials,Aerospace & Defense,0001133421,False,
+NOW,NOW,True,ServiceNow,Information Technology,Systems Software,0001373715,False,
+NRG,NRG,True,NRG Energy,Utilities,Independent Power Producers & Energy Traders,0001013871,False,
+NSC,NSC,True,Norfolk Southern,Industrials,Rail Transportation,0000702165,False,
+NTAP,NTAP,True,NetApp,Information Technology,"Technology Hardware, Storage & Peripherals",0001002047,False,
+NTRS,NTRS,True,Northern Trust,Financials,Asset Management & Custody Banks,0000073124,False,
+NUE,NUE,True,Nucor,Materials,Steel,0000073309,False,
+NVDA,NVDA,True,Nvidia,Information Technology,Semiconductors,0001045810,False,
+NVR,NVR,True,"NVR, Inc.",Consumer Discretionary,Homebuilding,0000906163,False,
+NWL,NWL,True,Newell Brands,Consumer Discretionary,Housewares & Specialties,0000814453,False,
+NWS,NWS,True,News Corp (Class B),Communication Services,Publishing,0001564708,False,
+NWSA,NWSA,True,News Corp (Class A),Communication Services,Publishing,0001564708,True,
+NXPI,NXPI,True,NXP Semiconductors,Information Technology,Semiconductors,0001413447,False,
+O,O,True,Realty Income,Real Estate,Retail REITs,0000726728,False,
+ODFL,ODFL,True,Old Dominion,Industrials,Cargo Ground Transportation,0000878927,False,
+OGN,OGN,True,Organon & Co.,Health Care,Pharmaceuticals,0001821825,False,
+OKE,OKE,True,Oneok,Energy,Oil & Gas Storage & Transportation,0001039684,False,
+OMC,OMC,True,Omnicom Group,Communication Services,Advertising,0000029989,False,
+ON,ON,True,ON Semiconductor,Information Technology,Semiconductors,0001097864,False,
+ORCL,ORCL,True,Oracle Corporation,Information Technology,Application Software,0001341439,False,
+ORLY,ORLY,True,O'Reilly Automotive,Consumer Discretionary,Automotive Retail,0000898173,False,
+OTIS,OTIS,True,Otis Worldwide,Industrials,Industrial Machinery & Supplies & Components,0001781335,False,
+OXY,OXY,True,Occidental Petroleum,Energy,Oil & Gas Exploration & Production,0000797468,False,
+PARA,PARA,True,,,,,False,
+PAYC,PAYC,True,Paycom,Industrials,Human Resource & Employment Services,0001590955,False,
+PAYX,PAYX,True,Paychex,Industrials,Human Resource & Employment Services,0000723531,False,
+PCAR,PCAR,True,Paccar,Industrials,Construction Machinery & Heavy Transportation Equipment,0000075362,False,
+PCG,PCG,True,PG&E Corporation,Utilities,Multi-Utilities,0001004980,False,
+PEAK,DOC,True,,,,,False,
+PEG,PEG,True,Public Service Enterprise Group,Utilities,Electric Utilities,0000788784,False,
+PEP,PEP,True,PepsiCo,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,0000077476,False,
+PFE,PFE,True,Pfizer,Health Care,Pharmaceuticals,0000078003,False,
+PFG,PFG,True,Principal Financial Group,Financials,Life & Health Insurance,0001126328,False,
+PG,PG,True,Procter & Gamble,Consumer Staples,Personal Care Products,0000080424,False,
+PGR,PGR,True,Progressive Corporation,Financials,Property & Casualty Insurance,0000080661,False,
+PH,PH,True,Parker Hannifin,Industrials,Industrial Machinery & Supplies & Components,0000076334,False,
+PHM,PHM,True,PulteGroup,Consumer Discretionary,Homebuilding,0000822416,False,
+PKG,PKG,True,Packaging Corporation of America,Materials,Paper & Plastic Packaging Products & Materials,0000075677,False,
+PKI,RVTY,True,,,,,False,
+PLD,PLD,True,Prologis,Real Estate,Industrial REITs,0001045609,False,
+PM,PM,True,Philip Morris International,Consumer Staples,Tobacco,0001413329,False,
+PNC,PNC,True,PNC Financial Services,Financials,Diversified Banks,0000713676,False,
+PNR,PNR,True,Pentair,Industrials,Industrial Machinery & Supplies & Components,0000077360,False,
+PNW,PNW,True,Pinnacle West Capital,Utilities,Multi-Utilities,0000764622,False,
+POOL,POOL,True,Pool Corporation,Consumer Discretionary,Distributors,0000945841,False,
+PPG,PPG,True,PPG Industries,Materials,Specialty Chemicals,0000079879,False,
+PPL,PPL,True,PPL Corporation,Utilities,Electric Utilities,0000922224,False,
+PRU,PRU,True,Prudential Financial,Financials,Life & Health Insurance,0001137774,False,
+PSA,PSA,True,Public Storage,Real Estate,Self-Storage REITs,0001393311,False,
+PSX,PSX,True,Phillips 66,Energy,Oil & Gas Refining & Marketing,0001534701,False,
+PTC,PTC,True,PTC Inc.,Information Technology,Application Software,0000857005,False,
+PWR,PWR,True,Quanta Services,Industrials,Construction & Engineering,0001050915,False,
+PXD,PXD,True,,,,,False,
+PYPL,PYPL,True,PayPal,Financials,Transaction & Payment Processing Services,0001633917,False,
+QCOM,QCOM,True,Qualcomm,Information Technology,Semiconductors,0000804328,False,
+QRVO,QRVO,True,Qorvo,Information Technology,Semiconductors,0001604778,False,
+RCL,RCL,True,Royal Caribbean Group,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",0000884887,False,
+RE,EG,True,,,,,False,
+REG,REG,True,Regency Centers,Real Estate,Retail REITs,0000910606,False,
+REGN,REGN,True,Regeneron Pharmaceuticals,Health Care,Biotechnology,0000872589,False,
+RF,RF,True,Regions Financial Corporation,Financials,Regional Banks,0001281761,False,
+RHI,RHI,True,Robert Half,Industrials,Human Resource & Employment Services,0000315213,False,
+RJF,RJF,True,Raymond James Financial,Financials,Investment Banking & Brokerage,0000720005,False,
+RL,RL,True,Ralph Lauren Corporation,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",0001037038,False,
+RMD,RMD,True,ResMed,Health Care,Health Care Equipment,0000943819,False,
+ROK,ROK,True,Rockwell Automation,Industrials,Electrical Components & Equipment,0001024478,False,
+ROL,ROL,True,"Rollins, Inc.",Industrials,Environmental & Facilities Services,0000084839,False,
+ROP,ROP,True,Roper Technologies,Information Technology,Electronic Equipment & Instruments,0000882835,False,
+ROST,ROST,True,Ross Stores,Consumer Discretionary,Apparel Retail,0000745732,False,
+RSG,RSG,True,Republic Services,Industrials,Environmental & Facilities Services,0001060391,False,
+RTX,RTX,True,RTX Corporation,Industrials,Aerospace & Defense,0000101829,False,
+SBAC,SBAC,True,SBA Communications,Real Estate,Telecom Tower REITs,0001034054,False,
+SBNY,SBNY,True,,,,,False,
+SBUX,SBUX,True,Starbucks,Consumer Discretionary,Restaurants,0000829224,False,
+SCHW,SCHW,True,Charles Schwab Corporation,Financials,Investment Banking & Brokerage,0000316709,False,
+SEDG,SEDG,True,SolarEdge,Information Technology,Semiconductor Materials & Equipment,0001419612,False,
+SEE,SEE,True,,,,,False,
+SHW,SHW,True,Sherwin-Williams,Materials,Specialty Chemicals,0000089800,False,
+SIVB,SIVB,True,,,,,False,
+SJM,SJM,True,J.M. Smucker Company (The),Consumer Staples,Packaged Foods & Meats,0000091419,False,
+SLB,SLB,True,Schlumberger,Energy,Oil & Gas Equipment & Services,0000087347,False,
+SNA,SNA,True,Snap-on,Industrials,Industrial Machinery & Supplies & Components,0000091440,False,
+SNPS,SNPS,True,Synopsys,Information Technology,Application Software,0000883241,False,
+SO,SO,True,Southern Company,Utilities,Electric Utilities,0000092122,False,
+SPG,SPG,True,Simon Property Group,Real Estate,Retail REITs,0001063761,False,
+SPGI,SPGI,True,S&P Global,Financials,Financial Exchanges & Data,0000064040,False,
+SRE,SRE,True,Sempra,Utilities,Multi-Utilities,0001032208,False,
+STE,STE,True,Steris,Health Care,Health Care Equipment,0001757898,False,
+STT,STT,True,State Street Corporation,Financials,Asset Management & Custody Banks,0000093751,False,
+STX,STX,True,Seagate Technology,Information Technology,"Technology Hardware, Storage & Peripherals",0001137789,False,
+STZ,STZ,True,Constellation Brands,Consumer Staples,Distillers & Vintners,0000016918,False,
+SWK,SWK,True,Stanley Black & Decker,Industrials,Industrial Machinery & Supplies & Components,0000093556,False,
+SWKS,SWKS,True,Skyworks Solutions,Information Technology,Semiconductors,0000004127,False,
+SYF,SYF,True,Synchrony Financial,Financials,Consumer Finance,0001601712,False,
+SYK,SYK,True,Stryker Corporation,Health Care,Health Care Equipment,0000310764,False,
+SYY,SYY,True,Sysco,Consumer Staples,Food Distributors,0000096021,False,
+T,T,True,AT&T,Communication Services,Integrated Telecommunication Services,0000732717,False,
+TAP,TAP,True,,,,,False,
+TDG,TDG,True,TransDigm Group,Industrials,Aerospace & Defense,0001260221,False,
+TDY,TDY,True,Teledyne Technologies,Information Technology,Electronic Equipment & Instruments,0001094285,False,
+TECH,TECH,True,Bio-Techne,Health Care,Life Sciences Tools & Services,0000842023,False,
+TEL,TEL,True,TE Connectivity,Information Technology,Electronic Manufacturing Services,0001385157,False,
+TER,TER,True,Teradyne,Information Technology,Semiconductor Materials & Equipment,0000097210,False,
+TFC,TFC,True,Truist Financial,Financials,Diversified Banks,0000092230,False,
+TFX,TFX,True,Teleflex,Health Care,Health Care Equipment,0000096943,False,
+TGT,TGT,True,Target Corporation,Consumer Staples,Consumer Staples Merchandise Retail,0000027419,False,
+TJX,TJX,True,TJX Companies,Consumer Discretionary,Apparel Retail,0000109198,False,
+TMO,TMO,True,Thermo Fisher Scientific,Health Care,Life Sciences Tools & Services,0000097745,False,
+TMUS,TMUS,True,T-Mobile US,Communication Services,Wireless Telecommunication Services,0001283699,False,
+TPR,TPR,True,"Tapestry, Inc.",Consumer Discretionary,"Apparel, Accessories & Luxury Goods",0001116132,False,
+TRGP,TRGP,True,Targa Resources,Energy,Oil & Gas Storage & Transportation,0001389170,False,
+TRMB,TRMB,True,Trimble Inc.,Information Technology,Application Software,0000864749,False,
+TROW,TROW,True,T. Rowe Price,Financials,Asset Management & Custody Banks,0001113169,False,
+TRV,TRV,True,Travelers Companies (The),Financials,Property & Casualty Insurance,0000086312,False,
+TSCO,TSCO,True,Tractor Supply,Consumer Discretionary,Other Specialty Retail,0000916365,False,
+TSLA,TSLA,True,"Tesla, Inc.",Consumer Discretionary,Automobile Manufacturers,0001318605,False,
+TSN,TSN,True,Tyson Foods,Consumer Staples,Packaged Foods & Meats,0000100493,False,
+TT,TT,True,Trane Technologies,Industrials,Building Products,0001466258,False,
+TTWO,TTWO,True,Take-Two Interactive,Communication Services,Interactive Home Entertainment,0000946581,False,
+TXN,TXN,True,Texas Instruments,Information Technology,Semiconductors,0000097476,False,
+TXT,TXT,True,Textron,Industrials,Aerospace & Defense,0000217346,False,
+TYL,TYL,True,Tyler Technologies,Information Technology,Application Software,0000860731,False,
+UAL,UAL,True,United Airlines Holdings,Industrials,Passenger Airlines,0000100517,False,
+UDR,UDR,True,"UDR, Inc.",Real Estate,Multi-Family Residential REITs,0000074208,False,
+UHS,UHS,True,Universal Health Services,Health Care,Health Care Facilities,0000352915,False,
+ULTA,ULTA,True,Ulta Beauty,Consumer Discretionary,Other Specialty Retail,0001403568,False,
+UNH,UNH,True,UnitedHealth Group,Health Care,Managed Health Care,0000731766,False,
+UNP,UNP,True,Union Pacific Corporation,Industrials,Rail Transportation,0000100885,False,
+UPS,UPS,True,United Parcel Service,Industrials,Air Freight & Logistics,0001090727,False,
+URI,URI,True,United Rentals,Industrials,Trading Companies & Distributors,0001067701,False,
+USB,USB,True,U.S. Bancorp,Financials,Diversified Banks,0000036104,False,
+V,V,True,Visa Inc.,Financials,Transaction & Payment Processing Services,0001403161,False,
+VFC,VFC,True,VF Corporation,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",,False,
+VICI,VICI,True,Vici Properties,Real Estate,Hotel & Resort REITs,0001705696,False,
+VLO,VLO,True,Valero Energy,Energy,Oil & Gas Refining & Marketing,0001035002,False,
+VMC,VMC,True,Vulcan Materials Company,Materials,Construction Materials,0001396009,False,
+VNO,VNO,True,Vornado Realty Trust,Real Estate,Office REITs,,False,
+VRSK,VRSK,True,Verisk Analytics,Industrials,Research & Consulting Services,0001442145,False,
+VRSN,VRSN,True,Verisign,Information Technology,Internet Services & Infrastructure,0001014473,False,
+VRTX,VRTX,True,Vertex Pharmaceuticals,Health Care,Biotechnology,0000875320,False,
+VTR,VTR,True,Ventas,Real Estate,Health Care REITs,0000740260,False,
+VTRS,VTRS,True,Viatris,Health Care,Pharmaceuticals,0001792044,False,
+VZ,VZ,True,Verizon,Communication Services,Integrated Telecommunication Services,0000732712,False,
+WAB,WAB,True,Wabtec,Industrials,Construction Machinery & Heavy Transportation Equipment,0000943452,False,
+WAT,WAT,True,Waters Corporation,Health Care,Life Sciences Tools & Services,0001000697,False,
+WBA,WBA,True,,,,,False,
+WBD,WBD,True,,,,,False,
+WDC,WDC,True,Western Digital,Information Technology,"Technology Hardware, Storage & Peripherals",0000106040,False,
+WEC,WEC,True,WEC Energy Group,Utilities,Electric Utilities,0000783325,False,
+WELL,WELL,True,Welltower,Real Estate,Health Care REITs,0000766704,False,
+WFC,WFC,True,Wells Fargo,Financials,Diversified Banks,0000072971,False,
+WHR,WHR,True,Whirlpool Corporation,Consumer Discretionary,Household Appliances,,False,
+WM,WM,True,Waste Management,Industrials,Environmental & Facilities Services,0000823768,False,
+WMB,WMB,True,Williams Companies,Energy,Oil & Gas Storage & Transportation,0000107263,False,
+WMT,WMT,True,Walmart,Consumer Staples,Consumer Staples Merchandise Retail,0000104169,False,
+WRB,WRB,True,W. R. Berkley Corporation,Financials,Property & Casualty Insurance,0000011544,False,
+WRK,WRK,True,,,,,False,
+WST,WST,True,West Pharmaceutical Services,Health Care,Health Care Supplies,0000105770,False,
+WTW,WTW,True,Willis Towers Watson,Financials,Insurance Brokers,0001140536,False,
+WY,WY,True,Weyerhaeuser,Real Estate,Timber REITs,0000106535,False,
+WYNN,WYNN,True,Wynn Resorts,Consumer Discretionary,Casinos & Gaming,0001174922,False,
+XEL,XEL,True,Xcel Energy,Utilities,Multi-Utilities,0000072903,False,
+XOM,XOM,True,ExxonMobil,Energy,Integrated Oil & Gas,0002115436,False,
+XRAY,XRAY,True,Dentsply Sirona,Health Care,Health Care Supplies,,False,
+XYL,XYL,True,Xylem Inc.,Industrials,Industrial Machinery & Supplies & Components,0001524472,False,
+YUM,YUM,True,Yum! Brands,Consumer Discretionary,Restaurants,0001041061,False,
+ZBH,ZBH,True,Zimmer Biomet,Health Care,Health Care Equipment,0001136869,False,
+ZBRA,ZBRA,True,Zebra Technologies,Information Technology,Electronic Equipment & Instruments,0000877212,False,
+ZION,ZION,True,Zions Bancorporation,Financials,Regional Banks,,False,
+ZTS,ZTS,True,Zoetis,Health Care,Pharmaceuticals,0001555280,False,
+ABNB,ABNB,False,Airbnb,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",0001559720,False,SP500
+APO,APO,False,Apollo Global Management,Financials,Asset Management & Custody Banks,0001858681,False,SP500
+APP,APP,False,AppLovin,Communication Services,Advertising,0001751008,False,SP500
+ARES,ARES,False,Ares Management,Financials,Asset Management & Custody Banks,0001176948,False,SP500
+AXON,AXON,False,Axon Enterprise,Industrials,Aerospace & Defense,0001069183,False,SP500
+BX,BX,False,Blackstone Inc.,Financials,Asset Management & Custody Banks,0001393818,False,SP500
+XYZ,XYZ,False,"Block, Inc.",Financials,Transaction & Payment Processing Services,0001512673,False,SP500
+BE,BE,False,Bloom Energy,Industrials,Electrical Components & Equipment,0001664703,False,SP500
+BNY,BNY,False,BNY Mellon,Financials,Asset Management & Custody Banks,0001390777,False,SP500
+BG,BG,False,Bunge Global,Consumer Staples,Agricultural Products & Services,0001996862,False,SP500
+CVNA,CVNA,False,Carvana,Consumer Discretionary,Automotive Retail,0001690820,False,SP500
+CASY,CASY,False,Casey's,Consumer Staples,Food Retail,0000726958,False,SP500
+COR,COR,False,Cencora,Health Care,Health Care Distributors,0001140859,False,SP500
+CIEN,CIEN,False,Ciena,Information Technology,Communications Equipment,0000936395,False,SP500
+COHR,COHR,False,Coherent Corp.,Information Technology,Electronic Components,0000820318,False,SP500
+COIN,COIN,False,Coinbase,Financials,Financial Exchanges & Data,0001679788,False,SP500
+FIX,FIX,False,Comfort Systems USA,Industrials,Construction & Engineering,0001035983,False,SP500
+CPAY,CPAY,False,Corpay,Financials,Transaction & Payment Processing Services,0001175454,False,SP500
+CRH,CRH,False,CRH plc,Materials,Construction Materials,0000849395,False,SP500
+CRWD,CRWD,False,CrowdStrike,Information Technology,Systems Software,0001535527,False,SP500
+DDOG,DDOG,False,Datadog,Information Technology,Application Software,0001561550,False,SP500
+DECK,DECK,False,Deckers Brands,Consumer Discretionary,Footwear,0000910521,False,SP500
+DELL,DELL,False,Dell Technologies,Information Technology,"Technology Hardware, Storage & Peripherals",0001571996,False,SP500
+DASH,DASH,False,DoorDash,Consumer Discretionary,Specialized Consumer Services,0001792789,False,SP500
+ECHO,ECHO,False,EchoStar,Communication Services,Wireless Telecommunication Services,0001415404,False,SP500
+EME,EME,False,Emcor,Industrials,Construction & Engineering,0000105634,False,SP500
+ERIE,ERIE,False,Erie Indemnity,Financials,Insurance Brokers,0000922621,False,SP500
+EG,EG,False,Everest Group,Financials,Reinsurance,0001095073,False,SP500
+P,P,False,Everpure,Information Technology,"Technology Hardware, Storage & Peripherals",0001474432,False,SP500
+EXE,EXE,False,Expand Energy,Energy,Oil & Gas Exploration & Production,0000895126,False,SP500
+FICO,FICO,False,Fair Isaac,Information Technology,Application Software,0000814547,False,SP500
+FDXF,FDXF,False,FedEx Freight,Industrials,Cargo Ground Transportation,0002082247,False,SP500
+FERG,FERG,False,Ferguson Enterprises,Industrials,Trading Companies & Distributors,0002011641,False,SP500
+FSLR,FSLR,False,First Solar,Information Technology,Semiconductors,0001274494,False,SP500
+FLEX,FLEX,False,Flex Ltd.,Information Technology,Electronic Manufacturing Services,0000866374,False,SP500
+GEHC,GEHC,False,GE HealthCare,Health Care,Health Care Equipment,0001932393,False,SP500
+GEV,GEV,False,GE Vernova,Industrials,Heavy Electrical Equipment,0001996810,False,SP500
+GDDY,GDDY,False,GoDaddy,Information Technology,Internet Services & Infrastructure,0001609711,False,SP500
+DOC,DOC,False,Healthpeak Properties,Real Estate,Health Care REITs,0000765880,False,SP500
+HONA,HONA,False,Honeywell Aerospace,Industrials,Aerospace & Defense,0002089271,False,SP500
+HUBB,HUBB,False,Hubbell Incorporated,Industrials,Industrial Machinery & Supplies & Components,0000048898,False,SP500
+PODD,PODD,False,Insulet Corporation,Health Care,Health Care Equipment,0001145197,False,SP500
+IBKR,IBKR,False,Interactive Brokers,Financials,Investment Banking & Brokerage,0001381197,False,SP500
+JBL,JBL,False,Jabil,Information Technology,Electronic Manufacturing Services,0000898293,False,SP500
+KKR,KKR,False,KKR & Co.,Financials,Asset Management & Custody Banks,0001404912,False,SP500
+LII,LII,False,Lennox International,Industrials,Building Products,0001069202,False,SP500
+LULU,LULU,False,Lululemon Athletica,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",0001397187,False,SP500
+LITE,LITE,False,Lumentum,Information Technology,Communications Equipment,0001633978,False,SP500
+MRSH,MRSH,False,Marsh McLennan,Financials,Insurance Brokers,0000062709,False,SP500
+MRVL,MRVL,False,Marvell Technology,Information Technology,Semiconductors,0001835632,False,SP500
+OKTA,OKTA,False,"Okta, Inc.",Information Technology,Application Software,0001660134,False,SP500
+PLTR,PLTR,False,Palantir Technologies,Information Technology,Application Software,0001321655,False,SP500
+PANW,PANW,False,Palo Alto Networks,Information Technology,Systems Software,0001327567,False,SP500
+Q,Q,False,Qnity Electronics,Information Technology,Semiconductor Materials & Equipment,0002058873,False,SP500
+RDDT,RDDT,False,Reddit,Communication Services,Interactive Media & Services,0001713445,False,SP500
+RVTY,RVTY,False,Revvity,Health Care,Health Care Equipment,0000031791,False,SP500
+HOOD,HOOD,False,Robinhood Markets,Financials,Investment Banking & Brokerage,0001783879,False,SP500
+SNDK,SNDK,False,Sandisk,Information Technology,"Technology Hardware, Storage & Peripherals",0002023554,False,SP500
+SKYD,SKYD,False,Skydance,Communication Services,Movies & Entertainment,0002041610,False,SP500
+SW,SW,False,Smurfit Westrock,Materials,Paper & Plastic Packaging Products & Materials,0002005951,False,SP500
+SOLV,SOLV,False,Solventum,Health Care,Health Care Technology,0001964738,False,SP500
+STLD,STLD,False,Steel Dynamics,Materials,Steel,0001022671,False,SP500
+SMCI,SMCI,False,Supermicro,Information Technology,"Technology Hardware, Storage & Peripherals",0001375365,False,SP500
+TPL,TPL,False,Texas Pacific Land Corporation,Energy,Oil & Gas Exploration & Production,0001811074,False,SP500
+TKO,TKO,False,TKO Group Holdings,Communication Services,Movies & Entertainment,0001973266,False,SP500
+TWLO,TWLO,False,Twilio,Information Technology,Systems Software,0001447669,False,SP500
+UBER,UBER,False,Uber,Industrials,Passenger Ground Transportation,0001543151,False,SP500
+VEEV,VEEV,False,Veeva Systems,Health Care,Health Care Technology,0001393052,False,SP500
+VLTO,VLTO,False,Veralto,Industrials,Environmental & Facilities Services,0001967680,False,SP500
+VRT,VRT,False,Vertiv,Industrials,Electrical Components & Equipment,0001674101,False,SP500
+VST,VST,False,Vistra Corp.,Utilities,Electric Utilities,0001692819,False,SP500
+VMRK,VMRK,False,Vivmark Residential,Real Estate,Multi-Family Residential REITs,0000906107,False,SP500
+VYLR,VYLR,False,Vylor,Consumer Staples,Agricultural Products & Services,0002128626,False,SP500
+WSM,WSM,False,"Williams-Sonoma, Inc.",Consumer Discretionary,Homefurnishing Retail,0000719955,False,SP500
+WDAY,WDAY,False,"Workday, Inc.",Information Technology,Application Software,0001327811,False,SP500
+AA,AA,False,Alcoa,Materials,Aluminum,,False,SP400
+AAON,AAON,False,AAON,Industrials,Building Products,,False,SP400
+ACI,ACI,False,Albertsons,Consumer Staples,Food Retail,,False,SP400
+ACM,ACM,False,AECOM,Industrials,Construction & Engineering,,False,SP400
+ADC,ADC,False,Agree Realty,Real Estate,Retail REITs,,False,SP400
+AEIS,AEIS,False,Advanced Energy,Information Technology,Semiconductor Materials & Equipment,,False,SP400
+AFG,AFG,False,American Financial Group,Financials,Multi-line Insurance,,False,SP400
+AGCO,AGCO,False,AGCO,Industrials,Agricultural & Farm Machinery,,False,SP400
+AGNC,AGNC,False,AGNC Investment,Financials,Mortgage REITs,,False,SP400
+AHR,AHR,False,American Healthcare REIT,Real Estate,Health Care REITs,,False,SP400
+AIT,AIT,False,Applied Industrial Technologies,Industrials,Trading Companies & Distributors,,False,SP400
+ALGM,ALGM,False,Allegro MicroSystems,Information Technology,Semiconductors,,False,SP400
+ALLY,ALLY,False,Ally Financial,Financials,Consumer Finance,,False,SP400
+ALSN,ALSN,False,Allison Transmission,Industrials,Construction Machinery & Heavy Transportation Equipment,,False,SP400
+ALV,ALV,False,Autoliv,Consumer Discretionary,Automotive Parts & Equipment,,False,SP400
+AM,AM,False,Antero Midstream,Energy,Oil & Gas Storage & Transportation,,False,SP400
+AMG,AMG,False,Affiliated Managers Group,Financials,Asset Management & Custody Banks,,False,SP400
+AMH,AMH,False,American Homes 4 Rent,Real Estate,Single-Family Residential REITs,,False,SP400
+AMKR,AMKR,False,Amkor Technology,Information Technology,Semiconductors,,False,SP400
+AN,AN,False,AutoNation,Consumer Discretionary,Automotive Retail,,False,SP400
+ANF,ANF,False,Abercrombie & Fitch,Consumer Discretionary,Apparel Retail,,False,SP400
+APG,APG,False,APi Group,Industrials,Construction & Engineering,,False,SP400
+APPF,APPF,False,AppFolio,Information Technology,Application Software,,False,SP400
+AR,AR,False,Antero Resources,Energy,Oil & Gas Exploration & Production,,False,SP400
+ARMK,ARMK,False,Aramark,Consumer Discretionary,Distributors,,False,SP400
+ARW,ARW,False,Arrow Electronics,Information Technology,Technology Distributors,,False,SP400
+ARWR,ARWR,False,Arrowhead Pharmaceuticals,Health Care,Biotechnology,,False,SP400
+ASB,ASB,False,Associated Bank,Financials,Regional Banks,,False,SP400
+ASH,ASH,False,Ashland Global,Materials,Diversified Chemicals,,False,SP400
+ATI,ATI,False,ATI Inc.,Industrials,Aerospace & Defense,,False,SP400
+ATR,ATR,False,AptarGroup,Materials,"Metal, Glass & Plastic Containers",,False,SP400
+AVAV,AVAV,False,AeroVironment,Industrials,Aerospace & Defense,,False,SP400
+AVNT,AVNT,False,Avient,Materials,Specialty Chemicals,,False,SP400
+AVT,AVT,False,Avnet,Information Technology,Technology Distributors,,False,SP400
+AVTR,AVTR,False,Avantor,Health Care,Life Sciences Tools & Services,,False,SP400
+AXTA,AXTA,False,Axalta,Materials,Specialty Chemicals,,False,SP400
+AYI,AYI,False,Acuity Brands,Industrials,Electrical Components & Equipment,,False,SP400
+BAH,BAH,False,Booz Allen Hamilton,Industrials,Research & Consulting Services,,False,SP400
+BC,BC,False,Brunswick,Consumer Discretionary,Leisure Products,,False,SP400
+BCO,BCO,False,Brink's,Industrials,Security & Alarm Services,,False,SP400
+BDC,BDC,False,Belden Inc.,Information Technology,Electronic Components,,False,SP400
+BHF,BHF,False,Brighthouse Financial,Financials,Life & Health Insurance,,False,SP400
+BILL,BILL,False,Bill Holdings,Information Technology,Application Software,,False,SP400
+BJ,BJ,False,BJ's Wholesale Club,Consumer Staples,Consumer Staples Merchandise Retail,,False,SP400
+BMRN,BMRN,False,BioMarin Pharmaceutical,Health Care,Biotechnology,,False,SP400
+BRKR,BRKR,False,Bruker,Health Care,Health Care Equipment,,False,SP400
+BROS,BROS,False,Dutch Bros Inc.,Consumer Discretionary,Restaurants,,False,SP400
+BRX,BRX,False,Brixmor Property Group,Real Estate,Retail REITs,,False,SP400
+BSY,BSY,False,Bentley Systems,Information Technology,Application Software,,False,SP400
+BTSG,BTSG,False,BrightSpring Health Services,Health Care,Health Care Services,,False,SP400
+BURL,BURL,False,Burlington Stores,Consumer Discretionary,Apparel Retail,,False,SP400
+BWXT,BWXT,False,BWX Technologies,Industrials,Aerospace & Defense,,False,SP400
+BYD,BYD,False,Boyd Gaming,Consumer Discretionary,Casinos & Gaming,,False,SP400
+CACI,CACI,False,CACI International,Industrials,Diversified Support Services,,False,SP400
+CAR,CAR,False,Avis Budget Group,Industrials,Passenger Ground Transportation,,False,SP400
+CART,CART,False,Maplebear Inc.,Consumer Staples,Food Retail,,False,SP400
+CAVA,CAVA,False,Cava Group,Consumer Discretionary,Restaurants,,False,SP400
+CBSH,CBSH,False,Commerce Bancshares,Financials,Regional Banks,,False,SP400
+CBT,CBT,False,Cabot Corp,Materials,Diversified Chemicals,,False,SP400
+CCK,CCK,False,Crown Holdings,Materials,Paper & Plastic Packaging Products & Materials,,False,SP400
+CDE,CDE,False,Coeur Mining,Materials,Gold,,False,SP400
+CDP,CDP,False,COPT Defense Properties,Real Estate,Office REITs,,False,SP400
+CELH,CELH,False,Celsius Holdings,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,,False,SP400
+CFR,CFR,False,Frost Bank,Financials,Regional Banks,,False,SP400
+CG,CG,False,Carlyle Group (The),Financials,Asset Management & Custody Banks,,False,SP400
+CGNX,CGNX,False,Cognex,Information Technology,Electronic Equipment & Instruments,,False,SP400
+CHDN,CHDN,False,Churchill Downs Inc.,Consumer Discretionary,Casinos & Gaming,,False,SP400
+CHE,CHE,False,Chemed Corp.,Health Care,Health Care Services,,False,SP400
+CHH,CHH,False,Choice Hotels,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",,False,SP400
+CHRD,CHRD,False,Chord Energy,Energy,Oil & Gas Exploration & Production,,False,SP400
+CHWY,CHWY,False,Chewy,Consumer Discretionary,Other Specialty Retail,,False,SP400
+CHYM,CHYM,False,Chime Financial,Financials,Consumer Finance,,False,SP400
+CLF,CLF,False,Cleveland-Cliffs,Materials,Steel,,False,SP400
+CLH,CLH,False,Clean Harbors,Industrials,Environmental & Facilities Services,,False,SP400
+CMC,CMC,False,Commercial Metals,Materials,Steel,,False,SP400
+CNH,CNH,False,CNH Industrial,Industrials,Agricultural & Farm Machinery,,False,SP400
+CNM,CNM,False,Core & Main,Industrials,Trading Companies & Distributors,,False,SP400
+CNO,CNO,False,CNO Financial Group,Financials,Life & Health Insurance,,False,SP400
+CNX,CNX,False,CNX Resources,Energy,Oil & Gas Exploration & Production,,False,SP400
+COKE,COKE,False,Coca-Cola Consolidated,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,,False,SP400
+COLB,COLB,False,Columbia Banking System,Financials,Regional Banks,,False,SP400
+COLM,COLM,False,Columbia Sportswear,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",,False,SP400
+CORT,CORT,False,Corcept Therapeutics,Health Care,Pharmaceuticals,,False,SP400
+CR,CR,False,Crane,Industrials,Industrial Machinery & Supplies & Components,,False,SP400
+CRBG,CRBG,False,Corebridge Financial,Financials,Asset Management & Custody Banks,,False,SP400
+CROX,CROX,False,Crocs,Consumer Discretionary,Footwear,,False,SP400
+CRS,CRS,False,Carpenter Technology,Industrials,Industrial Machinery & Supplies & Components,,False,SP400
+CRUS,CRUS,False,Cirrus Logic,Information Technology,Semiconductors,,False,SP400
+CSL,CSL,False,Carlisle Companies,Industrials,Industrial Conglomerates,,False,SP400
+CTRE,CTRE,False,CareTrust REIT,Real Estate,Health Care REITs,,False,SP400
+CUBE,CUBE,False,CubeSmart,Real Estate,Industrial REITs,,False,SP400
+CUZ,CUZ,False,Cousins Properties,Real Estate,Office REITs,,False,SP400
+CVLT,CVLT,False,CommVault Systems,Information Technology,Systems Software,,False,SP400
+CW,CW,False,Curtiss-Wright,Industrials,Aerospace & Defense,,False,SP400
+CXT,CXT,False,Crane NXT,Information Technology,Electronic Equipment & Instruments,,False,SP400
+CYTK,CYTK,False,Cytokinetics,Health Care,Biotechnology,,False,SP400
+DAR,DAR,False,Darling Ingredients,Consumer Staples,Agricultural Products & Services,,False,SP400
+DBX,DBX,False,Dropbox,Information Technology,Application Software,,False,SP400
+DCI,DCI,False,Donaldson Company,Industrials,Industrial Machinery & Supplies & Components,,False,SP400
+DINO,DINO,False,HF Sinclair,Energy,Oil & Gas Refining & Marketing,,False,SP400
+DKS,DKS,False,Dick's Sporting Goods,Consumer Discretionary,Other Specialty Retail,,False,SP400
+DLB,DLB,False,Dolby,Information Technology,Application Software,,False,SP400
+DOCN,DOCN,False,DigitalOcean,Information Technology,Internet Services & Infrastructure,,False,SP400
+DOCS,DOCS,False,Doximity,Health Care,Health Care Technology,,False,SP400
+DOCU,DOCU,False,Docusign,Information Technology,Application Software,,False,SP400
+DT,DT,False,Dynatrace,Information Technology,Application Software,,False,SP400
+DTM,DTM,False,DT Midstream,Energy,Oil & Gas Storage & Transportation,,False,SP400
+DUOL,DUOL,False,Duolingo,Consumer Discretionary,Education Services,,False,SP400
+DY,DY,False,Dycom Industries,Industrials,Construction & Engineering,,False,SP400
+EAT,EAT,False,Brinker International,Consumer Discretionary,Restaurants,,False,SP400
+EEFT,EEFT,False,Euronet Worldwide,Financials,Transaction & Payment Processing Services,,False,SP400
+EGP,EGP,False,EastGroup Properties,Real Estate,Industrial REITs,,False,SP400
+EHC,EHC,False,Encompass Health,Health Care,Health Care Facilities,,False,SP400
+ELAN,ELAN,False,Elanco,Health Care,Pharmaceuticals,,False,SP400
+ELF,ELF,False,e.l.f. Beauty,Consumer Staples,Personal Care Products,,False,SP400
+ELS,ELS,False,Equity Lifestyle Properties,Real Estate,Single-Family Residential REITs,,False,SP400
+ENS,ENS,False,EnerSys,Industrials,Electrical Components & Equipment,,False,SP400
+ENSG,ENSG,False,Ensign Group,Health Care,Health Care Facilities,,False,SP400
+ENTG,ENTG,False,Entegris,Information Technology,Semiconductor Materials & Equipment,,False,SP400
+EPR,EPR,False,EPR Properties,Real Estate,Other Specialized REITs,,False,SP400
+EQH,EQH,False,Equitable Holdings,Financials,Diversified Financial Services,,False,SP400
+ESAB,ESAB,False,ESAB,Industrials,Industrial Machinery & Supplies & Components,,False,SP400
+ESNT,ESNT,False,Essent Group Ltd.,Financials,Commercial & Residential Mortgage Finance,,False,SP400
+EVR,EVR,False,Evercore,Financials,Investment Banking & Brokerage,,False,SP400
+EWBC,EWBC,False,East West Bancorp,Financials,Regional Banks,,False,SP400
+EXEL,EXEL,False,Exelixis,Health Care,Biotechnology,,False,SP400
+EXLS,EXLS,False,EXL Service,Industrials,Data Processing & Outsourced Services,,False,SP400
+EXP,EXP,False,Eagle Materials,Materials,Construction Materials,,False,SP400
+EXPO,EXPO,False,"Exponent, Inc.",Industrials,Research & Consulting Services,,False,SP400
+FAF,FAF,False,First American Financial Corporation,Financials,Property & Casualty Insurance,,False,SP400
+FBIN,FBIN,False,Fortune Brands Innovations,Industrials,Building Products,,False,SP400
+FCFS,FCFS,False,FirstCash,Financials,Consumer Finance,,False,SP400
+FCN,FCN,False,FTI Consulting,Industrials,Research & Consulting Services,,False,SP400
+FFIN,FFIN,False,First Financial Bankshares,Financials,Regional Banks,,False,SP400
+FHI,FHI,False,Federated Hermes,Financials,Asset Management & Custody Banks,,False,SP400
+FHN,FHN,False,First Horizon,Financials,Regional Banks,,False,SP400
+FIVE,FIVE,False,Five Below,Consumer Discretionary,Other Specialty Retail,,False,SP400
+FLG,FLG,False,Flagstar Bank,Financials,Regional Banks,,False,SP400
+FLR,FLR,False,Fluor,Industrials,Construction & Engineering,,False,SP400
+FLS,FLS,False,Flowserve,Industrials,Industrial Machinery & Supplies & Components,,False,SP400
+FN,FN,False,Fabrinet,Information Technology,Electronic Manufacturing Services,,False,SP400
+FNB,FNB,False,FNB Corporation,Financials,Regional Banks,,False,SP400
+FND,FND,False,Floor & Decor,Consumer Discretionary,Home Improvement Retail,,False,SP400
+FNF,FNF,False,Fidelity National Financial,Financials,Property & Casualty Insurance,,False,SP400
+FORM,FORM,False,FormFactor,Information Technology,Semiconductor Materials & Equipment,,False,SP400
+FOUR,FOUR,False,Shift4,Financials,Transaction & Payment Processing Services,,False,SP400
+FR,FR,False,First Industrial Realty Trust,Real Estate,Industrial REITs,,False,SP400
+FTI,FTI,False,TechnipFMC,Energy,Oil & Gas Equipment & Services,,False,SP400
+G,G,False,Genpact,Industrials,Data Processing & Outsourced Services,,False,SP400
+GAP,GAP,False,Gap Inc.,Consumer Discretionary,Apparel Retail,,False,SP400
+GATX,GATX,False,GATX,Industrials,Construction Machinery & Heavy Transportation Equipment,,False,SP400
+GBCI,GBCI,False,Glacier Bancorp,Financials,Regional Banks,,False,SP400
+GEF,GEF,False,"Greif, Inc.",Materials,"Metal, Glass & Plastic Containers",,False,SP400
+GGG,GGG,False,Graco Inc.,Industrials,Industrial Machinery & Supplies & Components,,False,SP400
+GHC,GHC,False,Graham Holdings,Consumer Discretionary,Education Services,,False,SP400
+GKOS,GKOS,False,Glaukos,Health Care,Health Care Equipment,,False,SP400
+GLPI,GLPI,False,Gaming and Leisure Properties,Real Estate,Other Specialized REITs,,False,SP400
+GME,GME,False,GameStop,Consumer Discretionary,Computer & Electronics Retail,,False,SP400
+GMED,GMED,False,Globus Medical,Health Care,Health Care Equipment,,False,SP400
+GNTX,GNTX,False,Gentex,Consumer Discretionary,Automotive Parts & Equipment,,False,SP400
+GPK,GPK,False,Graphic Packaging,Materials,Paper & Plastic Packaging Products & Materials,,False,SP400
+GWRE,GWRE,False,Guidewire Software,Information Technology,Application Software,,False,SP400
+GXO,GXO,False,GXO Logistics,Industrials,Air Freight & Logistics,,False,SP400
+H,H,False,Hyatt,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",,False,SP400
+HAE,HAE,False,Haemonetics,Health Care,Health Care Supplies,,False,SP400
+HALO,HALO,False,Halozyme,Health Care,Biotechnology,,False,SP400
+HGV,HGV,False,Hilton Grand Vacations,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",,False,SP400
+HIMS,HIMS,False,Hims & Hers Health,Health Care,Health Care Services,,False,SP400
+HL,HL,False,Hecla Mining,Materials,Silver,,False,SP400
+HLI,HLI,False,Houlihan Lokey,Financials,Investment Banking & Brokerage,,False,SP400
+HLNE,HLNE,False,Hamilton Lane,Financials,Asset Management & Custody Banks,,False,SP400
+HOG,HOG,False,Harley-Davidson,Consumer Discretionary,Motorcycle Manufacturers,,False,SP400
+HOMB,HOMB,False,Home BancShares,Financials,Regional Banks,,False,SP400
+HQY,HQY,False,HealthEquity,Health Care,Managed Health Care,,False,SP400
+HR,HR,False,Healthcare Realty Trust,Real Estate,Health Care REITs,,False,SP400
+HRB,HRB,False,H&R Block,Consumer Discretionary,Specialized Consumer Services,,False,SP400
+HUBS,HUBS,False,HubSpot,Information Technology,Application Software,,False,SP400
+HWC,HWC,False,Hancock Whitney,Financials,Regional Banks,,False,SP400
+HXL,HXL,False,Hexcel,Industrials,Aerospace & Defense,,False,SP400
+HZN,HZN,False,Bright Horizon Energy Corporation,Utilities,Multi-Utilities,,False,SP400
+IBOC,IBOC,False,Intl Bancshares Corp,Financials,Regional Banks,,False,SP400
+IDA,IDA,False,Idacorp,Utilities,Electric Utilities,,False,SP400
+IDCC,IDCC,False,InterDigital,Information Technology,Communications Equipment,,False,SP400
+IESC,IESC,False,IES Holdings,Industrials,Construction & Engineering,,False,SP400
+INGR,INGR,False,Ingredion,Consumer Staples,Agricultural Products & Services,,False,SP400
+IPGP,IPGP,False,IPG Photonics,Information Technology,Electronic Manufacturing Services,,False,SP400
+IRT,IRT,False,Independence Realty Trust,Real Estate,Multi-Family Residential REITs,,False,SP400
+ITT,ITT,False,ITT Inc.,Industrials,Industrial Machinery & Supplies & Components,,False,SP400
+JAZZ,JAZZ,False,Jazz Pharmaceuticals,Health Care,Pharmaceuticals,,False,SP400
+JEF,JEF,False,Jefferies,Financials,Multi-Sector Holdings,,False,SP400
+JHX,JHX,False,James Hardie Industries,Materials,Construction Materials,,False,SP400
+JLL,JLL,False,Jones Lang LaSalle,Real Estate,Real Estate Services,,False,SP400
+KBH,KBH,False,KB Home,Consumer Discretionary,Homebuilding,,False,SP400
+KBR,KBR,False,"KBR, Inc.",Industrials,Diversified Support Services,,False,SP400
+KD,KD,False,Kyndryl,Information Technology,IT Consulting & Other Services,,False,SP400
+KEX,KEX,False,Kirby Corporation,Industrials,Marine Transportation,,False,SP400
+KNF,KNF,False,Knife River Corporation,Materials,Construction Materials,,False,SP400
+KNSL,KNSL,False,Kinsale Capital Group,Financials,Property & Casualty Insurance,,False,SP400
+KNX,KNX,False,Knight-Swift,Industrials,Cargo Ground Transportation,,False,SP400
+KRC,KRC,False,Kilroy Realty Corp,Real Estate,Office REITs,,False,SP400
+KRG,KRG,False,Kite Realty Group Trust,Real Estate,Retail REITs,,False,SP400
+KRYS,KRYS,False,Krystal Biotech,Health Care,Biotechnology,,False,SP400
+KTOS,KTOS,False,Kratos Defense & Security Solutions,Industrials,Aerospace & Defense,,False,SP400
+LAD,LAD,False,Lithia Motors,Consumer Discretionary,Automotive Retail,,False,SP400
+LAMR,LAMR,False,Lamar Advertising Company,Real Estate,Other Specialized REITs,,False,SP400
+LEA,LEA,False,Lear,Consumer Discretionary,Automotive Parts & Equipment,,False,SP400
+LECO,LECO,False,Lincoln Electric,Industrials,Industrial Machinery & Supplies & Components,,False,SP400
+LFUS,LFUS,False,Littelfuse,Information Technology,Electronic Components,,False,SP400
+LIVN,LIVN,False,LivaNova,Health Care,Health Care Equipment,,False,SP400
+LNTH,LNTH,False,Lantheus Holdings,Health Care,Health Care Supplies,,False,SP400
+LOPE,LOPE,False,Grand Canyon Education,Consumer Discretionary,Education Services,,False,SP400
+LPX,LPX,False,Louisiana-Pacific,Industrials,Building Products,,False,SP400
+LSCC,LSCC,False,Lattice Semiconductor,Information Technology,Semiconductors,,False,SP400
+LSTR,LSTR,False,Landstar System,Industrials,Cargo Ground Transportation,,False,SP400
+M,M,False,Macy's,Consumer Discretionary,Broadline Retail,,False,SP400
+MANH,MANH,False,Manhattan Associates,Information Technology,Application Software,,False,SP400
+MAT,MAT,False,Mattel,Consumer Discretionary,Leisure Products,,False,SP400
+MEDP,MEDP,False,Medpace,Health Care,Life Sciences Tools & Services,,False,SP400
+MIDD,MIDD,False,Middleby,Industrials,Industrial Machinery & Supplies & Components,,False,SP400
+MKSI,MKSI,False,MKS Instruments,Information Technology,Semiconductor Materials & Equipment,,False,SP400
+MLI,MLI,False,Mueller Industries,Industrials,Industrial Machinery & Supplies & Components,,False,SP400
+MMS,MMS,False,Maximus Inc.,Industrials,Data Processing & Outsourced Services,,False,SP400
+MOG.A,MOG-A,False,Moog Inc.,Industrials,Aerospace & Defense,,False,SP400
+MORN,MORN,False,"Morningstar, Inc.",Financials,Financial Exchanges & Data,,False,SP400
+MP,MP,False,MP Materials,Materials,Diversified Metals & Mining,,False,SP400
+MSA,MSA,False,MSA Safety,Industrials,Office Services & Supplies,,False,SP400
+MSM,MSM,False,MSC Industrial Direct,Industrials,Trading Companies & Distributors,,False,SP400
+MTDR,MTDR,False,Matador Resources,Energy,Oil & Gas Exploration & Production,,False,SP400
+MTG,MTG,False,MGIC Investment Corporation,Financials,Reinsurance,,False,SP400
+MTN,MTN,False,Vail Resorts,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",,False,SP400
+MTSI,MTSI,False,MACOM Technology Solutions,Information Technology,Semiconductors,,False,SP400
+MTZ,MTZ,False,MasTec,Industrials,Construction & Engineering,,False,SP400
+MUR,MUR,False,Murphy Oil,Energy,Oil & Gas Exploration & Production,,False,SP400
+MUSA,MUSA,False,Murphy USA,Consumer Discretionary,Automotive Retail,,False,SP400
+MZTI,MZTI,False,The Marzetti Company,Consumer Staples,Packaged Foods & Meats,,False,SP400
+NBIX,NBIX,False,Neurocrine Biosciences,Health Care,Biotechnology,,False,SP400
+NEU,NEU,False,NewMarket Corporation,Materials,Specialty Chemicals,,False,SP400
+NFG,NFG,False,National Fuel Gas,Utilities,Gas Utilities,,False,SP400
+NJR,NJR,False,New Jersey Resources,Utilities,Gas Utilities,,False,SP400
+NLY,NLY,False,Annaly Capital Management,Financials,Mortgage REITs,,False,SP400
+NNN,NNN,False,NNN Reit,Real Estate,Retail REITs,,False,SP400
+NOV,NOV,False,NOV Inc.,Energy,Oil & Gas Equipment & Services,,False,SP400
+NOVT,NOVT,False,Novanta,Information Technology,Electronic Equipment & Instruments,,False,SP400
+NTNX,NTNX,False,Nutanix,Information Technology,Systems Software,,False,SP400
+NVST,NVST,False,Envista Holdings,Health Care,Health Care Supplies,,False,SP400
+NVT,NVT,False,nVent Electric plc,Industrials,Electrical Components & Equipment,,False,SP400
+NXST,NXST,False,Nexstar Media Group,Communication Services,Broadcasting,,False,SP400
+NXT,NXT,False,Nextpower,Industrials,Electrical Components & Equipment,,False,SP400
+NYT,NYT,False,New York Times Company,Communication Services,Publishing,,False,SP400
+OC,OC,False,Owens Corning,Industrials,Building Products,,False,SP400
+OGE,OGE,False,OGE Energy,Utilities,Multi-Utilities,,False,SP400
+OGS,OGS,False,One Gas,Utilities,Gas Utilities,,False,SP400
+OHI,OHI,False,Omega Healthcare Investors,Real Estate,Health Care REITs,,False,SP400
+OLED,OLED,False,Universal Display,Information Technology,Semiconductors,,False,SP400
+OLLI,OLLI,False,Ollie's Bargain Outlet,Consumer Discretionary,Broadline Retail,,False,SP400
+ONB,ONB,False,Old National Bank,Financials,Regional Banks,,False,SP400
+ONTO,ONTO,False,Onto Innovation,Information Technology,Semiconductor Materials & Equipment,,False,SP400
+OPCH,OPCH,False,Option Care Health,Health Care,Health Care Facilities,,False,SP400
+ORA,ORA,False,Ormat Technologies,Utilities,Renewable Electricity,,False,SP400
+ORI,ORI,False,Old Republic International,Financials,Property & Casualty Insurance,,False,SP400
+OSK,OSK,False,Oshkosh,Industrials,Construction Machinery & Heavy Transportation Equipment,,False,SP400
+OVV,OVV,False,Ovintiv,Energy,Oil & Gas Exploration & Production,,False,SP400
+OZK,OZK,False,Bank OZK,Financials,Regional Banks,,False,SP400
+PAG,PAG,False,Penske Automotive Group,Consumer Discretionary,Automotive Retail,,False,SP400
+PATH,PATH,False,UiPath,Information Technology,Systems Software,,False,SP400
+PB,PB,False,Prosperity Bancshares,Financials,Regional Banks,,False,SP400
+PBF,PBF,False,PBF Energy,Energy,Oil & Gas Refining & Marketing,,False,SP400
+PCTY,PCTY,False,Paylocity,Industrials,Human Resource & Employment Services,,False,SP400
+PEGA,PEGA,False,Pegasystems,Information Technology,Application Software,,False,SP400
+PEN,PEN,False,"Penumbra, Inc.",Health Care,Health Care Equipment,,False,SP400
+PFGC,PFGC,False,Performance Food Group,Consumer Staples,Food Distributors,,False,SP400
+PII,PII,False,Polaris,Consumer Discretionary,Leisure Products,,False,SP400
+PINS,PINS,False,Pinterest,Communication Services,Interactive Home Entertainment,,False,SP400
+PK,PK,False,Park Hotels & Resorts,Real Estate,Hotel & Resort REITs,,False,SP400
+PLNT,PLNT,False,Planet Fitness,Consumer Discretionary,Leisure Facilities,,False,SP400
+PNFP,PNFP,False,Pinnacle Financial Partners,Financials,Regional Banks,,False,SP400
+POR,POR,False,Portland General Electric,Utilities,Electric Utilities,,False,SP400
+POST,POST,False,Post Holdings,Consumer Staples,Packaged Foods & Meats,,False,SP400
+PPC,PPC,False,Pilgrim's Pride,Consumer Staples,Packaged Foods & Meats,,False,SP400
+PR,PR,False,Permian Resources,Energy,Oil & Gas Exploration & Production,,False,SP400
+PRI,PRI,False,Primerica,Financials,Life & Health Insurance,,False,SP400
+PSN,PSN,False,Parsons Corporation,Industrials,Aerospace & Defense,,False,SP400
+PVH,PVH,False,PVH Corp.,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",,False,SP400
+QLYS,QLYS,False,Qualys,Information Technology,Systems Software,,False,SP400
+R,R,False,Ryder,Industrials,Cargo Ground Transportation,,False,SP400
+RBA,RBA,False,RB Global,Industrials,Diversified Support Services,,False,SP400
+RBC,RBC,False,RBC Bearings,Industrials,Industrial Machinery & Supplies & Components,,False,SP400
+REXR,REXR,False,Rexford Industrial Realty,Real Estate,Industrial REITs,,False,SP400
+RGA,RGA,False,Reinsurance Group of America,Financials,Reinsurance,,False,SP400
+RGEN,RGEN,False,Repligen,Health Care,Biotechnology,,False,SP400
+RGLD,RGLD,False,Royal Gold,Materials,Gold,,False,SP400
+RH,RH,False,RH,Consumer Discretionary,Homefurnishing Retail,,False,SP400
+RLI,RLI,False,RLI Corp.,Financials,Property & Casualty Insurance,,False,SP400
+RMBS,RMBS,False,Rambus,Information Technology,Semiconductors,,False,SP400
+RNR,RNR,False,RenaissanceRe,Financials,Reinsurance,,False,SP400
+ROIV,ROIV,False,Roivant Sciences,Health Care,Biotechnology,,False,SP400
+RPM,RPM,False,RPM International,Materials,Specialty Chemicals,,False,SP400
+RRC,RRC,False,Range Resources,Energy,Oil & Gas Exploration & Production,,False,SP400
+RRX,RRX,False,Regal Rexnord,Industrials,Electrical Components & Equipment,,False,SP400
+RS,RS,False,"Reliance, Inc.",Materials,Steel,,False,SP400
+RYAN,RYAN,False,Ryan Specialty,Financials,Insurance Brokers,,False,SP400
+RYN,RYN,False,Rayonier,Real Estate,Timber REITs,,False,SP400
+SAIA,SAIA,False,Saia,Industrials,Cargo Ground Transportation,,False,SP400
+SAIC,SAIC,False,Science Applications Intl Corp,Industrials,Diversified Support Services,,False,SP400
+SANM,SANM,False,Sanmina Corporation,Information Technology,Electronic Manufacturing Services,,False,SP400
+SARO,SARO,False,StandardAero,Industrials,Aerospace & Defense,,False,SP400
+SBRA,SBRA,False,Sabra Health Care REIT,Real Estate,Health Care REITs,,False,SP400
+SCI,SCI,False,Service Corp Intl,Consumer Discretionary,Specialized Consumer Services,,False,SP400
+SEIC,SEIC,False,SEI Investments Company,Financials,Asset Management & Custody Banks,,False,SP400
+SF,SF,False,Stifel,Financials,Investment Banking & Brokerage,,False,SP400
+SFM,SFM,False,Sprouts Farmers Market,Consumer Staples,Food Retail,,False,SP400
+SGI,SGI,False,Somnigroup International,Consumer Discretionary,Home Furnishings,,False,SP400
+SHC,SHC,False,Sotera Health,Health Care,Health Care Services,,False,SP400
+SIGI,SIGI,False,Selective Insurance Group,Financials,Property & Casualty Insurance,,False,SP400
+SIRI,SIRI,False,SiriusXM,Communication Services,Broadcasting,,False,SP400
+SITM,SITM,False,SiTime,Information Technology,Semiconductors,,False,SP400
+SLAB,SLAB,False,Silicon Labs,Information Technology,Semiconductors,,False,SP400
+SLGN,SLGN,False,Silgan Holdings,Materials,"Metal, Glass & Plastic Containers",,False,SP400
+SLM,SLM,False,SLM Corp,Financials,Consumer Finance,,False,SP400
+SMG,SMG,False,Scotts Miracle-Gro Company,Materials,Fertilizers & Agricultural Chemicals,,False,SP400
+SMTC,SMTC,False,Semtech,Information Technology,Semiconductors,,False,SP400
+SN,SN,False,SharkNinja,Consumer Discretionary,Household Appliances,,False,SP400
+SNX,SNX,False,TD Synnex,Information Technology,Technology Distributors,,False,SP400
+SOLS,SOLS,False,Solstice Advanced Materials,Materials,Specialty Chemicals,,False,SP400
+SON,SON,False,Sonoco,Materials,Paper & Plastic Packaging Products & Materials,,False,SP400
+SPXC,SPXC,False,SPX Technologies,Industrials,Industrial Machinery & Supplies & Components,,False,SP400
+SR,SR,False,Spire,Utilities,Gas Utilities,,False,SP400
+SSB,SSB,False,South State Bank,Financials,Regional Banks,,False,SP400
+SSD,SSD,False,Simpson Manufacturing,Industrials,Building Products,,False,SP400
+ST,ST,False,Sensata Technologies,Industrials,Electrical Components & Equipment,,False,SP400
+STAG,STAG,False,STAG Industrial,Real Estate,Industrial REITs,,False,SP400
+STRL,STRL,False,Sterling Infrastructure,Industrials,Construction & Engineering,,False,SP400
+STWD,STWD,False,Starwood Property Trust,Financials,Mortgage REITs,,False,SP400
+SUI,SUI,False,Sun Communities,Real Estate,Single-Family Residential REITs,,False,SP400
+SWX,SWX,False,Southwest Gas Corp,Utilities,Gas Utilities,,False,SP400
+SYNA,SYNA,False,Synaptics,Information Technology,Semiconductors,,False,SP400
+TCBI,TCBI,False,Texas Capital Bancshares,Financials,Regional Banks,,False,SP400
+TEX,TEX,False,Terex,Industrials,Construction Machinery & Heavy Transportation Equipment,,False,SP400
+THC,THC,False,Tenet Health,Health Care,Health Care Facilities,,False,SP400
+THG,THG,False,Hanover Insurance,Financials,Property & Casualty Insurance,,False,SP400
+THO,THO,False,Thor Industries,Consumer Discretionary,Leisure Products,,False,SP400
+TKR,TKR,False,Timken,Industrials,Industrial Machinery & Supplies & Components,,False,SP400
+TLN,TLN,False,Talen Energy,Utilities,Independent Power Producers & Energy Traders,,False,SP400
+TNL,TNL,False,Travel + Leisure Co.,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",,False,SP400
+TOL,TOL,False,Toll Brothers,Consumer Discretionary,Homebuilding,,False,SP400
+TOST,TOST,False,"Toast, Inc.",Financials,Transaction & Payment Processing Services,,False,SP400
+TREX,TREX,False,Trex,Industrials,Building Products,,False,SP400
+TRU,TRU,False,TransUnion,Industrials,Research & Consulting Services,,False,SP400
+TTC,TTC,False,Toro,Industrials,Agricultural & Farm Machinery,,False,SP400
+TTEK,TTEK,False,Tetra Tech,Industrials,Construction & Engineering,,False,SP400
+TTMI,TTMI,False,TTM Technologies,Information Technology,Electronic Manufacturing Services,,False,SP400
+TXNM,TXNM,False,TXNM Energy,Utilities,Electric Utilities,,False,SP400
+TXRH,TXRH,False,Texas Roadhouse,Consumer Discretionary,Restaurants,,False,SP400
+UBSI,UBSI,False,United Bankshares,Financials,Regional Banks,,False,SP400
+UFPI,UFPI,False,UFP Industries,Industrials,Building Products,,False,SP400
+UGI,UGI,False,UGI Corp,Utilities,Gas Utilities,,False,SP400
+ULS,ULS,False,UL Solutions,Industrials,Research & Consulting Services,,False,SP400
+UMBF,UMBF,False,UMB Financial Corp.,Financials,Regional Banks,,False,SP400
+UNM,UNM,False,Unum,Financials,Life & Health Insurance,,False,SP400
+USFD,USFD,False,US Foods,Consumer Staples,Food Distributors,,False,SP400
+UTHR,UTHR,False,United Therapeutics,Health Care,Biotechnology,,False,SP400
+VAL,VAL,False,Valaris,Energy,Oil & Gas Drilling,,False,SP400
+VC,VC,False,Visteon,Consumer Discretionary,Automotive Parts & Equipment,,False,SP400
+VIAV,VIAV,False,Viavi Solutions,Information Technology,Communications Equipment,,False,SP400
+VICR,VICR,False,Vicor Corporation,Industrials,Electrical Components & Equipment,,False,SP400
+VLY,VLY,False,Valley Bank,Financials,Regional Banks,,False,SP400
+VMI,VMI,False,Valmont Industries,Industrials,Industrial Machinery & Supplies & Components,,False,SP400
+VNOM,VNOM,False,Viper Energy,Energy,Oil & Gas Storage & Transportation,,False,SP400
+VNT,VNT,False,Vontier,Information Technology,Electronic Equipment & Instruments,,False,SP400
+VOYA,VOYA,False,Voya Financial,Financials,Multi-Sector Holdings,,False,SP400
+VVV,VVV,False,Valvoline,Consumer Discretionary,Automotive Retail,,False,SP400
+WAL,WAL,False,Western Alliance Bancorporation,Financials,Regional Banks,,False,SP400
+WCC,WCC,False,WESCO International,Industrials,Trading Companies & Distributors,,False,SP400
+WEX,WEX,False,WEX Inc.,Financials,Transaction & Payment Processing Services,,False,SP400
+WFRD,WFRD,False,Weatherford International,Energy,Oil & Gas Equipment & Services,,False,SP400
+WH,WH,False,Wyndham Hotels & Resorts,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",,False,SP400
+WING,WING,False,Wingstop,Consumer Discretionary,Restaurants,,False,SP400
+WLK,WLK,False,Westlake Corporation,Materials,Specialty Chemicals,,False,SP400
+WMG,WMG,False,Warner Music Group,Communication Services,Movies & Entertainment,,False,SP400
+WMS,WMS,False,Advanced Drainage Systems,Industrials,Building Products,,False,SP400
+WPC,WPC,False,W. P. Carey,Real Estate,Diversified REITs,,False,SP400
+WSO,WSO,False,Watsco,Industrials,Trading Companies & Distributors,,False,SP400
+WTFC,WTFC,False,Wintrust Financial,Financials,Regional Banks,,False,SP400
+WTRG,WTRG,False,Essential Utilities,Utilities,Water Utilities,,False,SP400
+WTS,WTS,False,Watts Water Technologies,Industrials,Building Products,,False,SP400
+WWD,WWD,False,"Woodward, Inc.",Industrials,Electrical Components & Equipment,,False,SP400
+XPO,XPO,False,"XPO, Inc.",Industrials,Cargo Ground Transportation,,False,SP400
+YETI,YETI,False,Yeti Holdings,Consumer Discretionary,Leisure Products,,False,SP400
+AAMI,AAMI,False,Acadian Asset Management Inc.,Financials,Asset Management & Custody Banks,0001748824,False,SP600
+AAT,AAT,False,American Assets Trust,Real Estate,Diversified REITs,0001500217,False,SP600
+ABCB,ABCB,False,Ameris Bancorp,Financials,Regional Banks,0000351569,False,SP600
+ABG,ABG,False,Asbury Automotive Group,Consumer Discretionary,Automotive Retail,0001144980,False,SP600
+ABM,ABM,False,"ABM Industries, Inc.",Industrials,Environmental & Facilities Services,0000771497,False,SP600
+ABR,ABR,False,Arbor Realty Trust,Financials,Mortgage REITs,0001253986,False,SP600
+ACA,ACA,False,"Arcosa, Inc.",Industrials,Construction & Engineering,0001739445,False,SP600
+ACAD,ACAD,False,Acadia Pharmaceuticals,Health Care,Pharmaceuticals,0001070494,False,SP600
+ACHC,ACHC,False,Acadia Healthcare,Health Care,Health Care Facilities,0001520697,False,SP600
+ACIW,ACIW,False,ACI Worldwide,Information Technology,Application Software,0000935036,False,SP600
+ACLS,ACLS,False,"Axcelis Technologies, Inc.",Information Technology,Semiconductor Materials & Equipment,0001113232,False,SP600
+ACMR,ACMR,False,"ACM Research, Inc.",Information Technology,Semiconductor Materials & Equipment,0001680062,False,SP600
+ACT,ACT,False,"Enact Holdings, Inc.",Financials,Commercial & Residential Mortgage Finance,0001823529,False,SP600
+ADAM,ADAM,False,"Adamas Trust, Inc.",Real Estate,Mortgage REITs,0001273685,False,SP600
+ADEA,ADEA,False,"Adeia, Inc.",Information Technology,IT Consulting & Other Services,0001803696,False,SP600
+ADIG,ADIG,False,ADI Global Distribution,Information Technology,Electronic Equipment & Instruments,0002105139,False,SP600
+ADMA,ADMA,False,"ADMA Biologics, Inc.",Health Care,Biotechnology,0001368514,False,SP600
+ADNT,ADNT,False,Adient,Consumer Discretionary,Automotive Parts & Equipment,0001670541,False,SP600
+ADT,ADT,False,ADT Inc.,Consumer Discretionary,Specialized Consumer Services,0001703056,False,SP600
+ADUS,ADUS,False,Addus HomeCare Corp.,Health Care,Health Care Services,0001468328,False,SP600
+AEO,AEO,False,American Eagle Outfitters,Consumer Discretionary,Apparel Retail,0000919012,False,SP600
+AESI,AESI,False,"Atlas Energy Solutions, Inc.",Energy,Oil & Gas Equipment & Services,0001984060,False,SP600
+AGNT,AGNT,False,"eXp World Holdings, Inc.",Real Estate,Real Estate Services,0001495932,False,SP600
+AGO,AGO,False,Assured Guaranty Ltd.,Financials,Property & Casualty Insurance,0001273813,False,SP600
+AGX,AGX,False,"Argan, Inc.",Industrials,Construction & Engineering,0000100591,False,SP600
+AGYS,AGYS,False,"Agilysys, Inc.",Information Technology,Application Software,0000078749,False,SP600
+AHCO,AHCO,False,AdaptHealth Corp.,Health Care,Health Care Equipment,0001725255,False,SP600
+AIN,AIN,False,Albany International Corp.,Industrials,Industrial Machinery & Supplies & Components,0000819793,False,SP600
+AIR,AIR,False,AAR Corp.,Industrials,Aerospace & Defense,0000001750,False,SP600
+AKR,AKR,False,Acadia Realty Trust,Real Estate,Retail REITs,0000899629,False,SP600
+ALG,ALG,False,Alamo Group,Industrials,Construction Machinery & Heavy Transportation Equipment,0000897077,False,SP600
+ALGT,ALGT,False,Allegiant Travel Company,Industrials,Passenger Airlines,0001362468,False,SP600
+ALHC,ALHC,False,"Alignment Healthcare, Inc.",Health Care,Health Care Services,0001832466,False,SP600
+ALKS,ALKS,False,Alkermes plc,Health Care,Pharmaceuticals,0001520262,False,SP600
+ALRM,ALRM,False,"Alarm.Com, Inc.",Financials,Application Software,0001459200,False,SP600
+AMN,AMN,False,"Amn Healthcare Services, Inc.",Health Care,Health Care Services,0001142750,False,SP600
+AMPH,AMPH,False,"Amphstar Pharmaceuticals, Inc.",Health Care,Pharmaceuticals,0001297184,False,SP600
+AMR,AMR,False,"Alpha Metallurgical Resources, Inc.",Materials,Steel,0001704715,False,SP600
+AMRX,AMRX,False,Amneal Pharmaceuticals,Health Care,Pharmaceuticals,0001723128,False,SP600
+AMSF,AMSF,False,"Amerisafe, Inc.",Financials,Property & Casualty Insurance,0001018979,False,SP600
+AMTM,AMTM,False,Amentum,Industrials,Diversified Support Services,0002011286,False,SP600
+ANDE,ANDE,False,"The Andersons, Inc.",Consumer Staples,Food Distributors,0000821026,False,SP600
+ANIP,ANIP,False,"ANI Pharmaceuticals, Inc.",Health Care,Pharmaceuticals,0001023024,False,SP600
+AORT,AORT,False,Artivion,Health Care,Health Care Equipment,0000784199,False,SP600
+AOSL,AOSL,False,"Alpha and Omega Semiconductor, Ltd.",Information Technology,Semiconductors,0001387467,False,SP600
+APAM,APAM,False,"Artisan Partners Asset Management, Inc.",Financials,Asset Management & Custody Banks,0001517302,False,SP600
+APLE,APLE,False,"Apple Hospitality REIT, Inc.",Real Estate,Hotel & Resort REITs,0001418121,False,SP600
+APOG,APOG,False,"Apogee Enterprises, Inc.",Industrials,Building Products,0000006845,False,SP600
+ARCB,ARCB,False,ArcBest Corp.,Industrials,Cargo Ground Transportation,0000894405,False,SP600
+ARLO,ARLO,False,Arlo Technologies,Information Technology,Communications Equipment,0001736946,False,SP600
+AROC,AROC,False,"Archrock, Inc.",Energy,Oil & Gas Equipment & Services,0001389050,False,SP600
+ARR,ARR,False,Armour Residential REIT,Real Estate,Mortgage REITs,0001428205,False,SP600
+ASO,ASO,False,Academy Sports + Outdoors,Consumer Discretionary,Other Specialty Retail,0001817358,False,SP600
+ASTE,ASTE,False,"Astec Industries, Inc.",Industrials,Construction Machinery & Heavy Transportation Equipment,0000792987,False,SP600
+ASTH,ASTH,False,"Astrana Health, Inc.",Health Care,Health Care Facilities,0001083446,False,SP600
+ATEN,ATEN,False,"A10 Networks, Inc.",Information Technology,Systems Software,0001580808,False,SP600
+ATMU,ATMU,False,Atmus Filtration Technologies Inc.,Industrials,Industrial Machinery & Supplies & Components,0001921963,False,SP600
+AUB,AUB,False,"Atlantic Union Bankshares, Corp.",Financials,Regional Banks,0000883948,False,SP600
+AVA,AVA,False,Avista Corporation,Utilities,Multi-Utilities,0000104918,False,SP600
+AWI,AWI,False,"Armstrong World Industries, Inc.",Industrials,Building Products,0000007431,False,SP600
+AWR,AWR,False,American States Water Company,Utilities,Water Utilities,0001056903,False,SP600
+AX,AX,False,"Axos Financial, Inc.",Financials,Regional Banks,0001299709,False,SP600
+AZTA,AZTA,False,"Azenta, Inc.",Health Care,Life Sciences Tools & Services,0000933974,False,SP600
+AZZ,AZZ,False,"AZZ, Inc.",Industrials,Heavy Electrical Equipment,0000008947,False,SP600
+BANC,BANC,False,"Banc Of California, Inc.",Financials,Regional Banks,0001169770,False,SP600
+BANF,BANF,False,Bancfirst Corp,Financials,Regional Banks,0000760498,False,SP600
+BANR,BANR,False,Banner Corporation,Financials,Regional Banks,0000946673,False,SP600
+BBT,BBT,False,Beacon Financial Corp.,Financials,Regional Banks,0001108134,False,SP600
+BCC,BCC,False,Boise Cascade,Industrials,Building Products,0001328581,False,SP600
+BCPC,BCPC,False,Balchem Corporation,Materials,Specialty Chemicals,0000009326,False,SP600
+BFAM,BFAM,False,Bright Horizons Family Solutions Inc.,Consumer Discretionary,Specialized Consumer Services,0001437578,False,SP600
+BFH,BFH,False,"Bread Financial Holdings, Inc.",Financials,Consumer Finance,0001101215,False,SP600
+BFS,BFS,False,"Saul Centers, Inc.",Real Estate,Retail REITs,0000907254,False,SP600
+BGC,BGC,False,"BGC Group, Inc.",Financials,Investment Banking & Brokerage,0001094831,False,SP600
+BHE,BHE,False,"Benchmark Electronics, Inc.",Information Technology,Electronic Manufacturing Services,0000863436,False,SP600
+BJRI,BJRI,False,"BJ's Restaurants, Inc.",Consumer Discretionary,Restaurants,0001013488,False,SP600
+BKE,BKE,False,"The Buckle, Inc.",Consumer Discretionary,Apparel Retail,0000885245,False,SP600
+BKU,BKU,False,"BankUnited, Inc.",Financials,Regional Banks,0001504008,False,SP600
+BL,BL,False,"BlackLine Systems, Inc.",Information Technology,Application Software,0001666134,False,SP600
+BLFS,BLFS,False,"BioLife Solutions, Inc.",Health Care,Health Care Supplies,0000834365,False,SP600
+BLKB,BLKB,False,Blackbaud,Information Technology,Application Software,0001280058,False,SP600
+BMI,BMI,False,"Badger Meter, Inc.",Information Technology,Electronic Equipment & Instruments,0000009092,False,SP600
+BNL,BNL,False,"Broadstone Net Lease, Inc.",Real Estate,Industrial REITs,0001424182,False,SP600
+BOH,BOH,False,Bank of Hawaii,Financials,Regional Banks,0000046195,False,SP600
+BOOT,BOOT,False,"Boot Barn Holdings, Inc.",Consumer Discretionary,Apparel Retail,0001610250,False,SP600
+BOX,BOX,False,"Box, Inc.",Information Technology,Application Software,0001372612,False,SP600
+BRC,BRC,False,Brady Corporation,Industrials,Commercial Printing,0000746598,False,SP600
+BTU,BTU,False,"Peabody Energy, Inc.",Energy,Coal & Consumable Fuels,0001064728,False,SP600
+BXMT,BXMT,False,"Blackstone Mortgage Trust, Inc.",Financials,Mortgage REITs,0001061630,False,SP600
+CACC,CACC,False,Credit Acceptance,Financials,Specialized Finance,0000885550,False,SP600
+CAKE,CAKE,False,"The Cheesecake Factory, Inc.",Consumer Discretionary,Restaurants,0000887596,False,SP600
+CALM,CALM,False,"Cal-Maine Foods, Inc.",Consumer Staples,Packaged Foods & Meats,0000016160,False,SP600
+CALX,CALX,False,Calix,Information Technology,Application Software,0001406666,False,SP600
+CALY,CALY,False,Callaway Golf Company,Consumer Discretionary,Leisure Products,0000837465,False,SP600
+CARG,CARG,False,CarGurus,Communication Services,Interactive Media & Services,0001494259,False,SP600
+CASH,CASH,False,"Pathward Financial, Inc.",Financials,Regional Banks,0000907471,False,SP600
+CATY,CATY,False,Cathay General Bancorp,Financials,Regional Banks,0000861842,False,SP600
+CBRL,CBRL,False,Cracker Barrel,Consumer Discretionary,Restaurants,0001067294,False,SP600
+CBU,CBU,False,"Community Bank System, Inc.",Financials,Regional Banks,0000723188,False,SP600
+CC,CC,False,Chemours,Materials,Diversified Chemicals,0001627223,False,SP600
+CCOI,CCOI,False,"Cogent Communications Holdings, Inc.",Communication Services,Alternative Carriers,0001158324,False,SP600
+CCS,CCS,False,"Century Communities, Inc.",Consumer Discretionary,Homebuilding,0001576940,False,SP600
+CENT,CENT,False,Central Garden & Pet Company,Consumer Staples,Household Products,0000887733,False,SP600
+CENTA,CENTA,False,Central Garden & Pet Company (Class A),Consumer Staples,Household Products,0000887733,False,SP600
+CENX,CENX,False,Century Aluminum Company,Materials,Aluminum,0000949157,False,SP600
+CERT,CERT,False,"Certara, Inc.",Health Care,Health Care Technology,0001827090,False,SP600
+CFFN,CFFN,False,Capitol Federal Savings Bank,Financials,Regional Banks,0001490906,False,SP600
+CHCO,CHCO,False,City Holding Company,Financials,Regional Banks,0000726854,False,SP600
+CHEF,CHEF,False,"Chefs' Warehouse, Inc.",Consumer Staples,Food Distributors,0001517175,False,SP600
+CLSK,CLSK,False,"CleanSpark, Inc.",Information Technology,Internet Services & Infrastructure,0000827876,False,SP600
+CNK,CNK,False,"Cinemark Holdings, Inc.",Communication Services,Movies & Entertainment,0001385280,False,SP600
+CNMD,CNMD,False,CONMED Corporation,Health Care,Health Care Equipment,0000816956,False,SP600
+CNR,CNR,False,"Core Natural Resources, Inc.",Energy,Coal & Consumable Fuels,0001710366,False,SP600
+CNS,CNS,False,"Cohen & Steers, Inc.",Financials,Asset Management & Custody Banks,0001284812,False,SP600
+CNXC,CNXC,False,Concentrix,Industrials,Data Processing & Outsourced Services,0001803599,False,SP600
+CNXN,CNXN,False,"PC Connection, Inc.",Information Technology,Technology Distributors,0001050377,False,SP600
+COCO,COCO,False,The Vita Coco Company,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,0001482981,False,SP600
+COHU,COHU,False,"Cohu, Inc.",Information Technology,Semiconductor Materials & Equipment,0000021535,False,SP600
+COLL,COLL,False,"Collegium Pharmaceutical, Inc.",Health Care,Pharmaceuticals,0001267565,False,SP600
+CON,CON,False,"Concentra Group Holdings Parent, Inc.",Health Care,Health Care Services,0002014596,False,SP600
+COTY,COTY,False,Coty,Consumer Staples,Personal Care Products,0001024305,False,SP600
+CPF,CPF,False,Central Pacific Financial Corp.,Financials,Regional Banks,0000701347,False,SP600
+CPK,CPK,False,Chesapeake Utilities Corp.,Utilities,Gas Utilities,0000019745,False,SP600
+CRC,CRC,False,California Resources Corporation,Energy,Oil & Gas Exploration & Production,0001609253,False,SP600
+CRGY,CRGY,False,Crescent Energy Company,Energy,Oil & Gas Exploration & Production,0001866175,False,SP600
+CRI,CRI,False,"Carter's, Inc.",Consumer Discretionary,"Apparel, Accessories & Luxury Goods",0001060822,False,SP600
+CRK,CRK,False,"Comstock Resources, Inc.",Energy,Oil & Gas Exploration & Production,0000023194,False,SP600
+CRSR,CRSR,False,Corsair Gaming,Information Technology,"Technology Hardware, Storage & Peripherals",0001743759,False,SP600
+CRVL,CRVL,False,CorVel Corporation,Health Care,Health Care Services,0000874866,False,SP600
+CSR,CSR,False,Centerspace Trust,Real Estate,Multi-Family Residential REITs,0000798359,False,SP600
+CSW,CSW,False,"CSW Industrials, Inc.",Industrials,Industrial Conglomerates,0001624794,False,SP600
+CTS,CTS,False,CTS Corporation,Information Technology,Electronic Manufacturing Services,0000026058,False,SP600
+CUBI,CUBI,False,"Customers Bancorp, Inc.",Financials,Regional Banks,0001488813,False,SP600
+CURB,CURB,False,Curbline Properties Corp.,Real Estate,Retail REITs,0002027317,False,SP600
+CVBF,CVBF,False,CVB Financial Corp.,Financials,Regional Banks,0000354647,False,SP600
+CVCO,CVCO,False,"Cavco Industries, Inc.",Consumer Discretionary,Homebuilding,0000278166,False,SP600
+CVI,CVI,False,"CVR Energy, Inc.",Energy,Oil & Gas Refining & Marketing,0001376139,False,SP600
+CVSA,CVSA,False,Covista Inc.,Consumer Discretionary,Education Services,0000730464,False,SP600
+CWEN,CWEN,False,"Clearway Energy, Inc. (Class C)",Utilities,Renewable Electricity,0001567683,False,SP600
+CWEN.A,CWEN-A,False,"Clearway Energy, Inc. (Class A)",Utilities,Renewable Electricity,0001567683,False,SP600
+CWK,CWK,False,Cushman & Wakefield plc,Real Estate,Real Estate Services,0001628369,False,SP600
+CWST,CWST,False,"Casella Waste Systems, Inc.",Industrials,Environmental & Facilities Services,0000911177,False,SP600
+CWT,CWT,False,California Water Service Group,Utilities,Water Utilities,0001035201,False,SP600
+CXM,CXM,False,"Sprinklr, Inc.",Information Technology,Application Software,0001569345,False,SP600
+CXW,CXW,False,CoreCivic,Industrials,Diversified Support Services,0001070985,False,SP600
+DAN,DAN,False,Dana Incorporated,Consumer Discretionary,Automotive Parts & Equipment,0000026780,False,SP600
+DAVE,DAVE,False,"Dave, Inc.",Financials,Consumer Finance,0001841408,False,SP600
+DBD,DBD,False,Diebold Nixdorf,Information Technology,Electronic Equipment & Instruments,0000028823,False,SP600
+DCH,DCH,False,Dauch Corporation,Consumer Discretionary,Automotive Parts & Equipment,0001062231,False,SP600
+DCOM,DCOM,False,"Dime Community Bancshares, Inc.",Financials,Regional Banks,0000846617,False,SP600
+DEA,DEA,False,"Easterly Government Properties, Inc.",Real Estate,Office REITs,0001622194,False,SP600
+DEI,DEI,False,Douglas Emmett,Real Estate,Office REITs,0001364250,False,SP600
+DFH,DFH,False,"Dream Finders Homes, Inc.",Consumer Discretionary,Homebuilding,0001825088,False,SP600
+DFIN,DFIN,False,"Donnelley Financial Solutions, Inc.",Financials,Financial Exchanges & Data,0001669811,False,SP600
+DGII,DGII,False,Digi International Inc.,Information Technology,Communications Equipment,0000854775,False,SP600
+DIOD,DIOD,False,Diodes Incorporated,Information Technology,Semiconductors,0000029002,False,SP600
+DLX,DLX,False,Deluxe Corporation,Industrials,Commercial Printing,0000027996,False,SP600
+DMC,DMC,False,Del Monte Corporation,Consumer Staples,Packaged Foods & Meats,0001047340,False,SP600
+DNOW,DNOW,False,NOW Inc,Industrials,Trading Companies & Distributors,0001599617,False,SP600
+DORM,DORM,False,"Dorman Products, Inc.",Consumer Discretionary,Automotive Parts & Equipment,0000868780,False,SP600
+DRH,DRH,False,DiamondRock Hospitality Company,Real Estate,Hotel & Resort REITs,0001298946,False,SP600
+DV,DV,False,DoubleVerify Holdings Inc.,Communication Services,Advertising,0001819928,False,SP600
+DXPE,DXPE,False,"DXP Enterprises, Inc.",Industrials,Trading Companies & Distributors,0001020710,False,SP600
+EBC,EBC,False,"Eastern Bankshares, Inc.",Financials,Regional Banks,0001810546,False,SP600
+ECG,ECG,False,"Everus Construction Group, Inc.",Industrials,Construction & Engineering,0002015845,False,SP600
+ECPG,ECPG,False,"Encore Capital Group, Inc.",Financials,Consumer Finance,0001084961,False,SP600
+EFC,EFC,False,"Ellington Financial, Inc.",Financials,Specialized Finance,0001411342,False,SP600
+EFOR,EFOR,False,Everforth Inc.,Information Technology,IT Consulting & Other Services,0000890564,False,SP600
+EGBN,EGBN,False,Eagle Bancorp Inc,Financials,Regional Banks,0001050441,False,SP600
+EIG,EIG,False,"Employers Holdings, Inc.",Financials,Property & Casualty Insurance,0001379041,False,SP600
+ENOV,ENOV,False,Enovis,Health Care,Health Care Equipment,0001420800,False,SP600
+ENR,ENR,False,Energizer,Consumer Staples,Household Products,0001632790,False,SP600
+ENVA,ENVA,False,"Enova International, Inc.",Financials,Consumer Finance,0001529864,False,SP600
+EPAC,EPAC,False,Enerpac Tool Group,Industrials,Industrial Machinery & Supplies & Components,0000006955,False,SP600
+EPC,EPC,False,Edgewell Personal Care,Consumer Staples,Household Products,0001096752,False,SP600
+EPRT,EPRT,False,"Essential Properties Realty Trust, Inc.",Real Estate,Diversified REITs,0001728951,False,SP600
+ESE,ESE,False,ESCO Technologies Inc.,Industrials,Industrial Machinery & Supplies & Components,0000866706,False,SP600
+ESI,ESI,False,Element Solutions,Materials,Specialty Chemicals,0001590714,False,SP600
+EVTC,EVTC,False,"EVERTEC, Inc.",Financials,Transaction & Payment Processing Services,0001559865,False,SP600
+EXTR,EXTR,False,"Extreme Networks, Inc.",Information Technology,Communications Equipment,0001078271,False,SP600
+EYE,EYE,False,National Vision Holdings,Consumer Discretionary,Other Specialty Retail,0001710155,False,SP600
+EZPW,EZPW,False,"EZCORP, Inc.",Financials,Consumer Finance,0000876523,False,SP600
+FA,FA,False,First Advantage Corporation,Industrials,Human Resource & Employment Services,0001210677,False,SP600
+FBK,FBK,False,FB Financial Corp.,Financials,Regional Banks,0001649749,False,SP600
+FBNC,FBNC,False,First Bancorp (Southern Pines NC),Financials,Regional Banks,0000811589,False,SP600
+FBP,FBP,False,First BanCorp (Puerto Rico),Financials,Regional Banks,0001057706,False,SP600
+FBRT,FBRT,False,"Franklin BSP Realty Trust, Inc.",Real Estate,Mortgage REITs,0001562528,False,SP600
+FCF,FCF,False,"First Commonwealth Financial, Corp.",Financials,Regional Banks,0000712537,False,SP600
+FCPT,FCPT,False,"Four Corners Property Trust, Inc.",Real Estate,Other Specialized REITs,0001650132,False,SP600
+FELE,FELE,False,Franklin Electric,Industrials,Industrial Machinery & Supplies & Components,0000038725,False,SP600
+FFBC,FFBC,False,First Financial Bancorp,Financials,Regional Banks,0000708955,False,SP600
+FG,FG,False,"F&G Annuities & Life, Inc.",Financials,Life & Health Insurance,0001934850,False,SP600
+FHB,FHB,False,"First Hawaiian, Inc.",Financials,Regional Banks,0000036377,False,SP600
+FIBK,FIBK,False,"First Interstate BancSystem, Inc.",Financials,Regional Banks,0000860413,False,SP600
+FIVN,FIVN,False,"Five9, Inc.",Information Technology,Application Software,0001288847,False,SP600
+FIZZ,FIZZ,False,National Beverage Corp.,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,0000069891,False,SP600
+FLO,FLO,False,Flowers Foods,Consumer Staples,Packaged Foods & Meats,0001128928,False,SP600
+FOXF,FOXF,False,Fox Factory,Consumer Discretionary,Automotive Parts & Equipment,0001424929,False,SP600
+FRPT,FRPT,False,Freshpet,Consumer Staples,Packaged Foods & Meats,0001611647,False,SP600
+FSS,FSS,False,Federal Signal Corporation,Industrials,Construction Machinery & Heavy Transportation Equipment,0000277509,False,SP600
+FTDR,FTDR,False,"Frontdoor, Inc.",Consumer Discretionary,Specialized Consumer Services,0001727263,False,SP600
+FTRE,FTRE,False,Fortrea,Health Care,Biotechnology,0001965040,False,SP600
+FUL,FUL,False,H.B. Fuller Company,Materials,Specialty Chemicals,0000039368,False,SP600
+FULT,FULT,False,Fulton Financial Corporation,Financials,Regional Banks,0000700564,False,SP600
+FUN,FUN,False,Six Flags,Consumer Discretionary,Leisure Facilities,0001999001,False,SP600
+GBX,GBX,False,"The Greenbrier Companies, Inc.",Industrials,Construction Machinery & Heavy Transportation Equipment,0000923120,False,SP600
+GEO,GEO,False,"GEO Group, Inc.",Industrials,Environmental & Facilities Services,0000923796,False,SP600
+GFF,GFF,False,Griffon Corporation,Industrials,Building Products,0000050725,False,SP600
+GIII,GIII,False,"G-III Apparel Group, Ltd.",Consumer Discretionary,"Apparel, Accessories & Luxury Goods",0000821002,False,SP600
+GNL,GNL,False,"Global Net Lease, Inc.",Real Estate,Diversified REITs,0001526113,False,SP600
+GNW,GNW,False,"Genworth Financial, Inc.",Financials,Multi-line Insurance,0001276520,False,SP600
+GO,GO,False,Grocery Outlet,Consumer Staples,Food Retail,0001771515,False,SP600
+GOLF,GOLF,False,Acushnet Company,Consumer Discretionary,Leisure Products,0001672013,False,SP600
+GPI,GPI,False,"Group 1 Automotive, Inc.",Consumer Discretionary,Automotive Retail,0001031203,False,SP600
+GPOR,GPOR,False,Gulfport Energy Corporation,Energy,Oil & Gas Exploration & Production,0000874499,False,SP600
+GRBK,GRBK,False,"Green Brick Partners, Inc.",Consumer Discretionary,Homebuilding,0001373670,False,SP600
+GSHD,GSHD,False,"Goosehead Insurance, Inc.",Financials,Insurance Brokers,0001726978,False,SP600
+GT,GT,False,Goodyear Tire and Rubber Company,Consumer Discretionary,Tires & Rubber,0000042582,False,SP600
+GTES,GTES,False,Gates Corporation,Industrials,Industrial Machinery & Supplies & Components,0001718512,False,SP600
+GTM,GTM,False,ZoomInfo,Communication Services,Interactive Media & Services,0001794515,False,SP600
+GTY,GTY,False,Getty Realty Corp.,Real Estate,Retail REITs,0001052752,False,SP600
+GVA,GVA,False,"Granite Construction, Inc.",Industrials,Construction & Engineering,0000861459,False,SP600
+HAFC,HAFC,False,Hanmi Financial Corporation,Financials,Regional Banks,0001109242,False,SP600
+HASI,HASI,False,"Hannon Armstrong Sustainable Infrastructure Capital, Inc.",Financials,Specialized Finance,0001561894,False,SP600
+HAYW,HAYW,False,"Hayward Holdings, Inc.",Industrials,Electrical Components & Equipment,0001834622,False,SP600
+HCC,HCC,False,"Warrior Met Coal, Inc.",Materials,Steel,0001691303,False,SP600
+HCI,HCI,False,"HCI Group, Inc.",Financials,Property & Casualty Insurance,0001400810,False,SP600
+HCSG,HCSG,False,"Healthcare Services Group, Inc.",Industrials,Environmental & Facilities Services,0000731012,False,SP600
+HE,HE,False,"Hawaiian Electric Industries, Inc.",Utilities,Electric Utilities,0000354707,False,SP600
+HFWA,HFWA,False,Heritage Financial Corporation,Financials,Regional Banks,0001046025,False,SP600
+HIW,HIW,False,Highwoods Properties,Real Estate,Office REITs,0000921082,False,SP600
+HLIT,HLIT,False,Harmonic Inc.,Information Technology,Communications Equipment,0000851310,False,SP600
+HLX,HLX,False,"Helix Energy Solutions Group, Inc.",Energy,Oil & Gas Equipment & Services,0000866829,False,SP600
+HMN,HMN,False,Horace Mann Educators Corporation,Financials,Multi-line Insurance,0000850141,False,SP600
+HNI,HNI,False,HNI Corporation,Industrials,Office Services & Supplies,0000048287,False,SP600
+HOPE,HOPE,False,"Hope Bancorp, Inc.",Financials,Regional Banks,0001128361,False,SP600
+HP,HP,False,"Helmerich & Payne, Inc.",Energy,Oil & Gas Drilling,0000046765,False,SP600
+HRMY,HRMY,False,"Harmony Biosciences Holdings, Inc.",Health Care,Biotechnology,0001802665,False,SP600
+HSTM,HSTM,False,"HealthStream, Inc.",Health Care,Health Care Technology,0001095565,False,SP600
+HTH,HTH,False,Hilltop Holdings Inc.,Financials,Regional Banks,0001265131,False,SP600
+HTLD,HTLD,False,"Heartland Express, Inc.",Industrials,Cargo Ground Transportation,0000799233,False,SP600
+HTO,HTO,False,H2O America,Utilities,Water Utilities,0000766829,False,SP600
+HUBG,HUBG,False,"Hub Group, Inc.",Industrials,Air Freight & Logistics,0000940942,False,SP600
+HWKN,HWKN,False,"Hawkins, Inc.",Materials,Commodity Chemicals,0000046250,False,SP600
+HZO,HZO,False,"MarineMax, Inc.",Consumer Discretionary,Other Specialty Retail,0001057060,False,SP600
+IART,IART,False,Integra Lifesciences Holdings,Health Care,Health Care Equipment,0000917520,False,SP600
+IBP,IBP,False,"Installed Building Products, Inc.",Consumer Discretionary,Homebuilding,0001580905,False,SP600
+ICHR,ICHR,False,"Ichor Holdings, Ltd.",Information Technology,Semiconductor Materials & Equipment,0001652535,False,SP600
+ICUI,ICUI,False,ICU Medical,Health Care,Health Care Supplies,0000883984,False,SP600
+IIPR,IIPR,False,"Innovative Industrial Properties, Inc.",Real Estate,Industrial REITs,0001677576,False,SP600
+INDB,INDB,False,Independent Bank Corp.,Financials,Regional Banks,0000776901,False,SP600
+INDV,INDV,False,Indivior,Health Care,Pharmaceuticals,0001625297,False,SP600
+INSP,INSP,False,"Inspire Medical Systems, Inc.",Health Care,Health Care Equipment,0001609550,False,SP600
+INSW,INSW,False,"International Seaways, Inc.",Energy,Oil & Gas Storage & Transportation,0001679049,False,SP600
+INVA,INVA,False,"Innoviva, Inc.",Health Care,Pharmaceuticals,0001080014,False,SP600
+INVX,INVX,False,"Innovex International, Inc.",Energy,Oil & Gas Equipment & Services,0001042893,False,SP600
+IOSP,IOSP,False,"Innospec, Inc.",Materials,Specialty Chemicals,0001054905,False,SP600
+IPAR,IPAR,False,"Inter Parfums, Inc.",Consumer Staples,Household Products,0000822663,False,SP600
+IRDM,IRDM,False,Iridium Communications,Communication Services,Alternative Carriers,0001418819,False,SP600
+ITGR,ITGR,False,Integer Holdings Corporation,Health Care,Health Care Equipment,0001114483,False,SP600
+ITRI,ITRI,False,"Itron, Inc.",Information Technology,Electronic Equipment & Instruments,0000780571,False,SP600
+IVT,IVT,False,InvenTrust Properties,Real Estate,Retail REITs,0001307748,False,SP600
+JBGS,JBGS,False,JBG Smith,Real Estate,Office REITs,0001689796,False,SP600
+JBLU,JBLU,False,JetBlue,Industrials,Passenger Airlines,0001158463,False,SP600
+JBSS,JBSS,False,"John B. Sanfilippo & Son, Inc.",Consumer Staples,Packaged Foods & Meats,0000880117,False,SP600
+JBTM,JBTM,False,JBT Marel Corporation,Industrials,Industrial Machinery & Supplies & Components,0001433660,False,SP600
+JJSF,JJSF,False,J&J Snack Foods Corp.,Consumer Staples,Packaged Foods & Meats,0000785956,False,SP600
+JOE,JOE,False,St. Joe Company,Real Estate,Real Estate Development,0000745308,False,SP600
+JXN,JXN,False,"Jackson Financial, Inc.",Financials,Life & Health Insurance,0001822993,False,SP600
+KAI,KAI,False,Kadant Inc.,Industrials,Industrial Machinery & Supplies & Components,0000886346,False,SP600
+KALU,KALU,False,Kaiser Aluminum Corporation,Materials,Aluminum,0000811596,False,SP600
+KFY,KFY,False,Korn/Ferry International,Industrials,Human Resource & Employment Services,0000056679,False,SP600
+KGS,KGS,False,"Kodiak Gas Services, Inc.",Energy,Oil & Gas Equipment & Services,0001767042,False,SP600
+KLIC,KLIC,False,"Kulicke and Soffa Industries, Inc.",Information Technology,Semiconductor Materials & Equipment,0000056978,False,SP600
+KMPR,KMPR,False,Kemper Corporation,Financials,Multi-line Insurance,0000860748,False,SP600
+KMT,KMT,False,Kennametal,Industrials,Industrial Machinery & Supplies & Components,0000055242,False,SP600
+KN,KN,False,Knowles Corporation,Information Technology,Electronic Components,0001587523,False,SP600
+KNTK,KNTK,False,"Kinetik Holdings, Inc.",Energy,Oil & Gas Storage & Transportation,0001692787,False,SP600
+KOP,KOP,False,"Koppers Holdings, Inc.",Materials,Commodity Chemicals,0001315257,False,SP600
+KRMN,KRMN,False,Karman Holdings,Industrials,Aerospace & Defense,0002040127,False,SP600
+KSS,KSS,False,Kohl's Corp.,Consumer Discretionary,Broadline Retail,0000885639,False,SP600
+KTB,KTB,False,Kontoor Brands,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",0001760965,False,SP600
+KWR,KWR,False,Quaker Chemical Corporation,Materials,Specialty Chemicals,0000081362,False,SP600
+LAUR,LAUR,False,"Laureate Education, Inc.",Consumer Discretionary,Education Services,0000912766,False,SP600
+LAZ,LAZ,False,Lazard,Financials,Diversified Capital Markets,0001311370,False,SP600
+LBRT,LBRT,False,"Liberty Energy, Inc.",Energy,Oil & Gas Equipment & Services,0001694028,False,SP600
+LCII,LCII,False,LCI Industries,Consumer Discretionary,Automotive Parts & Equipment,0000763744,False,SP600
+LEG,LEG,False,Leggett & Platt,Consumer Discretionary,Home Furnishings,0000058492,False,SP600
+LEU,LEU,False,Centrus Energy Corp.,Energy,Coal & Consumable Fuels,0001065059,False,SP600
+LFST,LFST,False,Lifestance Health,Health Care,Health Care Services,0001845257,False,SP600
+LGIH,LGIH,False,LGI Homes,Consumer Discretionary,Homebuilding,0001580670,False,SP600
+LIF,LIF,False,Life360,Information Technology,Application Software,0001581760,False,SP600
+LGND,LGND,False,"Ligand Pharmaceuticals, Inc.",Health Care,Biotechnology,0000886163,False,SP600
+LKFN,LKFN,False,Lakeland Financial,Financials,Regional Banks,0000721994,False,SP600
+LMAT,LMAT,False,LeMaitre Vascular,Health Care,Health Care Equipment,0001158895,False,SP600
+LNN,LNN,False,Lindsay Corporation,Materials,Agricultural & Farm Machinery,0000836157,False,SP600
+LPG,LPG,False,Dorian LPG Ltd.,Energy,Oil & Gas Storage & Transportation,0001596993,False,SP600
+LQDA,LQDA,False,Liquidia Corporation,Health Care,Pharmaceuticals,0001819576,False,SP600
+LQDT,LQDT,False,"Liquidity Services, Inc.",Industrials,Diversified Support Services,0001235468,False,SP600
+LRN,LRN,False,"Stride, Inc.",Consumer Discretionary,Education Services,0001157408,False,SP600
+LTC,LTC,False,"LTC Properties, Inc.",Real Estate,Health Care REITs,0000887905,False,SP600
+LTH,LTH,False,"Life Time Group Holdings, Inc.",Consumer Discretionary,Leisure Facilities,0001869198,False,SP600
+LXP,LXP,False,Lexington Realty Trust,Real Estate,Diversified REITs,0000910108,False,SP600
+LYFT,LYFT,False,"Lyft, Inc.",Industrials,Passenger Ground Transportation,0001759509,False,SP600
+LZ,LZ,False,"LegalZoom.com, Inc.",Industrials,Research & Consulting Services,0001286139,False,SP600
+LZB,LZB,False,"La-Z-Boy, Inc.",Consumer Discretionary,Home Furnishings,0000057131,False,SP600
+MAC,MAC,False,Macerich,Real Estate,Retail REITs,0000912242,False,SP600
+MAN,MAN,False,ManpowerGroup,Industrials,Human Resource & Employment Services,0000871763,False,SP600
+MARA,MARA,False,"MARA Holdings, Inc.",Information Technology,Internet Services & Infrastructure,0001507605,False,SP600
+MATW,MATW,False,Matthews International Corporation,Consumer Discretionary,Specialized Consumer Services,0000063296,False,SP600
+MATX,MATX,False,"Matson, Inc.",Industrials,Marine Transportation,0000003453,False,SP600
+MBC,MBC,False,"MasterBrand, Inc.",Industrials,Building Products,0001941365,False,SP600
+MBGL,MBGL,False,"Mobility Global, Inc.",Industrials,Data Processing & Outsourced Services,0002090312,False,SP600
+MBIN,MBIN,False,Merchants Bancorp,Financials,Regional Banks,0001629019,False,SP600
+MC,MC,False,Moelis & Company,Financials,Investment Banking & Brokerage,0001596967,False,SP600
+MCRI,MCRI,False,"Monarch Casino & Resort, Inc.",Consumer Discretionary,Casinos & Gaming,0000907242,False,SP600
+MCY,MCY,False,Mercury General,Financials,Property & Casualty Insurance,0000064996,False,SP600
+MD,MD,False,Pediatrix Medical Group,Health Care,Health Care Services,0000893949,False,SP600
+MDU,MDU,False,"MDU Resources Group, Inc.",Utilities,Multi-Utilities,0000067716,False,SP600
+MFP,MFP,False,"Midera Food Processing, Inc.",Industrials,Industrial Machinery & Supplies & Components,0002088281,False,SP600
+MGEE,MGEE,False,"MGE Energy, Inc.",Utilities,Electric Utilities,0001161728,False,SP600
+MGY,MGY,False,"Magnolia Oil & Gas, Corp.",Energy,Oil & Gas Exploration & Production,0001698990,False,SP600
+MHO,MHO,False,"M/I Homes, Inc.",Consumer Discretionary,Homebuilding,0000799292,False,SP600
+MIR,MIR,False,"Mirion Technologies, Inc.",Information Technology,Electronic Equipment & Instruments,0001809987,False,SP600
+MLKN,MLKN,False,"MillerKnoll, Inc.",Industrials,Office Services & Supplies,0000066382,False,SP600
+MMI,MMI,False,"Marcus & Millichap, Inc.",Real Estate,Real Estate Services,0001578732,False,SP600
+MMSI,MMSI,False,"Merit Medical Systems, Inc.",Health Care,Health Care Supplies,0000856982,False,SP600
+MPT,MPT,False,Medical Properties Trust,Real Estate,Health Care REITs,0001287865,False,SP600
+MRCY,MRCY,False,Mercury Systems,Industrials,Electrical Components & Equipment,0001049521,False,SP600
+MRP,MRP,False,"Millrose Properties, Inc.",Real Estate,Single-Family Residential REITs,0002017206,False,SP600
+MRTN,MRTN,False,"Marten Transport, Ltd.",Industrials,Cargo Ground Transportation,0000799167,False,SP600
+MSEX,MSEX,False,Middlesex Water Company,Utilities,Water Utilities,0000066004,False,SP600
+MSGK,MSGK,False,MSG Knickerbockers Corp.,Communication Services,Movies & Entertainment,0001636519,False,SP600
+MTH,MTH,False,Meritage Homes Corporation,Consumer Discretionary,Homebuilding,0000833079,False,SP600
+MTRN,MTRN,False,Materion Corp.,Materials,Diversified Metals & Mining,0001104657,False,SP600
+MTUS,MTUS,False,Metallus Inc,Materials,Steel,0001598428,False,SP600
+MTX,MTX,False,Minerals Technologies,Materials,Specialty Chemicals,0000891014,False,SP600
+MWA,MWA,False,Mueller Water Products,Industrials,Industrial Machinery & Supplies & Components,0001350593,False,SP600
+MXL,MXL,False,"MaxLinear, Inc.",Information Technology,Semiconductors,0001288469,False,SP600
+MYRG,MYRG,False,"MYR Group, Inc.",Industrials,Construction & Engineering,0000700923,False,SP600
+NABL,NABL,False,"N-able, Inc.",Information Technology,Systems Software,0001834488,False,SP600
+NATL,NATL,False,NCR Atleos,Financials,Transaction & Payment Processing Services,0001974138,False,SP600
+NAVI,NAVI,False,Navient,Financials,Consumer Finance,0001593538,False,SP600
+NBHC,NBHC,False,National Bank Holdings Corporation,Financials,Regional Banks,0001475841,False,SP600
+NBTB,NBTB,False,"NBT Bancorp, Inc.",Financials,Regional Banks,0000790359,False,SP600
+NE,NE,False,Noble Corporation,Energy,Oil & Gas Drilling,0001895262,False,SP600
+NEO,NEO,False,"NeoGenomics Laboratories, Inc.",Health Care,Health Care Services,0001077183,False,SP600
+NEOG,NEOG,False,Neogen,Health Care,Health Care Supplies,0000711377,False,SP600
+NGVT,NGVT,False,"Ingevity, Corp.",Materials,Specialty Chemicals,0001653477,False,SP600
+NHC,NHC,False,"National Healthcare, Corp.",Health Care,Health Care Facilities,0001047335,False,SP600
+NHI,NHI,False,"National Health Investors, Inc.",Real Estate,Health Care REITs,0000877860,False,SP600
+NIC,NIC,False,Nicolet Bankshares,Financials,Regional Banks,0001174850,False,SP600
+NMIH,NMIH,False,"NMI Holdings, Inc.",Financials,Commercial & Residential Mortgage Finance,0001547903,False,SP600
+NOG,NOG,False,"Northern Oil and Gas, Inc.",Energy,Oil & Gas Exploration & Production,0001104485,False,SP600
+NPK,NPK,False,"National Presto Industries, Inc.",Industrials,Aerospace & Defense,0000080172,False,SP600
+NPO,NPO,False,"EnPro Industries, Inc.",Industrials,Industrial Machinery & Supplies & Components,0001164863,False,SP600
+NSIT,NSIT,False,"Insight Enterprises, Inc.",Industrials,Technology Distributors,0000932696,False,SP600
+NSP,NSP,False,Insperity,Industrials,Human Resource & Employment Services,0001000753,False,SP600
+NSSC,NSSC,False,Napco Security Technologies,Information Technology,Electronic Equipment & Instruments,0000069633,False,SP600
+NTCT,NTCT,False,"NETSCOUT Systems, Inc.",Information Technology,Communications Equipment,0001078075,False,SP600
+NTST,NTST,False,NETSTREIT Corp.,Real Estate,Retail REITs,0001798100,False,SP600
+NWBI,NWBI,False,"Northwest Bancshares, Inc.",Financials,Regional Banks,0001471265,False,SP600
+NWN,NWN,False,NW Natural,Utilities,Gas Utilities,0001733998,False,SP600
+NX,NX,False,Quanex Building Products Corporation,Industrials,Building Products,0001423221,False,SP600
+NXRT,NXRT,False,"NexPoint Residential Trust, Inc.",Real Estate,Multi-Family Residential REITs,0001620393,False,SP600
+OFG,OFG,False,OFG Bancorp,Financials,Regional Banks,0001030469,False,SP600
+OI,OI,False,"O-I Glass, Inc.",Materials,"Metal, Glass & Plastic Containers",0000812074,False,SP600
+OII,OII,False,"Oceaneering International, Inc.",Energy,Oil & Gas Equipment & Services,0000073756,False,SP600
+OMCL,OMCL,False,Omnicell,Health Care,Health Care Technology,0000926326,False,SP600
+OPLN,OPLN,False,"OPENLANE, Inc.",Industrials,Diversified Support Services,0001395942,False,SP600
+OSIS,OSIS,False,"OSI Systems, Inc.",Information Technology,Electronic Equipment & Instruments,0001039065,False,SP600
+OSW,OSW,False,OneSpaWorld Holdings Limited,Consumer Discretionary,Leisure Facilities,0001758488,False,SP600
+OTTR,OTTR,False,Otter Tail Corporation,Utilities,Electric Utilities,0001466593,False,SP600
+OUT,OUT,False,Outfront Media,Real Estate,Other Specialized REITs,0001579877,False,SP600
+PAHC,PAHC,False,Phibro Animal Health,Health Care,Pharmaceuticals,0001069899,False,SP600
+PARR,PARR,False,"Par Pacific Holdings, Inc.",Energy,Oil & Gas Refining & Marketing,0000821483,False,SP600
+PAYO,PAYO,False,Payoneer Global Inc.,Financials,Transaction & Payment Processing Services,0001845815,False,SP600
+PATK,PATK,False,"Patrick Industries, Inc.",Consumer Discretionary,Automotive Parts & Equipment,0000076605,False,SP600
+PBH,PBH,False,Prestige Consumer Healthcare,Health Care,Pharmaceuticals,0001295947,False,SP600
+PBI,PBI,False,"Pitney Bowes, Inc.",Industrials,Office Services & Supplies,0000078814,False,SP600
+PCRX,PCRX,False,"Pacira BioSciences, Inc.",Health Care,Pharmaceuticals,0001396814,False,SP600
+PDFS,PDFS,False,"PDF Solutions, Inc.",Information Technology,Semiconductor Materials & Equipment,0001120914,False,SP600
+PEB,PEB,False,Pebblebrook Hotel Trust,Real Estate,Hotel & Resort REITs,0001474098,False,SP600
+PECO,PECO,False,Phillips Edison & Company,Real Estate,Retail REITs,0001476204,False,SP600
+PENG,PENG,False,"Penguin Solutions, Inc.",Information Technology,Semiconductors,0001616533,False,SP600
+PENN,PENN,False,Penn Entertainment,Consumer Discretionary,Casinos & Gaming,0000921738,False,SP600
+PFBC,PFBC,False,Preferred Bank,Financials,Regional Banks,0001492165,False,SP600
+PFS,PFS,False,"Provident Financial Services, Inc.",Financials,Regional Banks,0001178970,False,SP600
+PGNY,PGNY,False,"Progyny, Inc.",Health Care,Health Care Services,0001551306,False,SP600
+PHIN,PHIN,False,"PHINIA, Inc.",Consumer Discretionary,Automotive Retail,0001968915,False,SP600
+PI,PI,False,"Impinj, Inc.",Information Technology,Electronic Equipment & Instruments,0001114995,False,SP600
+PIPR,PIPR,False,Piper Sandler Companies,Financials,Investment Banking & Brokerage,0001230245,False,SP600
+PJT,PJT,False,"PJT Partners, Inc.",Financials,Investment Banking & Brokerage,0001626115,False,SP600
+PLAB,PLAB,False,"Photronics, Inc.",Information Technology,Semiconductor Materials & Equipment,0000810136,False,SP600
+PLMR,PLMR,False,"Palomar Holdings, Inc.",Financials,Property & Casualty Insurance,0001761312,False,SP600
+PLUS,PLUS,False,"ePlus, Inc.",Information Technology,Technology Distributors,0001022408,False,SP600
+PLXS,PLXS,False,Plexus Corp.,Information Technology,Electronic Manufacturing Services,0000785786,False,SP600
+PMT,PMT,False,PennyMac Mortgage Investment Trust,Real Estate,Mortgage REITs,0001464423,False,SP600
+POWI,POWI,False,Power Integrations,Information Technology,Semiconductors,0000833640,False,SP600
+POWL,POWL,False,"Powell Industries, Inc.",Industrials,Electrical Components & Equipment,0000080420,False,SP600
+PPLI,PPLI,False,People Inc.,Communication Services,Interactive Media & Services,0001800227,False,SP600
+PRDO,PRDO,False,Perdoceo Education Corp.,Consumer Discretionary,Education Services,0001046568,False,SP600
+PRG,PRG,False,"PROG Holdings, Inc.",Financials,Consumer Finance,0001808834,False,SP600
+PRGO,PRGO,False,Perrigo,Health Care,Pharmaceuticals,0001585364,False,SP600
+PRGS,PRGS,False,Progress Software Corporation,Information Technology,Systems Software,0000876167,False,SP600
+PRIM,PRIM,False,Primoris Services Corporation,Industrials,Construction & Engineering,0001361538,False,SP600
+PRK,PRK,False,Park National Corp.,Financials,Regional Banks,0000805676,False,SP600
+PRKS,PRKS,False,United Parks & Resorts,Consumer Discretionary,Leisure Facilities,0001564902,False,SP600
+PRLB,PRLB,False,Protolabs,Industrials,Industrial Machinery & Supplies & Components,0001443669,False,SP600
+PRSU,PRSU,False,"Pursuit Attractions & Hospitality, Inc.",Consumer Discretionary,"Hotels, Resorts & Cruise Lines",0000884219,False,SP600
+PRVA,PRVA,False,"Privia Health Group, Inc.",Health Care,Health Care Services,0001759655,False,SP600
+PSMT,PSMT,False,PriceSmart,Consumer Staples,Consumer Staples Merchandise Retail,0001041803,False,SP600
+PTCT,PTCT,False,"PTC Therapeutics, Inc.",Health Care,Pharmaceuticals,0001070081,False,SP600
+PTEN,PTEN,False,"Patterson-UTI Energy, Inc.",Energy,Oil & Gas Drilling,0000889900,False,SP600
+PTGX,PTGX,False,"Protagonist Therapeutics, Inc.",Health Care,Biotechnology,0001377121,False,SP600
+PTON,PTON,False,"Peloton Interactive, Inc.",Consumer Discretionary,Leisure Products,0001639825,False,SP600
+PZZA,PZZA,False,Papa John's Pizza,Consumer Discretionary,Restaurants,0000901491,False,SP600
+QDEL,QDEL,False,QuidelOrtho,Health Care,Health Care Supplies,0001906324,False,SP600
+QNST,QNST,False,"QuinStreet, Inc.",Communication Services,Interactive Media & Services,0001117297,False,SP600
+QTWO,QTWO,False,"Q2 Holdings, Inc.",Information Technology,Application Software,0001410384,False,SP600
+RAMP,RAMP,False,"LiveRamp Holdings, Inc.",Information Technology,Application Software,0000733269,False,SP600
+RAL,RAL,False,Ralliant Corp,Information Technology,Electronic Equipment & Instruments,0002041385,False,SP600
+RCUS,RCUS,False,"Arcus Biosciences, Inc.",Health Care,Biotechnology,0001724521,False,SP600
+RDN,RDN,False,"Radian Group, Inc.",Financials,Property & Casualty Insurance,0000890926,False,SP600
+RDNT,RDNT,False,"RadNet, Inc.",Health Care,Health Care Services,0000790526,False,SP600
+RELY,RELY,False,Remitly,Financials,Transaction & Payment Processing Services,0001782170,False,SP600
+RES,RES,False,"RPC, Inc.",Energy,Oil & Gas Equipment & Services,0000742278,False,SP600
+REYN,REYN,False,Reynolds Consumer Products,Consumer Staples,Household Products,0001786431,False,SP600
+REX,REX,False,REX American Resources Corporation,Energy,Oil & Gas Refining & Marketing,0000744187,False,SP600
+REZI,REZI,False,"Resideo Technologies, Inc.",Industrials,Trading Companies & Distributors,0001740332,False,SP600
+RHP,RHP,False,Ryman Hospitality Properties,Real Estate,Hotel & Resort REITs,0001040829,False,SP600
+RITM,RITM,False,Rithm Capital,Financials,Mortgage REITs,0001556593,False,SP600
+RNG,RNG,False,"RingCentral, Inc.",Information Technology,Application Software,0001384905,False,SP600
+RNST,RNST,False,Renasant Corp.,Financials,Regional Banks,0000715072,False,SP600
+ROAD,ROAD,False,"Construction Partners, Inc.",Industrials,Construction & Engineering,0001718227,False,SP600
+ROCK,ROCK,False,"Gibraltar Industries, Inc.",Industrials,Building Products,0000912562,False,SP600
+ROG,ROG,False,Rogers Corporation,Information Technology,Electronic Components,0000084748,False,SP600
+RRR,RRR,False,"Red Rock Resorts, Inc.",Consumer Discretionary,Casinos & Gaming,0001653653,False,SP600
+RSI,RSI,False,"Rush Street Interactive, Inc.",Consumer Discretionary,Casinos & Gaming,0001793659,False,SP600
+RUN,RUN,False,Sunrun,Industrials,Building Products,0001469367,False,SP600
+RUSHA,RUSHA,False,Rush Enterprises,Industrials,Construction Machinery & Heavy Transportation Equipment,0001012019,False,SP600
+RXO,RXO,False,"RXO, Inc.",Industrials,Cargo Ground Transportation,0001929561,False,SP600
+SAFE,SAFE,False,"Safehold, Inc.",Real Estate,Other Specialized REITs,0001095651,False,SP600
+SABR,SABR,False,Sabre,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",0001597033,False,SP600
+SAFT,SAFT,False,"Safety Insurance Group, Inc.",Financials,Property & Casualty Insurance,0001172052,False,SP600
+SAH,SAH,False,"Sonic Automotive, Inc.",Consumer Discretionary,Automotive Retail,0001043509,False,SP600
+SBCF,SBCF,False,Seacoast Banking Corporation of Florida,Financials,Regional Banks,0000730708,False,SP600
+SBH,SBH,False,"Sally Beauty Holdings, Inc.",Consumer Discretionary,Other Specialty Retail,0001368458,False,SP600
+SBSI,SBSI,False,"Southside Bancshares, Inc.",Financials,Regional Banks,0000705432,False,SP600
+SCHL,SCHL,False,Scholastic Corporation,Consumer Discretionary,Publishing,0000866729,False,SP600
+SCL,SCL,False,Stepan Company,Materials,Specialty Chemicals,0000094049,False,SP600
+SCSC,SCSC,False,"ScanSource, Inc.",Information Technology,Technology Distributors,0000918965,False,SP600
+SDGR,SDGR,False,"Schrödinger, Inc.",Health Care,Health Care Services,0001490978,False,SP600
+SEI,SEI,False,"Solaris Energy Infrastructure, Inc.",Energy,Oil & Gas Equipment & Services,0001697500,False,SP600
+SEZL,SEZL,False,Sezzle,Financials,Transaction & Payment Processing Services,0001662991,False,SP600
+SFBS,SFBS,False,"ServisFirst Bancshares, Inc.",Financials,Regional Banks,0001430723,False,SP600
+SFNC,SFNC,False,Simmons First National Corporation,Financials,Regional Banks,0000090498,False,SP600
+SHAK,SHAK,False,"Shake Shack, Inc.",Consumer Discretionary,Restaurants,0001620533,False,SP600
+SHEN,SHEN,False,Shenandoah Telecommunications Co,Communication Services,Wireless Telecommunication Services,0000354963,False,SP600
+SHO,SHO,False,"Sunstone Hotel Investors, Inc.",Real Estate,Hotel & Resort REITs,0001295810,False,SP600
+SHOO,SHOO,False,"Steven Madden, Ltd.",Consumer Discretionary,Footwear,0000913241,False,SP600
+SIG,SIG,False,Signet Jewelers,Consumer Discretionary,Other Specialty Retail,0000832988,False,SP600
+SKT,SKT,False,"Tanger Factory Outlet Centers, Inc.",Real Estate,Retail REITs,0000899715,False,SP600
+SKY,SKY,False,"Champion Homes, Inc.",Consumer Discretionary,Homebuilding,0000090896,False,SP600
+SKYW,SKYW,False,"SkyWest, Inc.",Industrials,Passenger Airlines,0000793733,False,SP600
+SLG,SLG,False,SL Green Realty,Real Estate,Office REITs,0001040971,False,SP600
+SLVM,SLVM,False,Sylvamo Corp.,Materials,Paper Products,0001856485,False,SP600
+SM,SM,False,SM Energy Company,Energy,Oil & Gas Exploration & Production,0000893538,False,SP600
+SMP,SMP,False,"Standard Motor Products, Inc.",Consumer Discretionary,Automotive Parts & Equipment,0000093389,False,SP600
+SMPL,SMPL,False,Simply Good Foods Company,Consumer Staples,Packaged Foods & Meats,0001702744,False,SP600
+SNDR,SNDR,False,Schneider National,Industrials,Cargo Ground Transportation,0001692063,False,SP600
+SNEX,SNEX,False,StoneX Group Inc.,Financials,Investment Banking & Brokerage,0000913760,False,SP600
+SONO,SONO,False,"Sonos, Inc.",Consumer Discretionary,Consumer Electronics,0001314727,False,SP600
+SPHR,SPHR,False,Sphere Entertainment,Communication Services,Movies & Entertainment,0001795250,False,SP600
+SPNT,SPNT,False,SiriusPoint Ltd.,Financials,Reinsurance,0001576018,False,SP600
+SPSC,SPSC,False,"SPS Commerce, Inc.",Information Technology,Application Software,0001092699,False,SP600
+SRPT,SRPT,False,Sarepta Therapeutics,Health Care,Biotechnology,0000873303,False,SP600
+STAA,STAA,False,STAAR Surgical Company,Health Care,Health Care Equipment,0000718937,False,SP600
+STBA,STBA,False,"S&T Bancorp, Inc.",Financials,Regional Banks,0000719220,False,SP600
+STC,STC,False,Stewart Information Services Corporation,Financials,Property & Casualty Insurance,0000094344,False,SP600
+STEP,STEP,False,StepStone Group,Financials,Asset Management & Custody Banks,0001796022,False,SP600
+STRA,STRA,False,"Strategic Education, Inc.",Consumer Discretionary,Education Services,0001013934,False,SP600
+SUPN,SUPN,False,"Supernus, Inc.",Health Care,Pharmaceuticals,0001625297,False,SP600
+SXI,SXI,False,Standex International Corporation,Industrials,Industrial Machinery & Supplies & Components,0000310354,False,SP600
+SXT,SXT,False,Sensient Technologies,Materials,Specialty Chemicals,0000310142,False,SP600
+TALO,TALO,False,"Talos Energy, Inc.",Energy,Oil & Gas Exploration & Production,0001724965,False,SP600
+TBBK,TBBK,False,"The Bancorp, Inc.",Financials,Regional Banks,0001295401,False,SP600
+TDC,TDC,False,Teradata,Information Technology,IT Consulting & Other Services,0000816761,False,SP600
+TDS,TDS,False,"Telephone and Data Systems, Inc.",Communication Services,Integrated Telecommunication Services,0001051512,False,SP600
+TDW,TDW,False,"Tidewater, Inc.",Energy,Oil & Gas Equipment & Services,0000098222,False,SP600
+TFIN,TFIN,False,"Triumph Bancorp, Inc.",Financials,Regional Banks,0001539638,False,SP600
+TGTX,TGTX,False,"TG Therapeutics, Inc.",Health Care,Biotechnology,0001001316,False,SP600
+THRM,THRM,False,Gentherm Incorporated,Consumer Discretionary,Automotive Parts & Equipment,0000903129,False,SP600
+TILE,TILE,False,"Interface, Inc.",Industrials,Office Services & Supplies,0000715787,False,SP600
+TMDX,TMDX,False,"TransMedics Group, Inc.",Health Care,Health Care Equipment,0001756262,False,SP600
+TMP,TMP,False,Tompkins Financial Corporation,Financials,Regional Banks,0001005817,False,SP600
+TNC,TNC,False,Tennant Company,Industrials,Industrial Machinery & Supplies & Components,0000097134,False,SP600
+TNDM,TNDM,False,Tandem Diabetes Care,Health Care,Health Care Equipment,0001438133,False,SP600
+TPC,TPC,False,Tutor Perini Corporation,Industrials,Construction & Engineering,0000077543,False,SP600
+TR,TR,False,"Tootsie Roll Industries, Inc.",Consumer Staples,Packaged Foods & Meats,0000098677,False,SP600
+TRIP,TRIP,False,TripAdvisor,Communication Services,Interactive Media & Services,0001526520,False,SP600
+TRMK,TRMK,False,Trustmark Corp.,Financials,Regional Banks,0000036146,False,SP600
+TRN,TRN,False,"Trinity Industries, Inc.",Industrials,Construction Machinery & Heavy Transportation Equipment,0000099780,False,SP600
+TRNO,TRNO,False,Terreno Realty Corporation,Real Estate,Industrial REITs,0001476150,False,SP600
+TRST,TRST,False,TrustCo Bank Corp NY,Financials,Regional Banks,0000357301,False,SP600
+TRUP,TRUP,False,Trupanion,Financials,Life & Health Insurance,0001371285,False,SP600
+UA,UA,False,Under Armour (Class C),Consumer Discretionary,"Apparel, Accessories & Luxury Goods",0001336917,False,SP600
+UAA,UAA,False,Under Armour (Class A),Consumer Discretionary,"Apparel, Accessories & Luxury Goods",0001336917,False,SP600
+UCB,UCB,False,"United Community Banks, Inc.",Financials,Regional Banks,0000857855,False,SP600
+UCTT,UCTT,False,"Ultra Clean Holdings, Inc.",Information Technology,Semiconductor Materials & Equipment,0001275014,False,SP600
+UE,UE,False,Urban Edge Properties,Real Estate,Retail REITs,0001611547,False,SP600
+UFCS,UFCS,False,"United Fire Group, Inc.",Financials,Property & Casualty Insurance,0000101199,False,SP600
+UFPT,UFPT,False,"UFP Technologies, Inc.",Health Care,Health Care Equipment,0000914156,False,SP600
+UNF,UNF,False,UniFirst Corporation,Industrials,Diversified Support Services,0000717954,False,SP600
+UNFI,UNFI,False,United Natural Foods Inc,Consumer Staples,Food Retail,0001020859,False,SP600
+UNIT,UNIT,False,Uniti Group,Communication Services,Alternative Carriers,0002020795,False,SP600
+UPBD,UPBD,False,"Upbound Group, Inc.",Consumer Discretionary,Computer & Electronics Retail,0000933036,False,SP600
+UPWK,UPWK,False,"Upwork, Inc.",Industrials,Human Resource & Employment Services,0001627475,False,SP600
+URBN,URBN,False,"Urban Outfitters, Inc.",Consumer Discretionary,Apparel Retail,0000912615,False,SP600
+USLM,USLM,False,"United States Lime & Minerals, Inc.",Materials,Construction Materials,0000082020,False,SP600
+USPH,USPH,False,"U.S. Physical Therapy, Inc.",Health Care,Health Care Facilities,0000885978,False,SP600
+UTI,UTI,False,Universal Technical Institute,Consumer Discretionary,Education Services,0001261654,False,SP600
+UTL,UTL,False,Unitil Corporation,Utilities,Electric Utilities,0000755001,False,SP600
+UVV,UVV,False,Universal Corporation,Consumer Staples,Tobacco,0000102037,False,SP600
+VAC,VAC,False,Marriott Vacations Worldwide,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",0001524358,False,SP600
+VCEL,VCEL,False,Vericel,Health Care,Biotechnology,0000887359,False,SP600
+VCTR,VCTR,False,"Victory Capital Holdings, Inc.",Financials,Asset Management & Custody Banks,0001570827,False,SP600
+VCYT,VCYT,False,"Veracyte, Inc.",Health Care,Health Care Services,0001384101,False,SP600
+VECO,VECO,False,Veeco Instruments Inc.,Information Technology,Semiconductor Materials & Equipment,0000103145,False,SP600
+VGNT,VGNT,False,Versigent PLC,Consumer Discretionary,Other Specialty Retail,0002078008,False,SP600
+VIR,VIR,False,"Vir Biotechnology, Inc.",Health Care,Biotechnology,0001706431,False,SP600
+VIRT,VIRT,False,"Virtu Financial, Inc.",Financials,Financial Exchanges & Data,0001592386,False,SP600
+VRRM,VRRM,False,Verra Mobility Corporation,Industrials,Data Processing & Outsourced Services,0001682745,False,SP600
+VRTS,VRTS,False,"Virtus Investment Partners, Inc.",Financials,Asset Management & Custody Banks,0000883237,False,SP600
+VSAT,VSAT,False,"Viasat, Inc.",Information Technology,Communications Equipment,0000797721,False,SP600
+VSEC,VSEC,False,VSE Corporation,Industrials,Aerospace & Defense,0000102752,False,SP600
+VSH,VSH,False,Vishay Intertechnology,Information Technology,Electronic Components,0000103730,False,SP600
+VSNT,VSNT,False,"Versant Media Group, Inc.",Communication Services,Cable & Satellite,0002067876,False,SP600
+VSTS,VSTS,False,Vestis,Industrials,Diversified Support Services,0001967649,False,SP600
+VSXY,VSXY,False,Victoria's Secret,Consumer Discretionary,Apparel Retail,0001856437,False,SP600
+VTOL,VTOL,False,Bristow Group Inc.,Energy,Oil & Gas Equipment & Services,0001525221,False,SP600
+VVX,VVX,False,"V2X, Inc.",Industrials,Aerospace & Defense,0001601548,False,SP600
+VYX,VYX,False,NCR Voyix,Information Technology,IT Consulting & Other Services,0000070866,False,SP600
+WABC,WABC,False,Westamerica Bank,Financials,Regional Banks,0000311094,False,SP600
+WAFD,WAFD,False,"WaFd, Inc.",Financials,Regional Banks,0000936528,False,SP600
+WAY,WAY,False,Waystar Holding Corp,Health Care,Health Care Technology,0001990354,False,SP600
+WD,WD,False,"Walker & Dunlop, Inc.",Financials,Commercial & Residential Mortgage Finance,0001497770,False,SP600
+WDFC,WDFC,False,WD-40 Company,Consumer Staples,Household Products,0000105132,False,SP600
+WEN,WEN,False,The Wendy's Company,Consumer Discretionary,Restaurants,0000030697,False,SP600
+WERN,WERN,False,Werner Enterprises,Industrials,Cargo Ground Transportation,0000793074,False,SP600
+WGO,WGO,False,"Winnebago Industries, Inc.",Consumer Discretionary,Automobile Manufacturers,0000107687,False,SP600
+WHD,WHD,False,"Cactus, Inc.",Energy,Oil & Gas Equipment & Services,0001699136,False,SP600
+WINA,WINA,False,Winmark,Consumer Discretionary,Other Specialty Retail,0000908315,False,SP600
+WKC,WKC,False,World Kinect Corporation,Energy,Oil & Gas Refining & Marketing,0000789460,False,SP600
+WLY,WLY,False,John Wiley & Sons,Communication Services,Publishing,0000107140,False,SP600
+WOR,WOR,False,Worthington Enterprises,Industrials,Building Products,0000108516,False,SP600
+WRBY,WRBY,False,Warby Parker,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",0001504776,False,SP600
+WRLD,WRLD,False,World Acceptance Corporation,Financials,Consumer Finance,0000108385,False,SP600
+WS,WS,False,Worthington Steel,Materials,Steel,0001968487,False,SP600
+WSBC,WSBC,False,WesBanco,Financials,Regional Banks,0000203596,False,SP600
+WSC,WSC,False,WillScot Holdings Corp.,Industrials,Office Services & Supplies,0001647088,False,SP600
+WSFS,WSFS,False,WSFS Financial Corporation,Financials,Regional Banks,0000828944,False,SP600
+WT,WT,False,"WisdomTree Investments, Inc.",Financials,Asset Management & Custody Banks,0000880631,False,SP600
+WU,WU,False,Western Union,Financials,Transaction & Payment Processing Services,0001365135,False,SP600
+WWW,WWW,False,"Wolverine World Wide, Inc.",Consumer Discretionary,Footwear,0000110471,False,SP600
+XHR,XHR,False,"Xenia Hotels & Resorts, Inc.",Real Estate,Hotel & Resort REITs,0001616000,False,SP600
+XNCR,XNCR,False,Xencor Inc,Health Care,Biotechnology,0001326732,False,SP600
+XPEL,XPEL,False,"XPEL, Inc.",Consumer Discretionary,Automotive Parts & Equipment,0001767258,False,SP600
+YELP,YELP,False,"Yelp, Inc.",Communication Services,Interactive Media & Services,0001345016,False,SP600
+YOU,YOU,False,"Clear Secure, Inc.",Information Technology,Application Software,0001856314,False,SP600
+ZD,ZD,False,Ziff Davis,Communication Services,Advertising,0001084048,False,SP600
+ZWS,ZWS,False,Zurn Elkay Water Solutions Corp.,Industrials,Industrial Machinery & Supplies & Components,0001439288,False,SP600

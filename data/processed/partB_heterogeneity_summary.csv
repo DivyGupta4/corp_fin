@@ -1,0 +1,5 @@
+test,n_signals,estimate,se,pvalue
+Info anomalies mean post shift (monthly bps),141,-4.53200831619202,7.493655884735461,0.5463045776426826
+Price anomalies mean post shift (monthly bps),59,-17.95063331467076,12.05256077661669,0.14180985646335673
+"Welch diff (Info - Price, monthly bps)",200,13.418624998478741,,0.34657847205717685
+"Panel DiD Info x Post (TWFE, monthly bps)",212,28.67812677153211,22.578980489331617,0.2040434583099877

@@ -1,0 +1,62 @@
+\section{Variable Definitions}
+\label{app:vars}
+
+All stock-level outcomes are computed on the daily panel (\texttt{data/processed/panel\_daily.parquet}) and aggregated to calendar stock-month observations requiring at least 15 valid trading days per month. Continuous stock-month outcomes are winsorised at the 1st and 99th percentiles. Factor and anomaly returns are measured strictly in decimals.
+
+\begin{longtable}{p{4.1cm}p{9.8cm}}
+\toprule
+Variable & Exact Definition and Construction \\
+\midrule
+\endhead
+\texttt{realised\_vol} & Annualised monthly realised volatility: $\text{SD}(r_{id}) \times \sqrt{252}$, where $r_{id}$ is daily adjusted total return. \\
+\texttt{ivol\_ff5} & Annualised residual standard deviation ($\times \sqrt{252}$) from within-month daily OLS regressions of excess return $(r_{id}-r_{fd})$ on $(MktRF, SMB, HML, RMW, CMA)$. \\
+\texttt{ivol\_ff3} & Analogous annualised residual volatility from daily Fama--French three-factor regressions. \\
+\texttt{abn\_turnover} & Natural log of monthly mean daily share turnover, $\ln\big(\overline{\text{Volume}_{id}/\text{SharesOut}_{id}}\big)$, minus stock $i$'s own mean over December 2021--November 2022. Common shares outstanding are pulled from SEC EDGAR XBRL (\texttt{dei:EntityCommonStockSharesOutstanding}) and merged strictly backward by filing date (\texttt{filed}). \\
+\texttt{synchronicity} & \citet{morck2000information} logit-transformed $R^2$: $\psi_{it} = \ln\big(\tilde{R}^2_{it}/(1-\tilde{R}^2_{it})\big)$, where $R^2_{it}$ is obtained from within-month daily regressions of $(r_{id}-r_{fd})$ on market excess return and the firm's GICS sector SPDR ETF excess return, clipped to $[10^{-4}, 1-10^{-4}]$. \\
+\texttt{abn\_ret\_ff5m} & Out-of-sample FF5+Momentum monthly abnormal return: $(R_{it}-R_{ft}) - \hat{\beta}'_{i,t-1} F_t$, where $\hat{\beta}_{i,t-1}$ is estimated over $[t-36,t-1]$ (minimum 24 months) without look-ahead. \\
+\texttt{log\_amihud} & $\ln(1 + \overline{\text{Amihud}}_{it})$, where $\text{Amihud}_{id} = (|r_{id}| / (\text{Close}_{id}\times\text{Volume}_{id})) \times 10^6$. \\
+\texttt{att19\_composite} & Equal-weighted average of standardised 2019 values of $-\ln(\overline{\text{ME}}_{i,2019})$, $-\ln(\overline{P}_{i,2019})$, and $\ln(\overline{\text{Turnover}}_{i,2019})$. Top tercile (T3) = High Retail Attention; Bottom tercile (T1) = Low Retail Attention. \\
+\texttt{corr\_all}, \texttt{disp\_all} & Monthly average off-diagonal pairwise Pearson correlation of daily returns across S\&P~500 stocks, and monthly cross-sectional standard deviation of stock returns. \\
+\bottomrule
+\end{longtable}
+
+\addtocounter{table}{-1}
+
+\section{Anomaly Classification}
+\label{app:anomalies}
+
+To test Proposition~P1, we classify the \nOsapSignals\ \texttt{1\_clear} and \texttt{2\_likely} predictors in \citet{chen2022open} (\texttt{SignalDoc.csv}) strictly by their pre-existing \texttt{Cat.Data} taxonomy. Signals derived from financial statements, analyst forecasts, institutional 13F holdings, or corporate events (\texttt{Accounting}, \texttt{Analyst}, \texttt{13F}, \texttt{Event}, \texttt{Other}) are coded as \emph{Information-Intensive} (\nOsapInfo\ signals); signals derived purely from historical prices, trading volume, or options markets (\texttt{Price}, \texttt{Trading}, \texttt{Options}) are coded as \emph{Price/Technical} (\nOsapPrice\ signals). Table~\ref{tab:anomaly_classification} summarises the breakdown; the full signal-by-signal table is archived in \texttt{data/processed/osap\_signal\_classification.csv}.
+
+\input{../output/tables/appendix_anomaly_classification}
+
+\section{Additional Figures and Supplementary Checks}
+\label{app:extra}
+
+Figure~\ref{fig:ai_context} presents the re-verified descriptive adoption context assembled in our earlier progress report \citep{investing2026survey,factset2026earnings}. Because retail surveys reflect self-reported perceptions from platform user bases and corporate AI mentions reflect business exposure rather than investor AI usage, these series are presented strictly as motivating background rather than causal evidence.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{../output/figures/fig7_ai_adoption_context.pdf}
+\caption{Motivating Context: Self-Reported Retail AI Use and Corporate Earnings-Call AI Mentions}
+\label{fig:ai_context}
+\begin{flushleft}\footnotesize
+\textit{Source:} \citet{investing2026survey} ($n=938$ U.S.\ retail investors, 3--10 March 2026) and \citet{factset2026earnings} (2023--2026 quarterly \textit{Earnings Insight} releases).\\
+\textit{Notes:} Panel~(a) shows self-reported AI usage frequency. Panel~(b) tracks the number of S\&P~500 firms citing ``AI'' on quarterly earnings calls across verified FactSet releases. Panel~(c) shows raw, uncontrolled year-to-date average returns of AI-citing versus non-citing firms.
+\end{flushleft}
+\end{figure}
+
+\section{Data and Code Availability Statement}
+\label{app:data_code}
+
+All data used in this study originate from publicly accessible, documented repositories: historical S\&P~500 constituent intervals (\texttt{fja05680/sp500}), Wikipedia constituent tables, Yahoo Finance (\texttt{yfinance}), SEC EDGAR XBRL \texttt{companyfacts}, the Kenneth French Data Library, Open Source Asset Pricing (HuggingFace \texttt{OpenSourceAP/CrossSection}), and FRED. The accompanying submission archive (\texttt{[GROUP\_NAME]\_AnalysisCode\_Final.zip}) contains the complete Python codebase, pinned dependencies (\texttt{requirements.txt}), pre-specified configuration (\texttt{config.yaml}), verification logs (\texttt{docs/citation\_verification.csv}), and master reproduction script (\texttt{run\_all.py}), which regenerates all tables, figures, and \texttt{output/numbers.tex} macros end to end.
+
+\section{AI-Use Disclosure}
+\label{app:ai_disclosure}
+
+In accordance with course academic-integrity requirements, we disclose the material use of artificial intelligence tools in preparing this project:
+\begin{itemize}
+    \item \textbf{Claude (Anthropic):} Used during earlier planning and progress-report drafting to help brainstorm hypotheses, locate candidate references, and draft initial summary figures from cited FactSet and survey reports.
+    \item \textbf{Google Antigravity (with Gemini 4 Hydrogen):} Used for Python pipeline engineering (data acquisition, SEC EDGAR XBRL parsing, panel econometrics, structural-break estimation, and vector figure/table generation), Crossref API citation verification, and LaTeX drafting/editing support.
+    \item \textbf{Verification Procedures:} Every academic citation was verified against Crossref REST API metadata or primary publisher/author pages and logged in \texttt{docs/citation\_verification.csv}; one working paper flagged for replication review during verification (Kim, Muhn, and Nikolaev 2024) was excluded. All quantitative estimates were generated programmatically from raw public datasets with explicit sanity assertions (point-in-time constituent locking, filing-date merges, decimal scaling checks), and every number in the text is imported via automated \LaTeX\ macros (\texttt{output/numbers.tex}) rather than manual transcription. All group members reviewed the methodology, verified key outputs, and prepared an independent defense brief (\texttt{docs/defense\_brief.md}).
+\end{itemize}
+\noindent\textit{[Team note: Please confirm or edit the tool descriptions, specific individual contributions, and verification checks above before final submission.]}
