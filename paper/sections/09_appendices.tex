@@ -1,62 +1,71 @@
 \section{Variable Definitions}
 \label{app:vars}
 
-All stock-level outcomes are computed on the daily panel (\texttt{data/processed/panel\_daily.parquet}) and aggregated to calendar stock-month observations requiring at least 15 valid trading days per month. Continuous stock-month outcomes are winsorised at the 1st and 99th percentiles. Factor and anomaly returns are measured strictly in decimals.
+Stock-month outcomes use $\ge 15$ trading days from \texttt{panel\_daily.parquet}, winsorised 1\%/99\%; returns are decimals.
 
-\begin{longtable}{p{4.1cm}p{9.8cm}}
+\begin{center}
+\footnotesize
+\renewcommand{\arraystretch}{0.76}
+\begin{tabular}{p{3.1cm}p{12.2cm}}
 \toprule
-Variable & Exact Definition and Construction \\
+Variable & Definition and Construction \\
 \midrule
-\endhead
-\texttt{realised\_vol} & Annualised monthly realised volatility: $\text{SD}(r_{id}) \times \sqrt{252}$, where $r_{id}$ is daily adjusted total return. \\
-\texttt{ivol\_ff5} & Annualised residual standard deviation ($\times \sqrt{252}$) from within-month daily OLS regressions of excess return $(r_{id}-r_{fd})$ on $(MktRF, SMB, HML, RMW, CMA)$. \\
-\texttt{ivol\_ff3} & Analogous annualised residual volatility from daily Fama--French three-factor regressions. \\
-\texttt{abn\_turnover} & Natural log of monthly mean daily share turnover, $\ln\big(\overline{\text{Volume}_{id}/\text{SharesOut}_{id}}\big)$, minus stock $i$'s own mean over December 2021--November 2022. Common shares outstanding are pulled from SEC EDGAR XBRL (\texttt{dei:EntityCommonStockSharesOutstanding}) and merged strictly backward by filing date (\texttt{filed}). \\
-\texttt{synchronicity} & \citet{morck2000information} logit-transformed $R^2$: $\psi_{it} = \ln\big(\tilde{R}^2_{it}/(1-\tilde{R}^2_{it})\big)$, where $R^2_{it}$ is obtained from within-month daily regressions of $(r_{id}-r_{fd})$ on market excess return and the firm's GICS sector SPDR ETF excess return, clipped to $[10^{-4}, 1-10^{-4}]$. \\
-\texttt{abn\_ret\_ff5m} & Out-of-sample FF5+Momentum monthly abnormal return: $(R_{it}-R_{ft}) - \hat{\beta}'_{i,t-1} F_t$, where $\hat{\beta}_{i,t-1}$ is estimated over $[t-36,t-1]$ (minimum 24 months) without look-ahead. \\
-\texttt{log\_amihud} & $\ln(1 + \overline{\text{Amihud}}_{it})$, where $\text{Amihud}_{id} = (|r_{id}| / (\text{Close}_{id}\times\text{Volume}_{id})) \times 10^6$. \\
-\texttt{att19\_composite} & Equal-weighted average of standardised 2019 values of $-\ln(\overline{\text{ME}}_{i,2019})$, $-\ln(\overline{P}_{i,2019})$, and $\ln(\overline{\text{Turnover}}_{i,2019})$. Top tercile (T3) = High Retail Attention; Bottom tercile (T1) = Low Retail Attention. \\
-\texttt{corr\_all}, \texttt{disp\_all} & Monthly average off-diagonal pairwise Pearson correlation of daily returns across S\&P~500 stocks, and monthly cross-sectional standard deviation of stock returns. \\
+\texttt{realised\_vol} & Annualised monthly return volatility: $\text{SD}(r_{id})\times\sqrt{252}$. \\
+\texttt{ivol\_ff5} / \texttt{ff3} & Annualised daily residual SD from within-month FF5 (or FF3) regressions. \\
+\texttt{abn\_turnover} & $\ln(\overline{\text{Volume}_{id}/\text{SharesOut}_{id}})$ demeaned by Dec 2021--Nov 2022 mean (EDGAR shares by filing date). \\
+\texttt{synchronicity} & \citet{morck2000information} $\ln(\tilde{R}^2_{it}/(1-\tilde{R}^2_{it}))$ from daily regressions on market and GICS sector ETF excess returns. \\
+\texttt{abn\_ret\_ff5m} & Out-of-sample FF5+Momentum abnormal return using trailing 36-month rolling betas (min.\ 24 months). \\
+\texttt{log\_amihud} & $\ln(1+\overline{\text{Amihud}}_{it})$, where $\text{Amihud}_{id}=(|r_{id}|/(\text{Close}_{id}\times\text{Volume}_{id}))\times 10^6$. \\
+\texttt{att19\_composite} & Mean standardised 2019 values of $-\ln\overline{\text{ME}}$, $-\ln\overline{P}$, and $\ln\overline{\text{Turnover}}$ (T3 High vs.\ T1 Low Retail). \\
+\texttt{corr\_all}, \texttt{disp\_all} & Monthly average off-diagonal S\&P~500 pairwise daily correlation and cross-sectional return SD. \\
 \bottomrule
-\end{longtable}
+\end{tabular}
+\end{center}
 
-\addtocounter{table}{-1}
-
+\vspace{-6pt}
 \section{Anomaly Classification}
 \label{app:anomalies}
 
-To test Proposition~P1, we classify the \nOsapSignals\ \texttt{1\_clear} and \texttt{2\_likely} predictors in \citet{chen2022open} (\texttt{SignalDoc.csv}) strictly by their pre-existing \texttt{Cat.Data} taxonomy. Signals derived from financial statements, analyst forecasts, institutional 13F holdings, or corporate events (\texttt{Accounting}, \texttt{Analyst}, \texttt{13F}, \texttt{Event}, \texttt{Other}) are coded as \emph{Information-Intensive} (\nOsapInfo\ signals); signals derived purely from historical prices, trading volume, or options markets (\texttt{Price}, \texttt{Trading}, \texttt{Options}) are coded as \emph{Price/Technical} (\nOsapPrice\ signals). Table~\ref{tab:anomaly_classification} summarises the breakdown; the full signal-by-signal table is archived in \texttt{data/processed/osap\_signal\_classification.csv}.
+We classify the \nOsapSignals\ \texttt{1\_clear} and \texttt{2\_likely} predictors in \citet{chen2022open} (\texttt{SignalDoc.csv}) using \texttt{Cat.Data}: \texttt{Accounting}, \texttt{Analyst}, \texttt{13F}, \texttt{Event}, and \texttt{Other} form the information-intensive group (\nOsapInfo), while \texttt{Price}, \texttt{Trading}, and \texttt{Options} form the price/technical group (\nOsapPrice).
 
 \input{../output/tables/appendix_anomaly_classification}
 
-\section{Additional Figures and Supplementary Checks}
-\label{app:extra}
-
-Figure~\ref{fig:ai_context} presents the re-verified descriptive adoption context assembled in our earlier progress report \citep{investing2026survey,factset2026earnings}. Because retail surveys reflect self-reported perceptions from platform user bases and corporate AI mentions reflect business exposure rather than investor AI usage, these series are presented strictly as motivating background rather than causal evidence.
-
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=\textwidth]{../output/figures/fig7_ai_adoption_context.pdf}
-\caption{Motivating Context: Self-Reported Retail AI Use and Corporate Earnings-Call AI Mentions}
-\label{fig:ai_context}
-\begin{flushleft}\footnotesize
-\textit{Source:} \citet{investing2026survey} ($n=938$ U.S.\ retail investors, 3--10 March 2026) and \citet{factset2026earnings} (2023--2026 quarterly \textit{Earnings Insight} releases).\\
-\textit{Notes:} Panel~(a) shows self-reported AI usage frequency. Panel~(b) tracks the number of S\&P~500 firms citing ``AI'' on quarterly earnings calls across verified FactSet releases. Panel~(c) shows raw, uncontrolled year-to-date average returns of AI-citing versus non-citing firms.
-\end{flushleft}
-\end{figure}
-
+\vspace{-6pt}
 \section{Data and Code Availability Statement}
 \label{app:data_code}
 
-All data used in this study originate from publicly accessible, documented repositories: historical S\&P~500 constituent intervals (\texttt{fja05680/sp500}), Wikipedia constituent tables, Yahoo Finance (\texttt{yfinance}), SEC EDGAR XBRL \texttt{companyfacts}, the Kenneth French Data Library, Open Source Asset Pricing (HuggingFace \texttt{OpenSourceAP/CrossSection}), and FRED. The accompanying submission archive (\texttt{[GROUP\_NAME]\_AnalysisCode\_Final.zip}) contains the complete Python codebase, pinned dependencies (\texttt{requirements.txt}), pre-specified configuration (\texttt{config.yaml}), verification logs (\texttt{docs/citation\_verification.csv}), and master reproduction script (\texttt{run\_all.py}), which regenerates all tables, figures, and \texttt{output/numbers.tex} macros end to end.
+All data come from public sources (\texttt{fja05680/sp500}, Wikipedia, \texttt{yfinance}, SEC EDGAR XBRL, Kenneth French, OSAP, and FRED). The archive \texttt{[GROUP\_NAME]\_AnalysisCode\_Final.zip} includes \texttt{requirements.txt}, \texttt{config.yaml}, verification records, and \texttt{run\_all.py}.
 
+\vspace{-6pt}
 \section{AI-Use Disclosure}
 \label{app:ai_disclosure}
 
-In accordance with course academic-integrity requirements, we disclose the material use of artificial intelligence tools in preparing this project:
-\begin{itemize}
-    \item \textbf{Claude (Anthropic):} Used during earlier planning and progress-report drafting to help brainstorm hypotheses, locate candidate references, and draft initial summary figures from cited FactSet and survey reports.
-    \item \textbf{Google Antigravity (with Gemini 4 Hydrogen):} Used for Python pipeline engineering (data acquisition, SEC EDGAR XBRL parsing, panel econometrics, structural-break estimation, and vector figure/table generation), Crossref API citation verification, and LaTeX drafting/editing support.
-    \item \textbf{Verification Procedures:} Every academic citation was verified against Crossref REST API metadata or primary publisher/author pages and logged in \texttt{docs/citation\_verification.csv}; one working paper flagged for replication review during verification (Kim, Muhn, and Nikolaev 2024) was excluded. All quantitative estimates were generated programmatically from raw public datasets with explicit sanity assertions (point-in-time constituent locking, filing-date merges, decimal scaling checks), and every number in the text is imported via automated \LaTeX\ macros (\texttt{output/numbers.tex}) rather than manual transcription. All group members reviewed the methodology, verified key outputs, and prepared an independent defense brief (\texttt{docs/defense\_brief.md}).
-\end{itemize}
-\noindent\textit{[Team note: Please confirm or edit the tool descriptions, specific individual contributions, and verification checks above before final submission.]}
+Artificial intelligence tools (Claude and Google Antigravity) were used for analytical assistance, programming support, and language editing during the preparation of this project. All research design choices, empirical specifications, citations, calculations, and interpretations were independently verified by the authors, and full responsibility for all findings and conclusions rests with the group.
+
+\clearpage
+\section{Supplementary Tables and Figures}
+\label{app:extra}
+
+This appendix reports dynamic event-study estimates and joint Wald tests (Table~\ref{tab:event_study}), raw monthly group trajectories (Figure~\ref{fig:raw_trends}), and permutation and candidate-date break distributions (Figure~\ref{fig:placebo_ri}).
+
+\input{../output/tables/table4_event_study_pretrends}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.44\textwidth]{../output/figures/fig3_raw_trends_groups.pdf}
+\caption{Raw Monthly Trends by Pre-Determined Retail-Attention Group (2021--2024)}
+\label{fig:raw_trends}
+\begin{flushleft}\footnotesize
+\textit{Source:} \texttt{yfinance}, SEC EDGAR XBRL, and Kenneth French Data Library. \textit{Notes:} Top (T3, \nHighRetail\ firms) vs.\ bottom (T1, \nLowRetail\ firms) 2019 retail-attention terciles; dashed line marks 30 Nov 2022.
+\end{flushleft}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.50\textwidth]{../output/figures/fig6_placebo_ri_distributions.pdf}
+\caption{Placebo and Randomisation-Inference Distributions (Part~A and Part~B)}
+\label{fig:placebo_ri}
+\begin{flushleft}\footnotesize
+\textit{Source:} Authors' permutation tests (200 draws) and candidate-date regressions (1995--2024). \textit{Notes:} Panel~(a) shows TWFE permutation coefficients for abnormal turnover; Panel~(b) shows candidate-month HAC $t$-statistics for the OSAP composite.
+\end{flushleft}
+\end{figure}

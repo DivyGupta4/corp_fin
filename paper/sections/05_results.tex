@@ -1,57 +1,40 @@
 \subsection{Part A: Stock-Level Trading, Volatility, Synchronicity, and Returns}
 
-\paragraph{Descriptive Patterns and Raw Trends.}
-Table~\ref{tab:descriptives} reports summary statistics for the treatment group (Top Tercile, High Retail Attention, \nHighRetail\ firms) and control group (Bottom Tercile, Low Retail Attention, \nLowRetail\ firms) across the symmetric pre-period (December 2021--November 2022) and post-period (December 2022--November 2023). Before ChatGPT's release, high-retail-attention S\&P~500 stocks exhibited higher annualised realised volatility (\descVolPreHigh\ vs.\ \descVolPreLow), higher idiosyncratic volatility (\descIvolPreHigh\ vs.\ \descIvolPreLow), and higher Amihud illiquidity than low-retail stocks, whereas baseline price synchronicity ($R^2 \approx 0.516$ vs.\ $0.512$) and FF5+Momentum abnormal returns ($+\descAbnRetPreHigh$ vs.\ $+\descAbnRetPreLow$ per month) were virtually identical across groups. Between 2022 and 2023, market-wide volatility and price synchronicity fell sharply for \emph{both} groups: mean realised volatility declined by roughly 9.6 percentage points in T3 (to \descVolPostHigh) and 7.4 percentage points in T1 (to \descVolPostLow), while mean market/sector $R^2$ fell from roughly 0.51 to 0.35 across both groups. Figure~\ref{fig:raw_trends} plots these raw monthly group averages from 2021 through 2024 and visually highlights an important pre-event pattern: High-Retail abnormal turnover was elevated during late 2021 and early 2022 and drifted downward throughout 2022 before stabilising in 2023.
+\paragraph{Descriptive Patterns.}
+Table~\ref{tab:descriptives} reports summary statistics across the symmetric $\pm 12$-month window for High-Retail (T3, \nHighRetail\ firms) and Low-Retail (T1, \nLowRetail\ firms) S\&P~500 stocks (raw 2021--2024 monthly trajectories appear in Appendix Figure~\ref{fig:raw_trends}). Prior to ChatGPT's release, high-retail stocks carried higher realised volatility (\descVolPreHigh\ vs.\ \descVolPreLow), higher idiosyncratic volatility (\descIvolPreHigh\ vs.\ \descIvolPreLow), and higher Amihud illiquidity, whereas price synchronicity ($R^2 \approx 0.516$ vs.\ $0.512$) and FF5+Momentum abnormal returns ($+\descAbnRetPreHigh$ vs.\ $+\descAbnRetPreLow$/month) were virtually identical. Post-November 2022, volatility and $R^2$ declined sharply across \emph{both} groups. Crucially, Appendix Figure~\ref{fig:raw_trends} shows High-Retail abnormal turnover peaked in late 2021 and drifted steadily downward throughout 2022 before stabilising in 2023.
 
 \input{../output/tables/table2_descriptives}
 
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=\textwidth]{../output/figures/fig3_raw_trends_groups.pdf}
-\caption{Raw Monthly Trends by Pre-Determined Retail-Attention Group (2021--2024)}
-\label{fig:raw_trends}
-\begin{flushleft}\footnotesize
-\textit{Source:} Authors' calculations from \texttt{yfinance}, SEC EDGAR XBRL, and Kenneth French Data Library.\\
-\textit{Notes:} High Retail Attention (T3, \nHighRetail\ firms) and Low Retail Attention (T1, \nLowRetail\ firms) are defined strictly from 2019 market-microstructure composites. Vertical dashed line marks 30 November 2022.
-\end{flushleft}
-\end{figure}
-
 \paragraph{Baseline Difference-in-Differences.}
-Table~\ref{tab:baseline_did} presents our formal difference-in-differences estimates across the six pre-specified outcomes ($N=\didVolN$ stock-months in the baseline sample). Column~(1) shows fixed-effects-only estimates; Column~(2) reports our pre-specified preferred specification adding pre-period log market capitalisation, volatility, and 12-month momentum interacted with $\text{Post}_t$ under two-way clustering by stock and calendar month; Column~(3) compares stock-only clustered standard errors; and Column~(4) adds pre-period book-to-market interacted with $\text{Post}_t$.
+Table~\ref{tab:baseline_did} presents baseline DiD estimates ($N=\didVolN$ stock-months) comparing pure TWFE (Col.~1), pre-specified controls $\times\,\text{Post}_t$ with two-way clustering (Col.~2, preferred), firm-only clustering (Col.~3), and an added book-to-market interaction (Col.~4). Three conclusions emerge. First, pre-period firm controls are essential: uncontrolled TWFE shows a negative volatility shift ($\didVolColOne, p=\didVolColOneP$), which reverses sign once size, pre-volatility, and momentum are included ($\hat{\beta}=\didVol$, $\text{SE}=\didVolSe$, $p=\didVolP$, 95\% CI $[\didVolCiLo, \didVolCiHi]$). Idiosyncratic FF5 volatility ($\hat{\beta}=\didIvol$, $p=\didIvolP$), Morck--Yeung--Yu synchronicity ($\hat{\beta}=\didSync$, $p=\didSyncP$), and log Amihud illiquidity ($\hat{\beta}=\didAmihud$, $p=\didAmihudP$) remain statistically null across specifications, offering no support for H2's volatility or co-movement prediction.
 
 \input{../output/tables/table3_baseline_did}
 
-Three findings stand out. First, controlling for pre-period stock attributes is critical for volatility. In the uncontrolled Column~(1), high-retail stocks appear to experience a drop in realised volatility ($\hat{\beta}=\didVolColOne, p=\didVolColOneP$); once pre-period size, volatility, and momentum are controlled for in Column~(2), the coefficient reverses sign ($\hat{\beta}=\didVol$, $\text{SE}=\didVolSe$, $p=\didVolP$, 95\% CI $[\didVolCiLo, \didVolCiHi]$, or $\didVolSd$ pre-period SDs). Idiosyncratic FF5 volatility ($\hat{\beta}=\didIvol$, $p=\didIvolP$), Morck--Yeung--Yu price synchronicity ($\hat{\beta}=\didSync$, $p=\didSyncP$), and log Amihud illiquidity ($\hat{\beta}=\didAmihud$, $p=\didAmihudP$) likewise show null estimates across Columns~(2)--(4). Thus, H2's prediction of heightened relative volatility or stock-level co-movement in retail-exposed equities finds no robust support in the baseline DiD.
+Second, abnormal log turnover carries a borderline negative preferred estimate ($\hat{\beta}=\didTurnover$, $\text{SE}=\didTurnoverSe$, $p=\didTurnoverP$, or $\didTurnoverSd$ pre-period SDs), opposite to a retail buying surge. Third, FF5+Momentum abnormal returns display a marginal positive coefficient ($\hat{\beta}=\didAbnRet$, $\text{SE}=\didAbnRetSe$, $p=\didAbnRetP$); notably, clustering only by firm in Column~(3) yields $p=0.001$ because it ignores common monthly market shocks across stocks, underscoring why two-way clustering is necessary. Formal pre-trend tests are therefore decisive before interpreting either borderline estimate.
 
-Second, abnormal log turnover displays a negative, marginally significant preferred coefficient ($\hat{\beta}=\didTurnover$, $\text{SE}=\didTurnoverSe$, $p=\didTurnoverP$, representing $\didTurnoverSd$ pre-period SDs or roughly $\turnRelPct\%$ relative volume contraction), which is opposite in sign to a retail-trading surge. Third, out-of-sample FF5+Momentum abnormal returns show a marginal positive differential ($\hat{\beta}=\didAbnRet$, $\text{SE}=\didAbnRetSe$, $p=\didAbnRetP$, or $+\abnRetPctMo\%$ per month; $p<0.001$ under stock-only clustering in Column~3, highlighting how accounting for cross-sectional monthly correlation substantially widens standard errors). Before drawing conclusions from either borderline coefficient, we test whether parallel pre-trends hold.
-
-\paragraph{Dynamic Event Study and Pre-Trend Tests.}
-Figure~\ref{fig:event_study} and Table~\ref{tab:event_study} plot the dynamic monthly coefficients $\hat{\beta}_k$ ($k \in [-12, +12]$, omitting $k=-1$, November 2022) with 95\% stock-clustered confidence intervals and report formal joint Wald tests. The diagnostics urge strong caution. Joint pre-event Wald tests reject the parallel-trends null at the 5\% level for realised volatility ($p=\prePVol$), FF5 idiosyncratic volatility ($p=\prePIvol$), price synchronicity ($p=\prePSync$), abnormal returns ($p=\prePAbnRet$), and log Amihud illiquidity ($p=\prePAmihud$). Even for abnormal turnover, where the joint 11-lead Wald statistic is $\preWaldTurn$ ($p=\prePTurnover$), Figure~\ref{fig:event_study}(a) shows consistently positive pre-event leads ($+0.05$ to $+0.14$) during $k \in [-12, -2]$ followed by near-zero post-event coefficients ($-0.02$ to $+0.01$ across most months of 2023). That trajectory reflects elevated early-2022 retail turnover mean-reverting prior to ChatGPT's release rather than a post-November 2022 shock. Similarly, Figure~\ref{fig:event_study}(d) shows noisy, oscillating pre-period abnormal-return differences rather than a sharp post-event step up.
+\paragraph{Dynamic Event Study and Pre-Trends.}
+Figure~\ref{fig:event_study} plots dynamic coefficients $\hat{\beta}_k$ ($k\in[-12,+12]$, omitting $k=-1$) with joint pre-event Wald $p$-values (detailed lag/lead estimates appear in Appendix Table~\ref{tab:event_study}). Pre-trends reject parallel paths at 5\% for realised volatility ($p=\prePVol$), FF5 idiosyncratic volatility ($p=\prePIvol$), synchronicity ($p=\prePSync$), abnormal returns ($p=\prePAbnRet$), and Amihud illiquidity ($p=\prePAmihud$). Even on abnormal turnover (Wald $\preWaldTurn$, $p=\prePTurnover$), Figure~\ref{fig:event_study}(a) exhibits steadily positive pre-event leads ($+0.05$ to $+0.14$) followed by flat near-zero post-2022 coefficients---reflecting 2021--2022 retail-volume mean reversion rather than a late-2022 AI break.
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=\textwidth]{../output/figures/fig2_dynamic_event_study.pdf}
+\includegraphics[width=0.58\textwidth]{../output/figures/fig2_dynamic_event_study.pdf}
 \caption{Dynamic Event-Study Coefficients Around ChatGPT's Release (High vs.\ Low Retail Attention)}
 \label{fig:event_study}
 \begin{flushleft}\footnotesize
-\textit{Source:} Authors' event-study panel regressions on $[-18, +18]$ months (endpoints binned at $k \le -12$ and $k \ge +12$).\\
-\textit{Notes:} Points show $\hat{\beta}_k$ relative to November 2022 ($k=-1$, omitted) with 95\% confidence intervals clustered by stock (\nFirmClusters\ firm clusters). Panel titles display the joint Wald test $p$-value for $H_0:\beta_{-12}=\dots=\beta_{-2}=0$.
+\textit{Source:} Event-study regressions on $[-18,+18]$ months (endpoints binned at $k\le-12$, $k\ge+12$), \nFirmClusters\ firm clusters. \textit{Notes:} Points show $\hat{\beta}_k$ relative to November 2022 ($k=-1$) with 95\% CIs and joint pre-trend Wald $p$-values ($H_0:\beta_{-12}=\dots=\beta_{-2}=0$).
 \end{flushleft}
 \end{figure}
 
-\input{../output/tables/table4_event_study_pretrends}
-
 \paragraph{Market-Level Co-Movement and Dispersion.}
-Figure~\ref{fig:market_dynamics} traces S\&P~500 mean realised volatility, mean pairwise daily return correlation, and cross-sectional monthly return dispersion over the full \nMktMonths-month sample (January 2017--November 2026), and Table~\ref{tab:market_level} reports Newey--West interrupted time-series regressions controlling for VIX, 10-year Treasury yields, the effective Federal Funds rate, the 2s10s term spread, and market returns. Controlling for macroeconomic conditions (which explain $R^2=0.707$ of pairwise correlation and $R^2=0.865$ of aggregate volatility), market-wide pairwise return correlation actually \emph{declined} significantly after November 2022 ($\hat{\beta}_{\text{Post}}=\itsMktCorrPost$, $p=\itsMktCorrP$, with a post-trend slope of $-0.0050$ per month, $p<0.001$). While the High-minus-Low pairwise correlation gap exhibits a modest positive intercept shift ($\hat{\beta}=\itsCorrGapPost$, $p=\itsCorrGapP$), it immediately trends downward thereafter ($-0.0031$ per month, $p<0.001$). Aggregate return dispersion ($\hat{\beta}=\itsMktDispPost$, $p=\itsMktDispP$) and dispersion gap ($\hat{\beta}=\itsDispGapPost$, $p=\itsDispGapP$) show no immediate level break at November 2022.
+Over the full \nMktMonths-month panel (Figure~\ref{fig:market_dynamics} and Table~\ref{tab:market_level}), macro controls explain $R^2=0.707$ of S\&P~500 pairwise correlation and $R^2=0.865$ of aggregate volatility. Conditional on VIX, Treasury yields, Fed Funds, 2s10s spread, and market returns, aggregate pairwise correlation \emph{declined} post-November 2022 ($\hat{\beta}=\itsMktCorrPost$, $p=\itsMktCorrP$; post-trend $-0.0050$/month), consistent with idiosyncratic dispersion driven by large-cap technology leaders rather than market-wide herding. The T3$-$T1 correlation spread shows an initial intercept bump ($\itsCorrGapPost$, $p=\itsCorrGapP$) that reverses linearly ($-0.0031$/month, $p<0.001$), while aggregate dispersion ($\itsMktDispPost$, $p=\itsMktDispP$) and dispersion gap ($\itsDispGapPost$, $p=\itsDispGapP$) show no level break.
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=\textwidth]{../output/figures/fig1_market_dynamics.pdf}
-\caption{Market-Wide Realised Volatility, Pairwise Daily Return Correlation, and Return Dispersion (2017--2026)}
+\includegraphics[width=0.54\textwidth]{../output/figures/fig1_market_dynamics.pdf}
+\caption{Market-Wide Realised Volatility, Pairwise Daily Correlation, and Dispersion (2017--2026)}
 \label{fig:market_dynamics}
 \begin{flushleft}\footnotesize
-\textit{Source:} Authors' calculations from S\&P~500 point-in-time daily and monthly panels (\nSpData\ firms).\\
-\textit{Notes:} Vertical dashed line marks 30 November 2022; grey shading marks the March--June 2020 COVID-19 market-stress episode.
+\textit{Source:} S\&P~500 daily/monthly panels (\nSpData\ firms). \textit{Notes:} Dashed line marks 30 Nov 2022; shading marks Mar--Jun 2020 COVID-19 stress.
 \end{flushleft}
 \end{figure}
 
@@ -59,39 +42,32 @@ Figure~\ref{fig:market_dynamics} traces S\&P~500 mean realised volatility, mean 
 
 \subsection{Part B: Factor and Anomaly Return Compression}
 
-\paragraph{Pre/Post Regressions and Statistical Power.}
-Table~\ref{tab:partB_decay} presents Part~B tests from January 1990 through 2026 (December 2025 for OSAP anomalies). Across \nOsapSignals\ clear or likely published predictors in \citet{chen2022open}, average raw equal-weighted long-short returns declined from $\osapPreMeanPct\%$/month pre-November 2022 to $\osapPostMeanPct\%$/month post-November 2022. However, once we include a linear time trend to absorb pre-existing post-publication decay \citep{mclean2016does}, the post-November 2022 coefficient for the all-anomaly composite (\texttt{osap\_ew\_all}) is just $\pbOsapAllAnn\%$/year ($p=\pbOsapAllP$). Averaging across \nOsapSignals\ anomalies substantially tightens precision, yielding an 80\%-power minimum detectable effect of $\pbOsapAllMde\%$/year---meaning our test can rule out large aggregate compression ($\ge 4.4\%$/year) yet finds virtually zero incremental shift. Adding VIX, 10-year yields, and Federal Funds rate controls yields a marginally negative point estimate ($\pbOsapAllMacroAnn\%$/year, $p=\pbOsapAllMacroP$), though rate variables correlate strongly with the post-2022 tightening cycle.
-
-Individual Kenneth French factors display wide 80\% MDEs (from $\pbCmaMde\%$/year for CMA to $\pbHmlMde\%$/year for HML) because a 3--4 year post-period offers limited power against noisy monthly factor returns. Under the pre-specified trend-adjusted baseline, Value (HML: $\pbHmlAnn\%$/year, $p=\pbHmlP$), Size (SMB: $\pbSmbAnn\%$/year, $p=\pbSmbP$), Profitability (RMW: $\pbRmwAnn\%$/year, $p=\pbRmwP$), Investment (CMA: $\pbCmaAnn\%$/year, $p=\pbCmaP$), and Momentum (UMD: $+\pbMomAnn\%$/year, $p=\pbMomP$) all yield null or marginal ($p>0.09$) post-2022 shifts. Figure~\ref{fig:partB_rolling} illustrates rolling 36-month FF5 alphas and cumulative log excess returns since 2000, showing no abrupt cliff at November 2022.
+\paragraph{Pre/Post Regressions, Statistical Power, and Unknown Breaks.}
+Table~\ref{tab:partB_decay} and Figure~\ref{fig:partB_rolling} evaluate 1990--2026 factor and OSAP returns \citep{chen2022open}. Raw equal-weighted returns across \nOsapSignals\ anomalies dropped from $\osapPreMeanPct\%$/month pre-2022 to $\osapPostMeanPct\%$/month post-2022, yet adding a linear time trend to absorb pre-existing post-publication decay \citep{mclean2016does} leaves an insignificant break of $\pbOsapAllAnn\%$/year ($p=\pbOsapAllP$). Averaging across all \nOsapSignals\ predictors yields a tight 80\%-power MDE of $\pbOsapAllMde\%$/year, ruling out large aggregate compression ($\ge 4.4\%$/year) while showing virtually zero shift. Macro-controlled regressions yield $\pbOsapAllMacroAnn\%$/year ($p=\pbOsapAllMacroP$), reflecting rate tightening collinearity. Individual French factors (HML, SMB, RMW, CMA, UMD) show wide 80\% MDEs ($\pbCmaMde\%$--$\pbHmlMde\%$/year) and null/marginal shifts ($p>0.09$), with no visible drop in rolling 36-month FF5 alphas (Figure~\ref{fig:partB_rolling}). Crucially, \citet{andrews1993tests} sup-Wald tests (Figure~\ref{fig:sup_wald}) and \citet{bai1998estimating} single-break estimates place peak instability for the OSAP composite in \textbf{\pbOsapAllBreakYm} ($\text{sup-Wald}=\pbOsapAllSupW$; Bai--Perron `2002-10'), coinciding with equity decimalisation and early quantitative arbitrage expansion, whereas December 2022 sits at percentile~\pbOsapAllNovPct\ of candidate dates (Wald $=0.02$).
 
 \input{../output/tables/table6_partB_decay}
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=\textwidth]{../output/figures/fig4_partB_rolling_strategies.pdf}
+\includegraphics[width=0.55\textwidth]{../output/figures/fig4_partB_rolling_strategies.pdf}
 \caption{Rolling 36-Month FF5 Alphas and Cumulative Log Excess Returns (2000--2026)}
 \label{fig:partB_rolling}
 \begin{flushleft}\footnotesize
-\textit{Source:} Kenneth French Data Library and Open Source Asset Pricing \citep{chen2022open}.\\
-\textit{Notes:} Panel~(a) plots trailing 36-month annualised Fama--French five-factor alphas (\% p.a.); Panel~(b) indexes cumulative log excess returns from January 2000. Vertical dashed line marks 30 November 2022.
+\textit{Source:} Kenneth French Data Library and Open Source Asset Pricing \citep{chen2022open}. \textit{Notes:} Trailing 36-month FF5 alphas (\% p.a.) and indexed log returns from Jan 2000.
 \end{flushleft}
 \end{figure}
-
-\paragraph{Unknown-Date Structural Breaks.}
-Rather than imposing November 2022 ex ante, Figure~\ref{fig:sup_wald} and the right columns of Table~\ref{tab:partB_decay} report \citet{andrews1993tests} sup-Wald statistics (15\% trimming; 5\% critical value $=8.85$) and \citet{bai1998estimating} single-break dates. For the 212-anomaly OSAP composite, the data endogenously identify a highly significant structural break in \textbf{\pbOsapAllBreakYm} ($\text{sup-Wald}=\pbOsapAllSupW$; Bai--Perron break `2002-10'), coinciding with decimalisation and early quantitative arbitrage expansion. By contrast, the HAC Wald statistic evaluated directly at December 2022 is $0.02$, sitting at percentile~\pbOsapAllNovPct\ of candidate months; for HML, December 2022 sits at percentile~\pbHmlNovPct. Thus, the secular compression in public anomalies occurred two decades before ChatGPT.
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=\textwidth]{../output/figures/fig5_sup_wald_breaks.pdf}
+\includegraphics[width=0.53\textwidth]{../output/figures/fig5_sup_wald_breaks.pdf}
 \caption{Quandt--Andrews Break-Date Wald Statistic Across Candidate Months}
 \label{fig:sup_wald}
 \begin{flushleft}\footnotesize
-\textit{Source:} Authors' structural-break tests on Kenneth French (1990--2026) and OSAP (1990--2025) monthly returns.\\
-\textit{Notes:} Curves trace the Newey--West HAC Wald statistic for a post-date level shift (controlling for linear trend) across candidate break months. Horizontal dotted line shows the \citet{andrews1993tests} 5\% critical value ($8.85$); vertical dashed line marks 30 November 2022.
+\textit{Source:} Kenneth French (1990--2026) and OSAP (1990--2025). \textit{Notes:} HAC Wald stats (linear-trend controlled); dotted line marks \citet{andrews1993tests} 5\% critical value ($8.85$).
 \end{flushleft}
 \end{figure}
 
-\paragraph{Heterogeneity by Information Intensity and Firm Size (H1/P1).}
-Finally, Table~\ref{tab:partB_heterogeneity} tests Proposition~P1's prediction that information- and accounting-intensive signals should decay more sharply than price-based signals. Both composite series and anomaly-level tests refute that prediction. Under trend-adjusted regressions, \texttt{osap\_ew\_info} shifts by $+\pbOsapInfoAnn\%$/year ($p=\pbOsapInfoP$) versus $\pbOsapPriceAnn\%$/year for \texttt{osap\_ew\_price} ($p=\pbOsapPriceP$), and under macro controls price-based signals decay more ($\pbOsapPriceMacroAnn\%$/year, $p=\pbOsapPriceMacroP$) than information signals ($-3.19\%$/year, $p=0.254$). Across individual signals, information predictors average $\hetInfoMeanBps\text{ bps/month}$ ($p=\hetInfoMeanP$) versus $\hetPriceMeanBps\text{ bps/month}$ for price predictors ($p=\hetPriceMeanP$; Welch difference $p=\hetWelchP$), and a two-way fixed-effects anomaly-month panel DiD yields $+\hetPanelBps\text{ bps/month}$ ($p=\hetPanelP$). Comparing small-cap versus large-cap momentum in Kenneth French $2\times 3$ portfolios likewise yields no differential compression ($\pbSmallMomAnn\%$/yr, $p=\pbSmallMomP$ vs.\ $\pbBigMomAnn\%$/yr, $p=\pbBigMomP$).
+\paragraph{Information Intensity and Firm Size (H1/P1).}
+Table~\ref{tab:partB_heterogeneity} rejects Proposition~P1's prediction of sharper compression in accounting- and information-intensive predictors. Under trend-adjusted regressions, \texttt{osap\_ew\_info} shifts by $+\pbOsapInfoAnn\%$/year ($p=\pbOsapInfoP$) versus $\pbOsapPriceAnn\%$/year for \texttt{osap\_ew\_price} ($p=\pbOsapPriceP$), and macro controls yield larger decay in price signals ($\pbOsapPriceMacroAnn\%$/yr) than information signals ($-3.19\%$/yr, $p=0.254$). Across individual active predictors, information-intensive signals average $\hetInfoMeanBps\text{ bps/month}$ ($p=\hetInfoMeanP$) versus $\hetPriceMeanBps\text{ bps/month}$ for price signals ($p=\hetPriceMeanP$; Welch $p=\hetWelchP$), and a two-way FE panel DiD estimates $+\hetPanelBps\text{ bps/month}$ ($p=\hetPanelP$). Small- versus large-cap momentum in Kenneth French $2\times 3$ portfolios similarly displays no differential post-2022 compression ($\pbSmallMomAnn\%$/yr vs.\ $\pbBigMomAnn\%$/yr).
 
 \input{../output/tables/table7_partB_heterogeneity}

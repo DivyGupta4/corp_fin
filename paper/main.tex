@@ -16,23 +16,43 @@
 \usepackage{caption}
 \usepackage{subcaption}
 \usepackage{threeparttable}
+\usepackage{etoolbox}
 \usepackage[hidelinks]{hyperref}
 \usepackage[authordate,backend=bibtex,natbib=true]{biblatex-chicago}
-\emergencystretch=1.5em
+\emergencystretch=3em
 
 \addbibresource{references.bib}
 
 % Auto-generated macro definitions from analysis pipeline
 \IfFileExists{../output/numbers.tex}{\input{../output/numbers.tex}}{}
 
+% Keep tables, figures, captions, and notes single-spaced while body prose remains double-spaced
+\AtBeginEnvironment{table}{\singlespacing}
+\AtBeginEnvironment{figure}{\singlespacing}
+\AtBeginEnvironment{longtable}{\singlespacing}
 \captionsetup{
   font=small,
   labelfont=bf,
-  singlelinecheck=false
+  singlelinecheck=false,
+  skip=4pt
+}
+\setlength{\textfloatsep}{5pt plus 2pt minus 2pt}
+\setlength{\floatsep}{4pt plus 2pt minus 2pt}
+\setlength{\intextsep}{5pt plus 2pt minus 2pt}
+\renewcommand{\topfraction}{0.92}
+\renewcommand{\bottomfraction}{0.88}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.82}
+\AtBeginDocument{
+  \setlength{\abovedisplayskip}{6pt plus 2pt minus 2pt}
+  \setlength{\belowdisplayskip}{6pt plus 2pt minus 2pt}
+  \setlength{\abovedisplayshortskip}{4pt plus 1pt minus 1pt}
+  \setlength{\belowdisplayshortskip}{4pt plus 1pt minus 1pt}
 }
 
 \begin{document}
 
+\hypersetup{pageanchor=false}
 \begin{titlepage}
 \centering
 \vspace*{3cm}
@@ -54,18 +74,19 @@ Atri Tejasvi Somachi \quad $\cdot$ \quad Divy Gupta \quad $\cdot$ \quad Manan Si
 \end{titlepage}
 
 \clearpage
-\thispagestyle{empty}
+\hypersetup{pageanchor=true}
+\setcounter{page}{1}
 \begin{center}
 {\large\bfseries Abstract}
 \end{center}
-\vspace{0.5cm}
-\noindent\singlespacing
-\input{sections/00_abstract}
-\clearpage
+\vspace{0.1cm}
+\noindent{\singlespacing\small
+\input{sections/00_abstract}\par}
+\vspace{0.2cm}
+\noindent\rule{\textwidth}{0.4pt}
+\vspace{0.1cm}
 
 \doublespacing
-\setcounter{page}{1}
-
 \section{Introduction}
 \label{sec:intro}
 \input{sections/01_introduction}
@@ -100,11 +121,13 @@ Atri Tejasvi Somachi \quad $\cdot$ \quad Divy Gupta \quad $\cdot$ \quad Manan Si
 
 \clearpage
 \singlespacing
-\printbibliography[title={References}]
+{\small
+\setlength{\bibitemsep}{2pt}
+\printbibliography[title={References}]}
 
 \clearpage
 \appendix
-\doublespacing
+\singlespacing
 \input{sections/09_appendices}
 
 \end{document}
