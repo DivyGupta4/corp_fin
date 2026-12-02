@@ -6,7 +6,7 @@ Source of truth: `Project Guidelines (3).pdf` (governing document) and `Claude.p
 - [x] **Title Page**: Paper title, course `BU-3005`, group members (`Atri Tejasvi Somachi`, `Divy Gupta`, `Manan Singla`), and date (`2 December 2026`).
 - [x] **Abstract**: 227 words (within 200–250 words) covering question, approach, main findings with magnitudes, and implications.
 - [x] **Word Count**: Main body (Sections 1–8, excluding abstract, references, tables, figures, and appendices) is **4,004 words** (within 4,000–7,000), verified via `src/count_words.py`.
-- [x] **Typography & Layout**: Double-spaced, 11pt font, 2.5 cm margins on all sides, page numbers visible on all body pages (`paper/main.tex` inspected across 25 total pages / 24 numbered pages).
+- [x] **Typography & Layout**: Line spacing `1.0`, 11pt Playfair Display (`Black` to `Regular` weight hierarchy), 2.5 cm margins on all sides, page numbers visible on all body pages (`paper/main.tex` inspected across 20 total pages / 19 numbered pages).
 - [x] **Sections Included**:
   - [x] 1. Introduction (556 words)
   - [x] 2. Literature Review (590 words; critical synthesis by mechanism)

@@ -4,11 +4,12 @@
 Stock-month outcomes use $\ge 15$ trading days from \texttt{panel\_daily.parquet}, winsorised 1\%/99\%; returns are decimals.
 
 \begin{center}
+\vspace{-4pt}
 \footnotesize
-\renewcommand{\arraystretch}{0.76}
+\renewcommand{\arraystretch}{0.72}
 \begin{tabular}{p{3.1cm}p{12.2cm}}
 \toprule
-Variable & Definition and Construction \\
+\pfsemibold Variable & \pfsemibold Definition and Construction \\
 \midrule
 \texttt{realised\_vol} & Annualised monthly return volatility: $\text{SD}(r_{id})\times\sqrt{252}$. \\
 \texttt{ivol\_ff5} / \texttt{ff3} & Annualised daily residual SD from within-month FF5 (or FF3) regressions. \\
@@ -20,9 +21,10 @@ Variable & Definition and Construction \\
 \texttt{corr\_all}, \texttt{disp\_all} & Monthly average off-diagonal S\&P~500 pairwise daily correlation and cross-sectional return SD. \\
 \bottomrule
 \end{tabular}
+\vspace{-4pt}
 \end{center}
 
-\vspace{-6pt}
+\vspace{-10pt}
 \section{Anomaly Classification}
 \label{app:anomalies}
 
@@ -30,13 +32,13 @@ We classify the \nOsapSignals\ \texttt{1\_clear} and \texttt{2\_likely} predicto
 
 \input{../output/tables/appendix_anomaly_classification}
 
-\vspace{-6pt}
+\vspace{-10pt}
 \section{Data and Code Availability Statement}
 \label{app:data_code}
 
 All data come from public sources (\texttt{fja05680/sp500}, Wikipedia, \texttt{yfinance}, SEC EDGAR XBRL, Kenneth French, OSAP, and FRED). The archive \texttt{[GROUP\_NAME]\_AnalysisCode\_Final.zip} includes \texttt{requirements.txt}, \texttt{config.yaml}, verification records, and \texttt{run\_all.py}.
 
-\vspace{-6pt}
+\vspace{-10pt}
 \section{AI-Use Disclosure}
 \label{app:ai_disclosure}
 

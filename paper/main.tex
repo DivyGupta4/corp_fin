@@ -2,10 +2,61 @@
 
 \usepackage[margin=2.5cm]{geometry}
 \usepackage{setspace}
-\doublespacing
-\usepackage[T1]{fontenc}
-\usepackage[utf8]{inputenc}
-\usepackage{lmodern}
+\singlespacing
+\usepackage{fontspec}
+\usepackage{titlesec}
+\defaultfontfeatures{Ligatures=TeX}
+\setmainfont{PlayfairDisplay}[
+  Path = ./fonts/,
+  Extension = .ttf,
+  UprightFont = *-Regular,
+  ItalicFont = *-Italic,
+  BoldFont = *-Bold,
+  BoldItalicFont = *-BoldItalic,
+  Numbers = Lining
+]
+\newfontfamily\pfblack{PlayfairDisplay}[
+  Path = ./fonts/,
+  Extension = .ttf,
+  UprightFont = *-Black,
+  ItalicFont = *-BlackItalic,
+  Numbers = Lining
+]
+\newfontfamily\pfextrabold{PlayfairDisplay}[
+  Path = ./fonts/,
+  Extension = .ttf,
+  UprightFont = *-ExtraBold,
+  ItalicFont = *-ExtraBoldItalic,
+  Numbers = Lining
+]
+\newfontfamily\pfbold{PlayfairDisplay}[
+  Path = ./fonts/,
+  Extension = .ttf,
+  UprightFont = *-Bold,
+  ItalicFont = *-BoldItalic,
+  Numbers = Lining
+]
+\newfontfamily\pfsemibold{PlayfairDisplay}[
+  Path = ./fonts/,
+  Extension = .ttf,
+  UprightFont = *-SemiBold,
+  ItalicFont = *-SemiBoldItalic,
+  Numbers = Lining
+]
+\newfontfamily\pfmedium{PlayfairDisplay}[
+  Path = ./fonts/,
+  Extension = .ttf,
+  UprightFont = *-Medium,
+  ItalicFont = *-MediumItalic,
+  Numbers = Lining
+]
+\newfontfamily\pfregular{PlayfairDisplay}[
+  Path = ./fonts/,
+  Extension = .ttf,
+  UprightFont = *-Regular,
+  ItalicFont = *-Italic,
+  Numbers = Lining
+]
 \usepackage{amsmath,amssymb}
 \usepackage{graphicx}
 \usepackage{booktabs}
@@ -18,6 +69,7 @@
 \usepackage{threeparttable}
 \usepackage{etoolbox}
 \usepackage[hidelinks]{hyperref}
+\urlstyle{same}
 \usepackage[authordate,backend=bibtex,natbib=true]{biblatex-chicago}
 \emergencystretch=3em
 
@@ -26,13 +78,24 @@
 % Auto-generated macro definitions from analysis pipeline
 \IfFileExists{../output/numbers.tex}{\input{../output/numbers.tex}}{}
 
-% Keep tables, figures, captions, and notes single-spaced while body prose remains double-spaced
+% Consistent 1.0 line spacing and weight hierarchy across Playfair Display family
 \AtBeginEnvironment{table}{\singlespacing}
 \AtBeginEnvironment{figure}{\singlespacing}
 \AtBeginEnvironment{longtable}{\singlespacing}
+\titleformat*{\section}{\Large\pfextrabold}
+\titleformat*{\subsection}{\large\pfbold}
+\titleformat*{\subsubsection}{\normalsize\pfsemibold}
+\titleformat{\paragraph}[runin]{\normalfont\pfsemibold}{}{0pt}{}
+\titlespacing*{\section}{0pt}{2.2ex plus 0.6ex minus 0.3ex}{1.0ex plus 0.3ex}
+\titlespacing*{\subsection}{0pt}{1.8ex plus 0.5ex minus 0.2ex}{0.8ex plus 0.2ex}
+\titlespacing*{\paragraph}{0pt}{1.1ex plus 0.4ex minus 0.2ex}{0.6em}
+\setlength{\parskip}{3pt plus 1pt minus 1pt}
+\DeclareCaptionFont{pfsemibold}{\pfsemibold}
+\DeclareCaptionFont{pfregular}{\pfregular}
 \captionsetup{
   font=small,
-  labelfont=bf,
+  labelfont=pfsemibold,
+  textfont=pfregular,
   singlelinecheck=false,
   skip=4pt
 }
@@ -56,19 +119,19 @@
 \begin{titlepage}
 \centering
 \vspace*{3cm}
-{\LARGE\bfseries Generative AI, Retail Attention, and Stock-Market Outcomes:\\[0.4em]
+{\pfblack\LARGE Generative AI, Retail Attention, and Stock-Market Outcomes:\\[0.4em]
 Evidence on Trading Convergence and Factor Return Compression\par}
 \vspace{1.8cm}
-{\large Corporate Finance (BU-3005) --- Final Research Paper\par}
+{\pfbold\large Corporate Finance (BU-3005) --- Final Research Paper\par}
 \vspace{0.8cm}
-{\large Track: Empirical Research\par}
+{\pfmedium\large Track: Empirical Research\par}
 \vspace{1.8cm}
-{\large
+{\pfsemibold\large
 Atri Tejasvi Somachi \quad $\cdot$ \quad Divy Gupta \quad $\cdot$ \quad Manan Singla\par}
 \vspace{0.5cm}
-{\normalsize Group: \texttt{[GROUP\_NAME]}\par}
+{\pfregular\normalsize Group: [GROUP\_NAME]\par}
 \vspace{1.5cm}
-{\large 2 December 2026\par}
+{\pfregular\large 2 December 2026\par}
 \vfill
 \thispagestyle{empty}
 \end{titlepage}
@@ -77,16 +140,16 @@ Atri Tejasvi Somachi \quad $\cdot$ \quad Divy Gupta \quad $\cdot$ \quad Manan Si
 \hypersetup{pageanchor=true}
 \setcounter{page}{1}
 \begin{center}
-{\large\bfseries Abstract}
+{\pfextrabold\large Abstract}
 \end{center}
 \vspace{0.1cm}
-\noindent{\singlespacing\small
+\noindent{\singlespacing\pfregular\small
 \input{sections/00_abstract}\par}
 \vspace{0.2cm}
 \noindent\rule{\textwidth}{0.4pt}
 \vspace{0.1cm}
 
-\doublespacing
+\singlespacing
 \section{Introduction}
 \label{sec:intro}
 \input{sections/01_introduction}
